@@ -1,0 +1,175 @@
+{
+  "measurement": "Chromium local desktop Event Timing, not field INP; 16 ms reporting threshold",
+  "exportMs": 1378.0254000000004,
+  "reportedInteractions": 17,
+  "p98ReportedMs": 56,
+  "maxReportedMs": 56,
+  "longTasksDuringInteractions": [],
+  "events": [
+    {
+      "name": "pointerdown",
+      "duration": 56,
+      "interactionId": 459
+    },
+    {
+      "name": "pointerup",
+      "duration": 56,
+      "interactionId": 459
+    },
+    {
+      "name": "click",
+      "duration": 56,
+      "interactionId": 459
+    },
+    {
+      "name": "pointerdown",
+      "duration": 24,
+      "interactionId": 466
+    },
+    {
+      "name": "pointerup",
+      "duration": 24,
+      "interactionId": 466
+    },
+    {
+      "name": "click",
+      "duration": 24,
+      "interactionId": 466
+    },
+    {
+      "name": "pointerdown",
+      "duration": 24,
+      "interactionId": 473
+    },
+    {
+      "name": "pointerup",
+      "duration": 24,
+      "interactionId": 473
+    },
+    {
+      "name": "click",
+      "duration": 24,
+      "interactionId": 473
+    },
+    {
+      "name": "pointerdown",
+      "duration": 32,
+      "interactionId": 480
+    },
+    {
+      "name": "pointerup",
+      "duration": 32,
+      "interactionId": 480
+    },
+    {
+      "name": "click",
+      "duration": 32,
+      "interactionId": 480
+    },
+    {
+      "name": "pointerdown",
+      "duration": 32,
+      "interactionId": 487
+    },
+    {
+      "name": "pointerup",
+      "duration": 32,
+      "interactionId": 487
+    },
+    {
+      "name": "click",
+      "duration": 32,
+      "interactionId": 487
+    },
+    {
+      "name": "pointerdown",
+      "duration": 32,
+      "interactionId": 494
+    },
+    {
+      "name": "pointerup",
+      "duration": 32,
+      "interactionId": 494
+    },
+    {
+      "name": "click",
+      "duration": 32,
+      "interactionId": 494
+    },
+    {
+      "name": "pointerdown",
+      "duration": 32,
+      "interactionId": 501
+    },
+    {
+      "name": "pointerup",
+      "duration": 32,
+      "interactionId": 501
+    },
+    {
+      "name": "click",
+      "duration": 32,
+      "interactionId": 501
+    },
+    {
+      "name": "keydown",
+      "duration": 16,
+      "interactionId": 508
+    },
+    {
+      "name": "keydown",
+      "duration": 16,
+      "interactionId": 515
+    },
+    {
+      "name": "keydown",
+      "duration": 16,
+      "interactionId": 522
+    },
+    {
+      "name": "keydown",
+      "duration": 24,
+      "interactionId": 529
+    },
+    {
+      "name": "keydown",
+      "duration": 16,
+      "interactionId": 536
+    },
+    {
+      "name": "keydown",
+      "duration": 16,
+      "interactionId": 543
+    },
+    {
+      "name": "keydown",
+      "duration": 16,
+      "interactionId": 571
+    },
+    {
+      "name": "keydown",
+      "duration": 24,
+      "interactionId": 578
+    },
+    {
+      "name": "keydown",
+      "duration": 24,
+      "interactionId": 585
+    },
+    {
+      "name": "pointerdown",
+      "duration": 40,
+      "interactionId": 592
+    },
+    {
+      "name": "pointerup",
+      "duration": 40,
+      "interactionId": 592
+    },
+    {
+      "name": "click",
+      "duration": 40,
+      "interactionId": 592
+    }
+  ]
+}

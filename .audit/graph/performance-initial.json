@@ -1,0 +1,67 @@
+{
+  "scores": {
+    "performance": 60,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "lcp": 4350.669,
+  "cls": 0.001375,
+  "tbt": 1326.3335,
+  "failures": [
+    {
+      "id": "first-contentful-paint",
+      "score": 0.99,
+      "value": "1.1 s"
+    },
+    {
+      "id": "largest-contentful-paint",
+      "score": 0.4,
+      "value": "4.4 s"
+    },
+    {
+      "id": "total-blocking-time",
+      "score": 0.17,
+      "value": "1,330 ms"
+    },
+    {
+      "id": "max-potential-fid",
+      "score": 0.11,
+      "value": "460 ms"
+    },
+    {
+      "id": "interactive",
+      "score": 0.8,
+      "value": "4.7 s"
+    },
+    {
+      "id": "mainthread-work-breakdown",
+      "score": 0,
+      "value": "4.3 s"
+    },
+    {
+      "id": "bootup-time",
+      "score": 0,
+      "value": "2.2 s"
+    },
+    {
+      "id": "unused-javascript",
+      "score": 0,
+      "value": "Est savings of 79 KiB"
+    },
+    {
+      "id": "legacy-javascript-insight",
+      "score": 0.5,
+      "value": "Est savings of 12 KiB"
+    },
+    {
+      "id": "network-dependency-tree-insight",
+      "score": 0
+    },
+    {
+      "id": "render-blocking-insight",
+      "score": 0,
+      "value": "Est savings of 300 ms"
+    }
+  ]
+}

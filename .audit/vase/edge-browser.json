@@ -1,0 +1,121 @@
+{
+  "checks": [
+    "Stale workers, grouped slider undo and invalid-geometry recovery",
+    "Appearance changes reuse geometry and idle rendering stops",
+    "Twenty mesh replacements release GPU buffers and terminate workers",
+    "Independent Three.js 3MF reader opens both modes and agrees with bounds",
+    "Blocked browser storage retains shared design and supports JSON backup",
+    "No WebGL: geometry validation and STL export remain functional",
+    "Static links, schema, 17 visible FAQs and educational content"
+  ],
+  "memory": [
+    {
+      "iteration": 2,
+      "buffers": 5,
+      "textures": 4,
+      "workers": 0,
+      "workerStarts": 6,
+      "frames": 20,
+      "heapBytes": 7582320
+    },
+    {
+      "iteration": 10,
+      "buffers": 5,
+      "textures": 4,
+      "workers": 0,
+      "workerStarts": 14,
+      "frames": 36,
+      "heapBytes": 7701852
+    },
+    {
+      "iteration": 20,
+      "buffers": 5,
+      "textures": 4,
+      "workers": 0,
+      "workerStarts": 24,
+      "frames": 56,
+      "heapBytes": 7782080
+    }
+  ],
+  "engines": [
+    {
+      "name": "firefox",
+      "status": "unavailable",
+      "reason": "Installed executable is missing."
+    },
+    {
+      "name": "webkit",
+      "status": "blocked",
+      "reason": "Browser setup exceeded 12000ms"
+    }
+  ],
+  "links": [
+    {
+      "link": "/",
+      "status": 200
+    },
+    {
+      "link": "/tools/",
+      "status": 200
+    },
+    {
+      "link": "/stl-viewer/",
+      "status": 200
+    },
+    {
+      "link": "/stl-volume-calculator/",
+      "status": 200
+    },
+    {
+      "link": "/3d-printing-cost-calculator/",
+      "status": 200
+    },
+    {
+      "link": "/gcode-viewer/",
+      "status": 200
+    },
+    {
+      "link": "/3d-model-viewer/",
+      "status": 200
+    },
+    {
+      "link": "/terms/",
+      "status": 200
+    },
+    {
+      "link": "/contact/",
+      "status": 200
+    }
+  ],
+  "independent3mf": [
+    {
+      "mode": "hollow",
+      "triangles": 37728,
+      "min": [
+        -46.39799118041992,
+        -46.39799118041992,
+        0
+      ],
+      "max": [
+        46.39799118041992,
+        46.39799118041992,
+        150
+      ]
+    },
+    {
+      "mode": "spiral",
+      "triangles": 18720,
+      "min": [
+        -46.398746490478516,
+        -46.398746490478516,
+        0
+      ],
+      "max": [
+        46.398746490478516,
+        46.398746490478516,
+        150
+      ]
+    }
+  ],
+  "contentWords": 1665
+}

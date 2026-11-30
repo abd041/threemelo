@@ -1,0 +1,558 @@
+{
+  "environment": {
+    "node": "v24.4.0",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-1255U",
+    "logicalCPUs": 12,
+    "memoryGiB": 15.679054260253906
+  },
+  "exports": [
+    {
+      "shape": "flat",
+      "settings": {
+        "version": 1,
+        "shape": "flat",
+        "width": 100,
+        "height": 125,
+        "diameter": 80,
+        "angle": 60,
+        "min": 0.8,
+        "max": 3,
+        "lockAspect": true,
+        "fit": "cover",
+        "units": "mm",
+        "brightness": 0,
+        "contrast": 1,
+        "gamma": 1,
+        "black": 0,
+        "white": 1,
+        "invert": false,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "grayscale": "luma",
+        "background": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "frame": true,
+        "frameWidth": 3,
+        "frameThickness": 3,
+        "cornerRadius": 0,
+        "quality": "draft",
+        "customSamples": 300,
+        "seamBlend": 0.03,
+        "nightCurved": true
+      },
+      "bytes": 3708684,
+      "milliseconds": 399.76259999999996,
+      "valid": true,
+      "errors": [],
+      "dimensions": [
+        106,
+        3,
+        131
+      ],
+      "min": [
+        -53,
+        -3,
+        0
+      ],
+      "max": [
+        53,
+        0,
+        131
+      ],
+      "area": 29876.45846056443,
+      "volume": 30221.179108966448,
+      "triangles": 74172,
+      "vertices": 37088,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationErrors": 0,
+      "components": 1,
+      "degenerate": 0,
+      "duplicateFaces": 0,
+      "weldTolerance": 0.00000131,
+      "selfIntersection": "Not checked; inspect the model in your slicer.",
+      "independent": {
+        "parser": "Three.js STLLoader",
+        "validator": "Existing vase validator (separate implementation)",
+        "valid": true,
+        "dimensions": [
+          106,
+          3,
+          131
+        ],
+        "volume": 30221.179108966448
+      }
+    },
+    {
+      "shape": "curved",
+      "settings": {
+        "version": 1,
+        "shape": "curved",
+        "width": 100,
+        "height": 125,
+        "diameter": 80,
+        "angle": 60,
+        "min": 0.8,
+        "max": 3,
+        "lockAspect": true,
+        "fit": "cover",
+        "units": "mm",
+        "brightness": 0,
+        "contrast": 1,
+        "gamma": 1,
+        "black": 0,
+        "white": 1,
+        "invert": false,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "grayscale": "luma",
+        "background": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "frame": true,
+        "frameWidth": 3,
+        "frameThickness": 3,
+        "cornerRadius": 0,
+        "quality": "draft",
+        "customSamples": 300,
+        "seamBlend": 0.03,
+        "nightCurved": true
+      },
+      "bytes": 3708684,
+      "milliseconds": 385.8133,
+      "valid": true,
+      "errors": [],
+      "dimensions": [
+        103.8028793334961,
+        17.33323884010315,
+        131
+      ],
+      "min": [
+        -51.90143966674805,
+        -2.999046564102173,
+        0
+      ],
+      "max": [
+        51.90143966674805,
+        14.334192276000977,
+        131
+      ],
+      "area": 30204.340317169,
+      "volume": 30594.248549874243,
+      "triangles": 74172,
+      "vertices": 37088,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationErrors": 0,
+      "components": 1,
+      "degenerate": 0,
+      "duplicateFaces": 0,
+      "weldTolerance": 0.00000131,
+      "selfIntersection": "Not checked; inspect the model in your slicer.",
+      "independent": {
+        "parser": "Three.js STLLoader",
+        "validator": "Existing vase validator (separate implementation)",
+        "valid": true,
+        "dimensions": [
+          103.8028793334961,
+          17.33323884010315,
+          131
+        ],
+        "volume": 30594.248549874243
+      }
+    },
+    {
+      "shape": "cylinder",
+      "settings": {
+        "version": 1,
+        "shape": "cylinder",
+        "width": 100,
+        "height": 125,
+        "diameter": 80,
+        "angle": 60,
+        "min": 0.8,
+        "max": 3,
+        "lockAspect": true,
+        "fit": "cover",
+        "units": "mm",
+        "brightness": 0,
+        "contrast": 1,
+        "gamma": 1,
+        "black": 0,
+        "white": 1,
+        "invert": false,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "grayscale": "luma",
+        "background": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "frame": true,
+        "frameWidth": 3,
+        "frameThickness": 3,
+        "cornerRadius": 0,
+        "quality": "draft",
+        "customSamples": 300,
+        "seamBlend": 0.03,
+        "nightCurved": true
+      },
+      "bytes": 2310084,
+      "milliseconds": 201.8007,
+      "valid": true,
+      "errors": [],
+      "dimensions": [
+        85.98114013671875,
+        86,
+        131
+      ],
+      "min": [
+        -42.990570068359375,
+        -43,
+        0
+      ],
+      "max": [
+        42.990570068359375,
+        43,
+        131
+      ],
+      "area": 69394.48727606125,
+      "volume": 63821.42050165922,
+      "triangles": 46200,
+      "vertices": 23100,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationErrors": 0,
+      "components": 1,
+      "degenerate": 0,
+      "duplicateFaces": 0,
+      "weldTolerance": 0.00000131,
+      "selfIntersection": "Not checked; inspect the model in your slicer.",
+      "independent": {
+        "parser": "Three.js STLLoader",
+        "validator": "Existing vase validator (separate implementation)",
+        "valid": true,
+        "dimensions": [
+          85.98114013671875,
+          86,
+          131
+        ],
+        "volume": 63821.42050165922
+      }
+    },
+    {
+      "shape": "circle",
+      "settings": {
+        "version": 1,
+        "shape": "circle",
+        "width": 100,
+        "height": 125,
+        "diameter": 80,
+        "angle": 60,
+        "min": 0.8,
+        "max": 3,
+        "lockAspect": true,
+        "fit": "cover",
+        "units": "mm",
+        "brightness": 0,
+        "contrast": 1,
+        "gamma": 1,
+        "black": 0,
+        "white": 1,
+        "invert": false,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "grayscale": "luma",
+        "background": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "frame": true,
+        "frameWidth": 3,
+        "frameThickness": 3,
+        "cornerRadius": 0,
+        "quality": "draft",
+        "customSamples": 300,
+        "seamBlend": 0.03,
+        "nightCurved": true
+      },
+      "bytes": 4560084,
+      "milliseconds": 455.69320000000016,
+      "valid": true,
+      "errors": [],
+      "dimensions": [
+        106,
+        3,
+        106
+      ],
+      "min": [
+        -53,
+        -3,
+        0
+      ],
+      "max": [
+        53,
+        0,
+        106
+      ],
+      "area": 19135.737481746288,
+      "volume": 18683.047477306784,
+      "triangles": 91200,
+      "vertices": 45602,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationErrors": 0,
+      "components": 1,
+      "degenerate": 0,
+      "duplicateFaces": 0,
+      "weldTolerance": 0.00000106,
+      "selfIntersection": "Not checked; inspect the model in your slicer.",
+      "independent": {
+        "parser": "Three.js STLLoader",
+        "validator": "Existing vase validator (separate implementation)",
+        "valid": true,
+        "dimensions": [
+          106,
+          3,
+          106
+        ],
+        "volume": 18683.047477306784
+      }
+    },
+    {
+      "shape": "heart",
+      "settings": {
+        "version": 1,
+        "shape": "heart",
+        "width": 100,
+        "height": 125,
+        "diameter": 80,
+        "angle": 60,
+        "min": 0.8,
+        "max": 3,
+        "lockAspect": true,
+        "fit": "cover",
+        "units": "mm",
+        "brightness": 0,
+        "contrast": 1,
+        "gamma": 1,
+        "black": 0,
+        "white": 1,
+        "invert": false,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "grayscale": "luma",
+        "background": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "frame": true,
+        "frameWidth": 3,
+        "frameThickness": 3,
+        "cornerRadius": 0,
+        "quality": "draft",
+        "customSamples": 300,
+        "seamBlend": 0.03,
+        "nightCurved": true
+      },
+      "bytes": 4560084,
+      "milliseconds": 526.0177000000001,
+      "valid": true,
+      "errors": [],
+      "dimensions": [
+        105.99556732177734,
+        3,
+        130.996826171875
+      ],
+      "min": [
+        -52.99778366088867,
+        -3,
+        0
+      ],
+      "max": [
+        52.99778366088867,
+        0,
+        130.996826171875
+      ],
+      "area": 18956.13682194439,
+      "volume": 17901.012534279136,
+      "triangles": 91200,
+      "vertices": 45602,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationErrors": 0,
+      "components": 1,
+      "degenerate": 0,
+      "duplicateFaces": 0,
+      "weldTolerance": 0.00000130996826171875,
+      "selfIntersection": "Not checked; inspect the model in your slicer.",
+      "independent": {
+        "parser": "Three.js STLLoader",
+        "validator": "Existing vase validator (separate implementation)",
+        "valid": true,
+        "dimensions": [
+          105.99556732177734,
+          3,
+          130.996826171875
+        ],
+        "volume": 17901.012534279136
+      }
+    },
+    {
+      "shape": "nightlight",
+      "settings": {
+        "version": 1,
+        "shape": "nightlight",
+        "width": 100,
+        "height": 125,
+        "diameter": 80,
+        "angle": 60,
+        "min": 0.8,
+        "max": 3,
+        "lockAspect": true,
+        "fit": "cover",
+        "units": "mm",
+        "brightness": 0,
+        "contrast": 1,
+        "gamma": 1,
+        "black": 0,
+        "white": 1,
+        "invert": false,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "grayscale": "luma",
+        "background": 1,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "frame": true,
+        "frameWidth": 3,
+        "frameThickness": 3,
+        "cornerRadius": 0,
+        "quality": "draft",
+        "customSamples": 300,
+        "seamBlend": 0.03,
+        "nightCurved": true
+      },
+      "bytes": 3708684,
+      "milliseconds": 366.6794,
+      "valid": true,
+      "errors": [],
+      "dimensions": [
+        103.8028793334961,
+        17.33323884010315,
+        131
+      ],
+      "min": [
+        -51.90143966674805,
+        -2.999046564102173,
+        0
+      ],
+      "max": [
+        51.90143966674805,
+        14.334192276000977,
+        131
+      ],
+      "area": 30204.340317169,
+      "volume": 30594.248549874243,
+      "triangles": 74172,
+      "vertices": 37088,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationErrors": 0,
+      "components": 1,
+      "degenerate": 0,
+      "duplicateFaces": 0,
+      "weldTolerance": 0.00000131,
+      "selfIntersection": "Not checked; inspect the model in your slicer.",
+      "independent": {
+        "parser": "Three.js STLLoader",
+        "validator": "Existing vase validator (separate implementation)",
+        "valid": true,
+        "dimensions": [
+          103.8028793334961,
+          17.33323884010315,
+          131
+        ],
+        "volume": 30594.248549874243
+      }
+    }
+  ],
+  "benchmarks": [
+    {
+      "quality": "draft",
+      "triangles": 71996,
+      "vertices": 36000,
+      "bytes": 3599884,
+      "generationMs": 30.15639999999985,
+      "validationMs": 47.0320999999999,
+      "serializationMs": 13.420600000000377,
+      "totalMs": 90.60910000000013,
+      "valid": true,
+      "rssMiB": 279.67578125
+    },
+    {
+      "quality": "standard",
+      "triangles": 287996,
+      "vertices": 144000,
+      "bytes": 14399884,
+      "generationMs": 54.85709999999972,
+      "validationMs": 135.66809999999987,
+      "serializationMs": 24.345900000000256,
+      "totalMs": 214.87109999999984,
+      "valid": true,
+      "rssMiB": 307.6796875
+    },
+    {
+      "quality": "high",
+      "triangles": 799996,
+      "vertices": 400000,
+      "bytes": 39999884,
+      "generationMs": 97.90090000000009,
+      "validationMs": 394.09990000000016,
+      "serializationMs": 63.3748999999998,
+      "totalMs": 555.3757,
+      "valid": true,
+      "rssMiB": 350.73828125
+    },
+    {
+      "quality": "ultra",
+      "triangles": 2047996,
+      "vertices": 1024000,
+      "bytes": 102399884,
+      "generationMs": 332.61490000000003,
+      "validationMs": 1000.8562999999999,
+      "serializationMs": 169.09109999999964,
+      "totalMs": 1502.5622999999996,
+      "valid": true,
+      "rssMiB": 447.72265625
+    }
+  ]
+}

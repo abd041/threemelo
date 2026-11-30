@@ -1,0 +1,26 @@
+{
+  "environment": "Headless Chromium, local production export; browser emulation, not a physical device",
+  "measurements": [
+    {
+      "name": "Cold mobile scroll to WebGL ready",
+      "ms": 275
+    },
+    {
+      "name": "Explicit plot at resolution 60",
+      "ms": 293
+    },
+    {
+      "name": "Explicit plot at resolution 60",
+      "ms": 291
+    },
+    {
+      "name": "Explicit plot at resolution 60",
+      "ms": 276
+    },
+    {
+      "name": "Implicit sphere at resolution 28",
+      "ms": 432
+    }
+  ],
+  "initialWebglCanvasCount": 0
+}

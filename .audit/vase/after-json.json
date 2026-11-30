@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "mode": "hollow",
+  "profile": "classic",
+  "pattern": "vertical-ribs",
+  "section": "circle",
+  "height": 150,
+  "diameter": 90,
+  "baseDiameter": 64,
+  "opening": 54,
+  "neck": 60,
+  "neckHeight": 25,
+  "shoulder": 0.55,
+  "curvature": 0,
+  "taper": 0,
+  "flare": 0,
+  "wall": 2,
+  "bottom": 2,
+  "ribs": 24,
+  "depth": 1.4,
+  "intensity": 1,
+  "frequency": 5,
+  "twist": 0,
+  "phase": 0,
+  "smoothness": 1,
+  "sides": 6,
+  "rounding": 0.5,
+  "aspect": 1,
+  "petals": 6,
+  "petalDepth": 0.08,
+  "points": [
+    {
+      "t": 0,
+      "r": 0.72
+    },
+    {
+      "t": 0.35,
+      "r": 1
+    },
+    {
+      "t": 0.7,
+      "r": 0.8
+    },
+    {
+      "t": 1,
+      "r": 0.64
+    }
+  ],
+  "color": "#b5a2dd",
+  "material": "ceramic",
+  "density": 1.24,
+  "nozzle": 0.4,
+  "printerX": 220,
+  "printerY": 220,
+  "printerZ": 250
+}

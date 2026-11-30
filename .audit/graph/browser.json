@@ -1,0 +1,156 @@
+{
+  "checks": [
+    "Initial render, static SEO, clean console and initial screenshot",
+    "Explicit editing and analytical coordinate inspection",
+    "Independent expressions, invalid edits, visibility, history and reordering",
+    "Domain, resolution, color, opacity, wireframe and contours",
+    "All camera planes, projection, guides, touch and fullscreen",
+    "Parametric surfaces, curves, points and implicit generation",
+    "Parameter slider resampling and invalid parameter validation",
+    "Cursor insertion, function suggestions and keyboard editing",
+    "PNG variants and real surface exports roundtrip through Three.js loaders",
+    "Share restoration, local persistence and invalid links",
+    "Zero valid geometry, last valid preview and recovery",
+    "Responsive layouts and screenshots at nine widths",
+    "Automated accessibility in dark and light themes",
+    "WebGL context-loss fallback, retry and reset"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "responsive": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "exports": [
+    {
+      "format": "png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 228016
+    },
+    {
+      "format": "OBJ",
+      "vertices": 24192,
+      "bytes": 764235
+    },
+    {
+      "format": "STL",
+      "vertices": 24192,
+      "bytes": 403284
+    },
+    {
+      "format": "GLB",
+      "vertices": 4034,
+      "bytes": 194876
+    },
+    {
+      "format": "png-4k",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 660684
+    }
+  ],
+  "timings": [
+    {
+      "name": "Initial render, static SEO, clean console and initial screenshot",
+      "ms": 88
+    },
+    {
+      "name": "Explicit editing and analytical coordinate inspection",
+      "ms": 516
+    },
+    {
+      "name": "Independent expressions, invalid edits, visibility, history and reordering",
+      "ms": 1163
+    },
+    {
+      "name": "Domain, resolution, color, opacity, wireframe and contours",
+      "ms": 605
+    },
+    {
+      "name": "All camera planes, projection, guides, touch and fullscreen",
+      "ms": 576
+    },
+    {
+      "name": "Parametric surfaces, curves, points and implicit generation",
+      "ms": 10259
+    },
+    {
+      "name": "Parameter slider resampling and invalid parameter validation",
+      "ms": 2342
+    },
+    {
+      "name": "Cursor insertion, function suggestions and keyboard editing",
+      "ms": 528
+    },
+    {
+      "name": "PNG variants and real surface exports roundtrip through Three.js loaders",
+      "ms": 3928
+    },
+    {
+      "name": "Share restoration, local persistence and invalid links",
+      "ms": 1559
+    },
+    {
+      "name": "Zero valid geometry, last valid preview and recovery",
+      "ms": 697
+    },
+    {
+      "name": "Responsive layouts and screenshots at nine widths",
+      "ms": 1150
+    },
+    {
+      "name": "Automated accessibility in dark and light themes",
+      "ms": 2434
+    },
+    {
+      "name": "WebGL context-loss fallback, retry and reset",
+      "ms": 286
+    }
+  ],
+  "initialReadyMs": 1765
+}

@@ -10,11 +10,14 @@
     "test": "node --test tests/*.test.mjs",
     "audit:seo": "python scripts/audit-seo.py",
     "lint": "eslint app components lib tests scripts",
-    "typecheck": "tsc -p tsconfig.registry.json && tsc -p tsconfig.floor.json && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.registry.json && tsc -p tsconfig.floor.json && tsc -p tsconfig.json && tsc -p tsconfig.graph.json",
+    "test:graph:browser": "node scripts/graph-browser.mjs && node scripts/graph-edge-browser.mjs",
     "test:floor:browser": "node scripts/floor-browser-audit.mjs",
     "test:browser": "node scripts/browser-audit.mjs",
     "test:css:browser": "node scripts/css-studio-browser.mjs",
-    "test:gcode:browser": "node scripts/gcode-browser.mjs"
+    "test:gcode:browser": "node scripts/gcode-browser.mjs",
+    "test:vase:browser": "node scripts/vase-browser.mjs && node scripts/vase-edge-browser.mjs",
+    "test:lithophane:browser": "node scripts/lithophane-browser.mjs && node scripts/lithophane-edge-browser.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

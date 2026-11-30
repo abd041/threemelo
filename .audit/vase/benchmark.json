@@ -1,0 +1,36 @@
+{
+  "method": "Node v24, one warmup then 15 sequential runs; same 120 mm × 80 mm straight hollow cylinder, 2 mm radial wall and 3 mm base. Legacy and new default tessellation differ. CPU timings are not mobile-browser timings.",
+  "before": {
+    "triangles": 25088,
+    "generationAndValidation": {
+      "medianMs": 113.644,
+      "minMs": 91.07989999999995,
+      "maxMs": 240.47479999999996
+    },
+    "binarySTL": {
+      "medianMs": 5.64469999999983,
+      "minMs": 3.4241000000001804,
+      "maxMs": 17.661000000000058
+    }
+  },
+  "after": {
+    "triangles": 34584,
+    "generationAndValidation": {
+      "medianMs": 115.17960000000039,
+      "minMs": 68.10559999999987,
+      "maxMs": 183.10370000000012
+    },
+    "binarySTLWithFullValidation": {
+      "medianMs": 134.01649999999972,
+      "minMs": 112.40380000000005,
+      "maxMs": 326.47509999999966
+    },
+    "threeMFWithFullValidation": {
+      "medianMs": 400.15949999999975,
+      "minMs": 363.2312000000002,
+      "maxMs": 1320.9776000000002
+    },
+    "binaryBytes": 1729284,
+    "threeMFBytes": 253717
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "checks": [
+    "Initial model, static metadata and matching FAQ schema",
+    "Original sample upload and processed-image controls",
+    "Crop keyboard fields, cancel and confirm preserve original",
+    "Numeric draft and thickness validation preserve valid preview",
+    "All published shapes export independently parseable STL",
+    "Frame, corners, final-quality distinction and ASCII export",
+    "Cancel high-resolution generation without a stale download",
+    "Settings links and specifications contain no photo or filename",
+    "Upload byte validation, transparency and EXIF orientation",
+    "Context loss leaves exports available and reload restores preview",
+    "Presets preserve the processed photo aspect lock",
+    "Shared search label, Escape and keyboard shortcut remain usable",
+    "Nine responsive widths with no overflow and preview-first mobile",
+    "Automated WCAG checks in light and dark themes"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "responsive": [
+    {
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "violations": []
+    }
+  ],
+  "exports": [
+    {
+      "label": "after-flat",
+      "bytes": 4499884,
+      "triangles": 89996,
+      "dimensions": [
+        120,
+        2.5564680099487305,
+        120
+      ]
+    },
+    {
+      "label": "after-curved",
+      "bytes": 4499884,
+      "triangles": 89996,
+      "dimensions": [
+        116.43587112426758,
+        17.87967848777771,
+        120
+      ]
+    },
+    {
+      "label": "after-cylinder",
+      "bytes": 2160084,
+      "triangles": 43200,
+      "dimensions": [
+        84.66118240356445,
+        84.41264724731445,
+        120
+      ]
+    },
+    {
+      "label": "after-circle",
+      "bytes": 4500084,
+      "triangles": 90000,
+      "dimensions": [
+        120,
+        2.554446220397949,
+        120
+      ]
+    },
+    {
+      "label": "after-heart",
+      "bytes": 4500084,
+      "triangles": 90000,
+      "dimensions": [
+        119.99497985839844,
+        2.5555717945098877,
+        119.99708557128906
+      ]
+    },
+    {
+      "label": "after-nightlight",
+      "bytes": 4499884,
+      "triangles": 89996,
+      "dimensions": [
+        116.43587112426758,
+        17.87967848777771,
+        120
+      ]
+    },
+    {
+      "label": "after-ascii",
+      "bytes": 3543225,
+      "triangles": 16896,
+      "dimensions": [
+        126,
+        3,
+        126.00000000000001
+      ]
+    },
+    {
+      "label": "after-standard",
+      "bytes": 18120084,
+      "triangles": 362400,
+      "dimensions": [
+        126,
+        3,
+        126.00000000000001
+      ]
+    },
+    {
+      "label": "after-settings-spec",
+      "bytes": 4560084,
+      "triangles": 91200,
+      "dimensions": [
+        126,
+        3,
+        126.00000000000001
+      ]
+    },
+    {
+      "label": "after-context-loss",
+      "bytes": 4560084,
+      "triangles": 91200,
+      "dimensions": [
+        126,
+        3,
+        66
+      ]
+    }
+  ],
+  "outbound": []
+}

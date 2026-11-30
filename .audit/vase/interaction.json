@@ -1,0 +1,33 @@
+[
+  {
+    "action": "Cold desktop ready, including WebGL",
+    "ms": 760
+  },
+  {
+    "action": "Committed height update, including debounce",
+    "height": 160,
+    "ms": 360
+  },
+  {
+    "action": "Committed height update, including debounce",
+    "height": 170,
+    "ms": 859
+  },
+  {
+    "action": "Committed height update, including debounce",
+    "height": 180,
+    "ms": 1059
+  },
+  {
+    "action": "stl generation, full validation and download",
+    "ms": 528
+  },
+  {
+    "action": "3mf generation, full validation and download",
+    "ms": 658
+  },
+  {
+    "action": "Cold mobile preview activation after scrolling canvas into view",
+    "ms": 52
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "checks": [
+    "Eight-graph cap, independent invalid region and empty workspace",
+    "Worker cancellation, stale result invalidation and recovery",
+    "Repeated graph replacement releases GPU resources and stays bounded",
+    "Raycast inspection and keyboard-only expression editing",
+    "Verified incoming and outgoing local links, canonicals, sitemap and slash redirect",
+    "Blocked storage and WebGL initialization failure retain numerical tools"
+  ],
+  "memory": [
+    {
+      "iteration": 2,
+      "buffers": 11,
+      "textures": 8,
+      "usedHeapBytes": 8412204
+    },
+    {
+      "iteration": 12,
+      "buffers": 11,
+      "textures": 8,
+      "usedHeapBytes": 8790584
+    },
+    {
+      "iteration": 22,
+      "buffers": 11,
+      "textures": 8,
+      "usedHeapBytes": 8918240
+    }
+  ],
+  "engines": [
+    {
+      "name": "webkit",
+      "status": "failed",
+      "reason": "Browser operation exceeded 15000ms"
+    },
+    {
+      "name": "firefox",
+      "status": "unavailable",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    }
+  ],
+  "links": [
+    {
+      "path": "/",
+      "status": 200,
+      "canonical": "https://threemelo.com/",
+      "incoming": true
+    },
+    {
+      "path": "/tools/",
+      "status": 200,
+      "canonical": "https://threemelo.com/tools/",
+      "incoming": true
+    },
+    {
+      "path": "/3d-css-transform-generator/",
+      "status": 200,
+      "canonical": "https://threemelo.com/3d-css-transform-generator/",
+      "incoming": true
+    },
+    {
+      "path": "/3d-vase-generator/",
+      "status": 200,
+      "canonical": "https://threemelo.com/3d-vase-generator/",
+      "incoming": true
+    },
+    {
+      "path": "/3d-model-viewer/",
+      "status": 200,
+      "canonical": "https://threemelo.com/3d-model-viewer/",
+      "incoming": true
+    },
+    {
+      "path": "/3d-graphing-calculator/",
+      "status": 200,
+      "canonical": "https://threemelo.com/3d-graphing-calculator/",
+      "incoming": true
+    }
+  ]
+}

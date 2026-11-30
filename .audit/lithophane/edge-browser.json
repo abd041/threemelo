@@ -1,0 +1,150 @@
+{
+  "checks": [
+    "Pointer adjustments use coarse then settled preview meshes",
+    "All eight EXIF orientations match an independent decoder",
+    "Oversized file and decoded dimensions rejected without replacing image",
+    "Crop dialog keyboard focus, accessibility and Escape",
+    "No image data or filename is transmitted or persisted",
+    "WebGL unavailable still permits image preview and STL export"
+  ],
+  "orientation": [
+    {
+      "orientation": 1,
+      "width": 80,
+      "height": 40,
+      "actual": [
+        54,
+        182,
+        18,
+        255
+      ],
+      "reference": [
+        54.000400000000006,
+        182.44819999999999,
+        18.3388,
+        254.99999999999997
+      ]
+    },
+    {
+      "orientation": 2,
+      "width": 80,
+      "height": 40,
+      "actual": [
+        182,
+        54,
+        255,
+        18
+      ],
+      "reference": [
+        182.44819999999999,
+        54.000400000000006,
+        254.99999999999997,
+        18.3388
+      ]
+    },
+    {
+      "orientation": 3,
+      "width": 80,
+      "height": 40,
+      "actual": [
+        255,
+        18,
+        182,
+        54
+      ],
+      "reference": [
+        254.99999999999997,
+        18.3388,
+        182.44819999999999,
+        54.000400000000006
+      ]
+    },
+    {
+      "orientation": 4,
+      "width": 80,
+      "height": 40,
+      "actual": [
+        18,
+        255,
+        54,
+        182
+      ],
+      "reference": [
+        18.3388,
+        254.99999999999997,
+        54.000400000000006,
+        182.44819999999999
+      ]
+    },
+    {
+      "orientation": 5,
+      "width": 40,
+      "height": 80,
+      "actual": [
+        54,
+        18,
+        182,
+        255
+      ],
+      "reference": [
+        54.000400000000006,
+        18.3388,
+        182.44819999999999,
+        254.99999999999997
+      ]
+    },
+    {
+      "orientation": 6,
+      "width": 40,
+      "height": 80,
+      "actual": [
+        18,
+        54,
+        255,
+        182
+      ],
+      "reference": [
+        18.3388,
+        54.000400000000006,
+        254.99999999999997,
+        182.44819999999999
+      ]
+    },
+    {
+      "orientation": 7,
+      "width": 40,
+      "height": 80,
+      "actual": [
+        255,
+        182,
+        18,
+        54
+      ],
+      "reference": [
+        254.99999999999997,
+        182.44819999999999,
+        18.3388,
+        54.000400000000006
+      ]
+    },
+    {
+      "orientation": 8,
+      "width": 40,
+      "height": 80,
+      "actual": [
+        182,
+        255,
+        54,
+        18
+      ],
+      "reference": [
+        182.44819999999999,
+        254.99999999999997,
+        54.000400000000006,
+        18.3388
+      ]
+    }
+  ],
+  "requests": [],
+  "errors": []
+}

@@ -1,0 +1,3 @@
+import {presets} from '../../lib/vase/presets.ts';
+import {shareFragment} from '../../lib/vase/config.ts';
+export default function Gallery(){return <section className="v-gallery" aria-labelledby="vase-gallery-title"><span className="v-eyebrow">Fourteen ways to begin</span><h2 id="vase-gallery-title">Find your next form.</h2><p className="v-help">Each thumbnail is generated from its actual preset geometry. Open a design, then make it your own.</p><div className="v-gallery-grid">{presets.map(p=><a key={p.id} href={shareFragment(p.config)}><img src={`/vase-presets/${p.id}.webp`} alt={`${p.name} vase geometry`} width="240" height="240" loading="lazy"/><strong>{p.name}</strong><span>{p.description}</span></a>)}</div></section>;}

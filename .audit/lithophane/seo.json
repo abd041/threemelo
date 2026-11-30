@@ -1,0 +1,29 @@
+{
+  "title": "Lithophane Maker – Free Photo to STL Generator | ThreeMelo",
+  "description": "Turn any photo into a 3D printable lithophane. Customize shape, size and thickness, preview in 3D and download STL for free. No server uploads.",
+  "canonical": "https://threemelo.com/lithophane-maker/",
+  "robots": "index, follow",
+  "h1": [
+    "Free Online Lithophane Maker"
+  ],
+  "articleWords": 2048,
+  "guideWords": 1444,
+  "faqCount": 16,
+  "related": [
+    "/stl-viewer/",
+    "/stl-volume-calculator/",
+    "/3d-printing-cost-calculator/",
+    "/gcode-viewer/",
+    "/3d-vase-generator/",
+    "/3d-nameplate-generator/"
+  ],
+  "og": "https://threemelo.com/social/lithophane-maker.png",
+  "structured": [
+    "WebPage",
+    "WebApplication",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "sitemap": true,
+  "robotsTxt": "User-Agent: *\nAllow: /\n\nSitemap: https://threemelo.com/sitemap.xml\n"
+}

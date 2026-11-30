@@ -1,0 +1,17 @@
+[
+  {
+    "format": "obj",
+    "status": "loaded in ThreeMelo Model Viewer",
+    "statistics": "Format\nOBJ\nAnimation clips (not played)\n0\nFile size\n746.323 KB\nTriangles\n8,064\nVertex entries\n24,192\nUnique vertices\n4,034\nWidth\n4\nHeight\n4\nDepth\n4\nSurface area\n50.21 units²\nEstimated volume\n33.4364 units³\nEdge closure\nClosed / oriented\nDegenerate faces\n0"
+  },
+  {
+    "format": "stl",
+    "status": "loaded in ThreeMelo Model Viewer",
+    "statistics": "Format\nSTL\nAnimation clips (not played)\n0\nFile size\n393.832 KB\nTriangles\n8,064\nVertex entries\n24,192\nUnique vertices\n4,034\nWidth\n4\nHeight\n4\nDepth\n4\nSurface area\n50.21 units²\nEstimated volume\n33.4364 units³\nEdge closure\nClosed / oriented\nDegenerate faces\n0"
+  },
+  {
+    "format": "glb",
+    "status": "loaded in ThreeMelo Model Viewer",
+    "statistics": "Format\nGLB\nAnimation clips (not played)\n0\nFile size\n190.309 KB\nTriangles\n8,064\nVertex entries\n24,192\nUnique vertices\n4,034\nWidth\n4\nHeight\n4\nDepth\n4\nSurface area\n50.21 m²\nEstimated volume\n33.4364 m³\nEdge closure\nClosed / oriented\nDegenerate faces\n0"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "checks": [
+    "Initial geometry, SEO and actual preview",
+    "Numeric draft validation, committed update and undo/redo",
+    "Presets, patterns and geometry controls",
+    "Custom profile numeric and pointer editing, point insertion/removal",
+    "Camera controls, cutaway, wireframe, touch and fullscreen",
+    "Spiral envelope excludes physical wall and mass controls",
+    "Real binary/ASCII STL, 3MF, OBJ, JSON and PNG downloads",
+    "Named save/load/rename/delete and session restoration",
+    "Share roundtrip, valid import and malformed import rejection",
+    "Printer warning and coherent scale to fit",
+    "Nine responsive widths and mobile-first ordering",
+    "WCAG automated checks in dark and light themes",
+    "WebGL context loss leaves model export available and preview recovers"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "responsive": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "overflow": false
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "exports": [
+    {
+      "format": "stl",
+      "bytes": 1886484
+    },
+    {
+      "format": "ascii",
+      "bytes": 9640858
+    },
+    {
+      "format": "3mf",
+      "bytes": 349792
+    },
+    {
+      "format": "obj",
+      "bytes": 1575228
+    },
+    {
+      "format": "json",
+      "bytes": 846
+    },
+    {
+      "format": "png",
+      "bytes": 99970
+    }
+  ],
+  "threeMF": {
+    "errors": 0,
+    "unit": "millimeter",
+    "vertices": 18866,
+    "triangles": 37728,
+    "items": 1
+  },
+  "png": {
+    "width": 1020,
+    "height": 350
+  }
+}

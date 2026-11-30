@@ -1,0 +1,50 @@
+{
+  "mode": "Lighthouse mobile simulated throttling; local production static export; not field data",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "lcp": 1110,
+  "cls": 0.001264,
+  "tbt": 68.5,
+  "scriptResourceBytes": 484225,
+  "scriptTransferBytes": 146215,
+  "failures": [
+    {
+      "id": "first-contentful-paint",
+      "score": 0.99,
+      "value": "1.1 s"
+    },
+    {
+      "id": "total-blocking-time",
+      "score": 0.99,
+      "value": "70 ms"
+    },
+    {
+      "id": "max-potential-fid",
+      "score": 0.53,
+      "value": "240 ms"
+    },
+    {
+      "id": "interactive",
+      "score": 0.96,
+      "value": "2.9 s"
+    },
+    {
+      "id": "legacy-javascript-insight",
+      "score": 0.5,
+      "value": "Est savings of 12 KiB"
+    },
+    {
+      "id": "network-dependency-tree-insight",
+      "score": 0
+    },
+    {
+      "id": "render-blocking-insight",
+      "score": 0,
+      "value": "Est savings of 320 ms"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import {performance} from 'node:perf_hooks';
+import {vaseMesh,defaults as legacyDefaults} from '../lib/vase.mjs';
+import {meshMetrics} from '../lib/mesh-metrics.mjs';
+import {defaults} from '../lib/vase/config.ts';
+import {generateMesh} from '../lib/vase/geometry.ts';
+import {validateMesh} from '../lib/vase/validation.ts';
+import {binarySTL} from '../lib/vase/exports.ts';
+import {threeMF} from '../lib/vase/package-3mf.mjs';
+import {STLExporter} from 'three/addons/exporters/STLExporter.js';
+import {BufferGeometry,BufferAttribute,Mesh} from 'three';
+const median=values=>[...values].sort((a,b)=>a-b)[Math.floor(values.length/2)];
+function measure(fn){fn();const times=[];let result;for(let i=0;i<15;i++){const start=performance.now();result=fn();times.push(performance.now()-start);}return {medianMs:median(times),minMs:Math.min(...times),maxMs:Math.max(...times),result};}
+const oldConfig={...legacyDefaults,profile:'straight',height:120,diameter:80,wall:2,base:3,ripple:0},config={...defaults,profile:'straight',pattern:'smooth',height:120,diameter:80,wall:2,bottom:3};
+const before=measure(()=>{const positions=vaseMesh(oldConfig);return {positions,metrics:meshMetrics(positions)};}),after=measure(()=>{const mesh=generateMesh(config,'standard');return {mesh,metrics:validateMesh(mesh)};});
+const geometry=new BufferGeometry();geometry.setAttribute('position',new BufferAttribute(before.result.positions,3));const object=new Mesh(geometry);object.updateMatrixWorld();
+const oldExport=measure(()=>new STLExporter().parse(object,{binary:true})),newExport=measure(()=>binarySTL(after.result.mesh)),packageExport=measure(()=>threeMF(after.result.mesh));
+const summarize=r=>({medianMs:r.medianMs,minMs:r.minMs,maxMs:r.maxMs});
+const report={method:'Node v24, one warmup then 15 sequential runs; same 120 mm × 80 mm straight hollow cylinder, 2 mm radial wall and 3 mm base. Legacy and new default tessellation differ. CPU timings are not mobile-browser timings.',before:{triangles:before.result.metrics.triangles,generationAndValidation:summarize(before),binarySTL:summarize(oldExport)},after:{triangles:after.result.metrics.triangles,generationAndValidation:summarize(after),binarySTLWithFullValidation:summarize(newExport),threeMFWithFullValidation:summarize(packageExport),binaryBytes:newExport.result.byteLength,threeMFBytes:packageExport.result.length}};
+geometry.dispose();object.material.dispose();fs.writeFileSync('.audit/vase/benchmark.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));

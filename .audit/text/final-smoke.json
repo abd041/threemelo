@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "checks": [
+    "Decimal dimensions accepted; fractional segment counts rejected",
+    "Final mobile export preset controls",
+    "Known duplicate-outline mesh blocks STL and warns GLB",
+    "Mobile WCAG scans, both themes, with mesh warning",
+    "All 39 image assets return HTTP 200"
+  ]
+}

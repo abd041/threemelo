@@ -1,0 +1,121 @@
+{
+  "checks": [
+    "Nine responsive widths without page overflow",
+    "Grouped text history, buttons and keyboard shortcuts",
+    "Dirty reset confirmation and cancellation",
+    "Searchable fonts, Latin accents, unsupported glyph error persists through material changes",
+    "Numeric controls, colors, lighting, rotation, projections and all camera views",
+    "Physical width preserves millimeter sizing",
+    "Explicit browser save, restore and JSON round trip",
+    "Local static TTF worker conversion and font undo",
+    "All seven formats downloaded",
+    "GLB reimport materials and meter units; STL reimport matches millimeters",
+    "Dialog Escape and focus restoration",
+    "Empty state and recovery"
+  ],
+  "errors": [],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "exports": [
+    {
+      "format": "png",
+      "bytes": 34112
+    },
+    {
+      "format": "webp",
+      "bytes": 10472
+    },
+    {
+      "format": "jpg",
+      "bytes": 13950
+    },
+    {
+      "format": "glb",
+      "bytes": 853332
+    },
+    {
+      "format": "obj",
+      "bytes": 3976418
+    },
+    {
+      "format": "stl",
+      "bytes": 504684
+    },
+    {
+      "format": "json",
+      "bytes": 1183
+    }
+  ],
+  "glb": {
+    "dimensionsMeters": [
+      0.2170504629611969,
+      0.03237150236964226,
+      0.008700001053512096
+    ],
+    "materials": [
+      "front",
+      "sides"
+    ]
+  },
+  "stl": {
+    "dimensionsMillimeters": [
+      217.0504608154297,
+      32.37150192260742,
+      8.700000762939453
+    ],
+    "triangles": 10092
+  },
+  "title": "Free 3D Text Generator – Create 3D Text Online | ThreeMelo",
+  "description": "Create 3D text online for free. Customize fonts, colors, depth and metallic effects. Download transparent PNG, GLB or STL files without signing up.",
+  "schema": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://threemelo.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Creative & developer tools\",\"item\":\"https://threemelo.com/tools/#creative-and-developer-tools\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"3D Text Generator\",\"item\":\"https://threemelo.com/3d-text-generator/\"}]}",
+    "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebApplication\",\"name\":\"ThreeMelo 3D Text Generator\",\"url\":\"https://threemelo.com/3d-text-generator/\",\"applicationCategory\":\"DesignApplication\",\"operatingSystem\":\"Any\",\"browserRequirements\":\"WebGL for preview and image exports\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is the 3D text generator free?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. All available controls and exports are free, with no account, watermark or subscription required.\"}},{\"@type\":\"Question\",\"name\":\"Can I download transparent 3D text?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Choose PNG or WebP in the export panel and enable Transparent image. Transparency removes the scene background and ground. JPEG always uses an opaque background.\"}},{\"@type\":\"Question\",\"name\":\"How do I make gold or chrome text?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Choose Gold or Chrome from the material presets. Adjust metalness, roughness and the lighting preset to change the reflections. Presets preserve your text and geometry.\"}},{\"@type\":\"Question\",\"name\":\"Can I use my own font?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Load a static TTF or OTF file up to 2 MB with at most 4,096 glyphs. Variable fonts and font collections are not supported. Check the font license before using or distributing your design.\"}},{\"@type\":\"Question\",\"name\":\"Which languages and symbols are supported?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Support depends on the selected font. Gentilis covers more Latin accents than the other bundled families. Complex scripts, emoji and uncomposed combining marks are unsupported. Missing characters produce an error instead of being silently removed.\"}},{\"@type\":\"Question\",\"name\":\"Can I create multiple lines of text?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, up to 12 lines and 240 characters. Use alignment, letter spacing and line spacing to arrange the text. Very detailed text may exceed the geometry budget; reduce detail or shorten it.\"}},{\"@type\":\"Question\",\"name\":\"Are my text and uploaded fonts private?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Text, font conversion, geometry and exports are processed in your browser. No project upload is required. Explicit local saves use browser storage; downloadable project files can include the converted local font.\"}},{\"@type\":\"Question\",\"name\":\"Which format should I download?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Use PNG or WebP for images with transparency, JPEG for opaque graphics, GLB for editable geometry and materials, OBJ for geometry interoperability, STL for slicers, and JSON to reopen your design in this editor.\"}},{\"@type\":\"Question\",\"name\":\"Can I 3D print the text?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"STL exports use millimeter coordinates, but STL does not store a unit label. Set millimeters when importing. Letters and disconnected glyph islands remain separate solids. Check dimensions, intersections and thin features in your slicer; passing edge checks is not a printing guarantee.\"}},{\"@type\":\"Question\",\"name\":\"Why does my GLB look different in another viewer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"GLB includes geometry, material colors, metalness and roughness. The editor’s studio lights, environment reflections, background and ground are not embedded. Your viewer’s lighting and tone mapping affect the appearance.\"}},{\"@type\":\"Question\",\"name\":\"How do I save and reopen a design?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Open Project to save explicitly in this browser, restore a local save, or download and import a project JSON file. Download a backup before clearing browser data. Legacy text projects are migrated with safe bevel limits.\"}},{\"@type\":\"Question\",\"name\":\"Why is the preview slow or unavailable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Choose Performance quality, disable shadows, lower curve resolution or bevel segments, and shorten the text. WebGL is required for the preview and image exports. Supported text can still be processed in a worker for STL when the preview is unavailable.\"}}]}]}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://threemelo.com/#organization\",\"name\":\"ThreeMelo\",\"url\":\"https://threemelo.com/\",\"logo\":\"https://threemelo.com/brand-mark.svg\",\"email\":\"everydaytools.pro@gmail.com\",\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"everydaytools.pro@gmail.com\",\"url\":\"https://threemelo.com/contact/\",\"availableLanguage\":\"English\"}}"
+  ]
+}

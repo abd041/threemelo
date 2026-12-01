@@ -1,0 +1,18 @@
+{
+  "text": "ThreeMelo\nABOP 123",
+  "font": "gentilis_bold",
+  "size": 1.05,
+  "depth": 0.33,
+  "bevel": 0.05,
+  "spacing": 0.09,
+  "align": "right",
+  "front": "#8292ff",
+  "side": "#313678",
+  "metalness": 0.25,
+  "roughness": 0.3,
+  "background": "#eeeeff",
+  "transparent": true,
+  "light": 2.7,
+  "rotation": -36,
+  "spin": false
+}

@@ -1,0 +1,11 @@
+{
+  "idleScheduledFrames": 0,
+  "materialGeometryJobs": 0,
+  "sliderGestureUndo": true,
+  "rotatingScheduledFrames": 31,
+  "reducedMotionScheduledFrames": 0,
+  "offscreenScheduledFrames": 0,
+  "measuredEvents": 33,
+  "maxEventDuration": 160,
+  "measurement": "Unthrottled desktop Event Timing sample, threshold 16 ms. Not field INP."
+}

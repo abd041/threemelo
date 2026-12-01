@@ -1,0 +1,95 @@
+[
+  {
+    "mode": "mobile",
+    "cpuBenchmarkIndex": 3237,
+    "measurement": "Lighthouse simulated mobile",
+    "scores": {
+      "performance": 91,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 1334.912,
+    "cls": 0,
+    "tbt": 377,
+    "failures": [
+      {
+        "id": "first-contentful-paint",
+        "value": "1.3 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "value": "380 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "440 ms"
+      },
+      {
+        "id": "interactive",
+        "value": "4.6 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "value": "3.2 s"
+      },
+      {
+        "id": "bootup-time",
+        "value": "1.9 s"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 99 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight",
+        "value": "Est savings of 440 ms"
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "cpuBenchmarkIndex": 2751,
+    "measurement": "Desktop unthrottled local run",
+    "scores": {
+      "performance": 90,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 384.873,
+    "cls": 0.00106,
+    "tbt": 253.44199999999995,
+    "failures": [
+      {
+        "id": "total-blocking-time",
+        "value": "250 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "240 ms"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 99 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight"
+      }
+    ]
+  }
+]

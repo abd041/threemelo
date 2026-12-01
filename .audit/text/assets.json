@@ -1,0 +1,236 @@
+[
+  {
+    "path": "public/text-presets/black-metal-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 2886
+  },
+  {
+    "path": "public/text-presets/black-metal.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 6454
+  },
+  {
+    "path": "public/text-presets/bronze-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4404
+  },
+  {
+    "path": "public/text-presets/bronze.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9294
+  },
+  {
+    "path": "public/text-presets/candy-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4438
+  },
+  {
+    "path": "public/text-presets/candy.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9252
+  },
+  {
+    "path": "public/text-presets/chrome-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 3906
+  },
+  {
+    "path": "public/text-presets/chrome.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 8564
+  },
+  {
+    "path": "public/text-presets/classic-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4868
+  },
+  {
+    "path": "public/text-presets/classic.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 10554
+  },
+  {
+    "path": "public/text-presets/copper-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4472
+  },
+  {
+    "path": "public/text-presets/copper.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9652
+  },
+  {
+    "path": "public/text-presets/emerald-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4338
+  },
+  {
+    "path": "public/text-presets/emerald.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9084
+  },
+  {
+    "path": "public/text-presets/gold-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4574
+  },
+  {
+    "path": "public/text-presets/gold.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 10208
+  },
+  {
+    "path": "public/text-presets/ice-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4244
+  },
+  {
+    "path": "public/text-presets/ice.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 8630
+  },
+  {
+    "path": "public/text-presets/lava-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4674
+  },
+  {
+    "path": "public/text-presets/lava.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9852
+  },
+  {
+    "path": "public/text-presets/matte-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 3612
+  },
+  {
+    "path": "public/text-presets/matte.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 7352
+  },
+  {
+    "path": "public/text-presets/midnight-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4024
+  },
+  {
+    "path": "public/text-presets/midnight.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 8412
+  },
+  {
+    "path": "public/text-presets/neon-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4386
+  },
+  {
+    "path": "public/text-presets/neon.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9308
+  },
+  {
+    "path": "public/text-presets/ocean-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4630
+  },
+  {
+    "path": "public/text-presets/ocean.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9806
+  },
+  {
+    "path": "public/text-presets/pearl-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 3320
+  },
+  {
+    "path": "public/text-presets/pearl.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 6364
+  },
+  {
+    "path": "public/text-presets/rose-gold-small.webp",
+    "width": 256,
+    "height": 144,
+    "bytes": 4348
+  },
+  {
+    "path": "public/text-presets/rose-gold.webp",
+    "width": 512,
+    "height": 288,
+    "bytes": 9232
+  },
+  {
+    "path": "public/text-fonts/gentilis.webp",
+    "width": 512,
+    "height": 192,
+    "bytes": 9408
+  },
+  {
+    "path": "public/text-fonts/gentilis_bold.webp",
+    "width": 512,
+    "height": 192,
+    "bytes": 9158
+  },
+  {
+    "path": "public/text-fonts/helvetiker.webp",
+    "width": 512,
+    "height": 192,
+    "bytes": 8840
+  },
+  {
+    "path": "public/text-fonts/helvetiker_bold.webp",
+    "width": 512,
+    "height": 192,
+    "bytes": 8112
+  },
+  {
+    "path": "public/text-fonts/optimer.webp",
+    "width": 512,
+    "height": 192,
+    "bytes": 8684
+  },
+  {
+    "path": "public/text-fonts/optimer_bold.webp",
+    "width": 512,
+    "height": 192,
+    "bytes": 8588
+  },
+  {
+    "path": "public/og/3d-text-generator.png",
+    "width": 1200,
+    "height": 630,
+    "bytes": 117712
+  }
+]

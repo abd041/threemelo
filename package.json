@@ -17,7 +17,9 @@
     "test:css:browser": "node scripts/css-studio-browser.mjs",
     "test:gcode:browser": "node scripts/gcode-browser.mjs",
     "test:vase:browser": "node scripts/vase-browser.mjs && node scripts/vase-edge-browser.mjs",
-    "test:lithophane:browser": "node scripts/lithophane-browser.mjs && node scripts/lithophane-edge-browser.mjs"
+    "test:lithophane:browser": "node scripts/lithophane-browser.mjs && node scripts/lithophane-edge-browser.mjs",
+    "test:text:browser": "node scripts/text-browser.mjs && node scripts/text-edge-browser.mjs && node scripts/text-interaction.mjs",
+    "audit:text:performance": "node scripts/text-performance.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

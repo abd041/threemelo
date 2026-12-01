@@ -1,0 +1,130 @@
+{
+  "checks": [
+    "Five image sizes through 4K: decoded dimensions, alpha, nonempty pixels, framing, budget rejection and viewport restoration",
+    "Top-view fitted image export remains valid",
+    "Camera restores even when geometry is unchanged",
+    "Invalid imports and fonts leave the design intact",
+    "Storage quota failure still allows portable project backup",
+    "Fullscreen opens and closes",
+    "Rapid edits settle on latest text; repeated edits retain one canvas and measured heap",
+    "Context loss retains worker STL export and preview reload recovers",
+    "Static content, 12 matching FAQ entries and title metadata",
+    "Every page link returns HTTP 200",
+    "No-WebGL startup still exports valid STL"
+  ],
+  "images": [
+    {
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "bytes": 39174,
+      "filledPixels": 15730,
+      "alphaBounds": [
+        69,
+        218,
+        463,
+        297
+      ],
+      "channels": 4
+    },
+    {
+      "format": "png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 143718,
+      "filledPixels": 73394,
+      "alphaBounds": [
+        124,
+        876,
+        982,
+        1048
+      ],
+      "channels": 4
+    },
+    {
+      "format": "webp",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 48966,
+      "filledPixels": 192908,
+      "alphaBounds": [
+        324,
+        413,
+        1730,
+        692
+      ],
+      "channels": 4
+    },
+    {
+      "format": "jpg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 103141,
+      "filledPixels": 4194304,
+      "alphaBounds": [
+        0,
+        0,
+        2047,
+        2047
+      ],
+      "channels": 4
+    },
+    {
+      "format": "png",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 724316,
+      "filledPixels": 766448,
+      "alphaBounds": [
+        648,
+        826,
+        3460,
+        1385
+      ],
+      "channels": 4
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "area": "page",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "area": "export-dialog",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "area": "page",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "area": "export-dialog",
+      "violations": []
+    }
+  ],
+  "requests": [],
+  "errors": [],
+  "heap": {
+    "before": 7850884,
+    "after": 7669672,
+    "growth": -181212,
+    "cycles": 12
+  },
+  "contentWords": 1002,
+  "totalContentWords": 1302,
+  "links": [
+    "/",
+    "/tools/",
+    "/3d-nameplate-generator/",
+    "/glb-viewer/",
+    "/obj-viewer/",
+    "/stl-viewer/",
+    "/3d-keychain-generator/",
+    "/3d-logo-generator/",
+    "/contact/"
+  ]
+}

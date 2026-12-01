@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "config": {
+    "version": 2,
+    "text": "ThreeMelo",
+    "font": "helvetiker_bold",
+    "size": 30,
+    "depth": 7.5,
+    "bevelEnabled": true,
+    "bevelSize": 0.6,
+    "bevelThickness": 0.6,
+    "bevelSegments": 3,
+    "curveSegments": 8,
+    "spacing": 1.2,
+    "lineHeight": 1.45,
+    "align": "center",
+    "front": "#c4b5fd",
+    "side": "#6d28d9",
+    "metalness": 0.45,
+    "roughness": 0.24,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "background": "#121827",
+    "transparent": false,
+    "environment": 1.2,
+    "ambient": 1,
+    "key": 3,
+    "fill": 1.4,
+    "rim": 2,
+    "lighting": "studio",
+    "ground": false,
+    "grid": false,
+    "shadows": false,
+    "projection": "perspective",
+    "view": "iso",
+    "rotationX": 0,
+    "rotationY": 0,
+    "rotationZ": 0,
+    "spin": false,
+    "quality": "balanced",
+    "printMode": false,
+    "targetWidth": 150
+  },
+  "customFont": null,
+  "camera": {
+    "position": [
+      50.702137256003915,
+      32.59423109314537,
+      185.42906201005513
+    ],
+    "target": [
+      0,
+      0,
+      4.350000381469727
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "zoom": 1
+  }
+}

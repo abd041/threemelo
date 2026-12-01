@@ -1,0 +1,72 @@
+{
+  "checks": [
+    "Six fonts and multiline text",
+    "Alignment and all eight sliders",
+    "Colors, transparency and autorotation",
+    "All eight presets, history, fit and local save/load",
+    "Five exports and project round trip"
+  ],
+  "errors": [],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "format": "png",
+      "bytes": 87564
+    },
+    {
+      "format": "jpg",
+      "bytes": 54816
+    },
+    {
+      "format": "glb",
+      "bytes": 380004
+    },
+    {
+      "format": "obj",
+      "bytes": 1745875
+    },
+    {
+      "format": "stl",
+      "bytes": 182484
+    }
+  ],
+  "accessibility": [],
+  "title": "3D Text Generator – Create & Download 3D Text Online Free | ThreeMelo"
+}

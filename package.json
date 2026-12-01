@@ -19,7 +19,9 @@
     "test:vase:browser": "node scripts/vase-browser.mjs && node scripts/vase-edge-browser.mjs",
     "test:lithophane:browser": "node scripts/lithophane-browser.mjs && node scripts/lithophane-edge-browser.mjs",
     "test:text:browser": "node scripts/text-browser.mjs && node scripts/text-edge-browser.mjs && node scripts/text-interaction.mjs",
-    "audit:text:performance": "node scripts/text-performance.mjs"
+    "audit:text:performance": "node scripts/text-performance.mjs",
+    "test:stl:browser": "node scripts/stl-browser.mjs && node scripts/stl-edge-browser.mjs",
+    "audit:stl:performance": "node --expose-gc scripts/stl-performance.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

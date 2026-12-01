@@ -1,0 +1,45 @@
+{
+  "widths": [
+    {
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "overflow": false
+    }
+  ],
+  "files": [
+    {
+      "file": "cube.stl",
+      "stats": "Model information\n\nSTL coordinates have no inherent units. Dimensions are original axis-aligned bounds × applied scale, before rotation.\n\nFormat\nBinary\nFile size\n0.667969 KB\nTriangles\n12\nVertex entries\n36\nUnique vertices\n8\nWidth\n10\nHeight\n10\nDepth\n10\nSurface area\n600 units²\nEstimated volume\n1,000 units³\nEdge closure\nClosed / oriented\nDegenerate faces\n0\n\nClosure uses exact coordinate matching for meshes up to 100,000 triangles. It does not prove printability, detect self-intersections or guarantee physically correct volume.",
+      "status": "Model loaded locally."
+    },
+    {
+      "file": "cube-ascii.stl",
+      "stats": "Model information\n\nSTL coordinates have no inherent units. Dimensions are original axis-aligned bounds × applied scale, before rotation.\n\nFormat\nASCII\nFile size\n1.27441 KB\nTriangles\n12\nVertex entries\n36\nUnique vertices\n8\nWidth\n10\nHeight\n10\nDepth\n10\nSurface area\n600 units²\nEstimated volume\n1,000 units³\nEdge closure\nClosed / oriented\nDegenerate faces\n0\n\nClosure uses exact coordinate matching for meshes up to 100,000 triangles. It does not prove printability, detect self-intersections or guarantee physically correct volume.",
+      "status": "Model loaded locally."
+    }
+  ],
+  "errors": []
+}

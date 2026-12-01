@@ -1,0 +1,101 @@
+[
+  {
+    "mode": "mobile",
+    "cpuBenchmarkIndex": 3188,
+    "measurement": "Simulated mobile laboratory run",
+    "scores": {
+      "performance": 83,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 4653.934499999999,
+    "cls": 0.021346,
+    "tbtMs": 6,
+    "transferBytes": 637986,
+    "failures": [
+      {
+        "id": "first-contentful-paint",
+        "value": "1.7 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "value": "4.7 s"
+      },
+      {
+        "id": "interactive",
+        "value": "4.7 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "value": "Est savings of 39 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 125 KiB"
+      },
+      {
+        "id": "cache-insight",
+        "value": "Est savings of 549 KiB"
+      },
+      {
+        "id": "document-latency-insight",
+        "value": "Est savings of 49 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 43 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight",
+        "value": "Est savings of 590 ms"
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "cpuBenchmarkIndex": 2982.5,
+    "measurement": "Unthrottled local desktop laboratory run",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 219.577,
+    "cls": 0.000726,
+    "tbtMs": 0,
+    "transferBytes": 678593,
+    "failures": [
+      {
+        "id": "unused-css-rules",
+        "value": "Est savings of 40 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 125 KiB"
+      },
+      {
+        "id": "cache-insight",
+        "value": "Est savings of 588 KiB"
+      },
+      {
+        "id": "document-latency-insight",
+        "value": "Est savings of 49 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 43 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight"
+      }
+    ]
+  }
+]

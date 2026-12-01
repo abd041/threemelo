@@ -1,0 +1,131 @@
+{
+  "sizes": [
+    {
+      "bytes": 99984,
+      "loadMs": 175.2931000000001,
+      "orbitMs": 151.29230000000007,
+      "binaryExportMs": 158.45229999999992,
+      "heartbeatTicks": 33,
+      "maxHeartbeatGapMs": 99.5,
+      "heap": {
+        "used": 8350858,
+        "total": 9398150
+      }
+    },
+    {
+      "bytes": 999984,
+      "loadMs": 98.69990000000007,
+      "orbitMs": 149.60320000000024,
+      "binaryExportMs": 165.43060000000014,
+      "heartbeatTicks": 36,
+      "maxHeartbeatGapMs": 26.900000002235174,
+      "heap": {
+        "used": 9739993,
+        "total": 10432069
+      }
+    },
+    {
+      "bytes": 4999984,
+      "loadMs": 338.7455,
+      "orbitMs": 151.32789999999977,
+      "binaryExportMs": 260.5074000000004,
+      "heartbeatTicks": 55,
+      "maxHeartbeatGapMs": 25.699999999254942,
+      "heap": {
+        "used": 15568629,
+        "total": 16454213
+      }
+    },
+    {
+      "bytes": 9999984,
+      "loadMs": 353.38989999999967,
+      "orbitMs": 152.10069999999996,
+      "binaryExportMs": 400.6001999999994,
+      "heartbeatTicks": 65,
+      "maxHeartbeatGapMs": 25.900000002235174,
+      "heap": {
+        "used": 22839419,
+        "total": 23916327
+      }
+    },
+    {
+      "bytes": 24999984,
+      "loadMs": 824.5740000000005,
+      "orbitMs": 158.64599999999973,
+      "binaryExportMs": 620.7942999999996,
+      "heartbeatTicks": 110,
+      "maxHeartbeatGapMs": 30.399999998509884,
+      "heap": {
+        "used": 44506163,
+        "total": 45254183
+      }
+    },
+    {
+      "bytes": 50000084,
+      "loadMs": 1351.7684999999992,
+      "orbitMs": 143.0636000000004,
+      "binaryExportMs": 1174.1932000000006,
+      "heartbeatTicks": 173,
+      "maxHeartbeatGapMs": 41.30000000074506,
+      "heap": {
+        "used": 80049677,
+        "total": 80729389
+      }
+    }
+  ],
+  "memory": [
+    {
+      "stage": "before repeated uploads",
+      "heap": {
+        "used": 8096537,
+        "total": 8992445
+      }
+    },
+    {
+      "stage": "after 5 replacements",
+      "heap": {
+        "used": 8176205,
+        "total": 8992445
+      }
+    },
+    {
+      "stage": "after 10 replacements",
+      "heap": {
+        "used": 8226609,
+        "total": 8992445
+      }
+    },
+    {
+      "stage": "after 15 replacements",
+      "heap": {
+        "used": 8252578,
+        "total": 8992362
+      }
+    },
+    {
+      "stage": "after 20 replacements",
+      "heap": {
+        "used": 8280038,
+        "total": 8992362
+      }
+    }
+  ],
+  "checks": [
+    "Main thread heartbeat present at 99984 bytes",
+    "Main thread heartbeat present at 999984 bytes",
+    "Main thread heartbeat present at 4999984 bytes",
+    "Main thread heartbeat present at 9999984 bytes",
+    "Main thread heartbeat present at 24999984 bytes",
+    "Main thread heartbeat present at 50000084 bytes",
+    "Twenty uploads do not retain unbounded JS heap",
+    "Cancel and replacement cannot install stale worker results",
+    "Fullscreen enters",
+    "Fullscreen exits",
+    "Canvas keyboard orbit and zoom",
+    "Canvas captures touch gestures",
+    "Page scrolling outside canvas remains available",
+    "WebGL context loss/restoration",
+    "No exceptions during large-file, touch or context-loss tests"
+  ],
+  "errors": []
+}

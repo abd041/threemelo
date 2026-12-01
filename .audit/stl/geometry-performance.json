@@ -1,0 +1,147 @@
+{
+  "environment": {
+    "node": "v24.4.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "results": [
+    {
+      "bytes": 99984,
+      "triangles": 1998,
+      "parseMs": 2.2774,
+      "analysisMs": 15.980500000000006,
+      "binaryExportMs": 8.4859,
+      "exportBytes": 99984,
+      "topology": "completed",
+      "memoryBefore": {
+        "rss": 76316672,
+        "heapTotal": 12488704,
+        "heapUsed": 9962864,
+        "external": 13585816,
+        "arrayBuffers": 10519
+      },
+      "memoryAfter": {
+        "rss": 76902400,
+        "heapTotal": 16158720,
+        "heapUsed": 12200040,
+        "external": 10230742,
+        "arrayBuffers": 390355
+      }
+    },
+    {
+      "bytes": 999984,
+      "triangles": 19998,
+      "parseMs": 3.302599999999998,
+      "analysisMs": 84.64699999999999,
+      "binaryExportMs": 34.330899999999986,
+      "exportBytes": 999984,
+      "topology": "completed",
+      "memoryBefore": {
+        "rss": 76214272,
+        "heapTotal": 15634432,
+        "heapUsed": 9985664,
+        "external": 10311735,
+        "arrayBuffers": 282379
+      },
+      "memoryAfter": {
+        "rss": 99004416,
+        "heapTotal": 33677312,
+        "heapUsed": 16170520,
+        "external": 13003647,
+        "arrayBuffers": 4082251
+      }
+    },
+    {
+      "bytes": 4999984,
+      "triangles": 99998,
+      "parseMs": 5.112299999999976,
+      "analysisMs": 296.1066,
+      "binaryExportMs": 108.42150000000004,
+      "exportBytes": 4999984,
+      "topology": "completed",
+      "memoryBefore": {
+        "rss": 94220288,
+        "heapTotal": 30314496,
+        "heapUsed": 10036272,
+        "external": 13003647,
+        "arrayBuffers": 2730379
+      },
+      "memoryAfter": {
+        "rss": 161734656,
+        "heapTotal": 80801792,
+        "heapUsed": 53158224,
+        "external": 24031735,
+        "arrayBuffers": 20010339
+      }
+    },
+    {
+      "bytes": 9999984,
+      "triangles": 199998,
+      "parseMs": 8.377200000000016,
+      "analysisMs": 255.89059999999995,
+      "binaryExportMs": 263.3393000000001,
+      "exportBytes": 9999984,
+      "topology": "not analyzed (complexity cap)",
+      "memoryBefore": {
+        "rss": 135491584,
+        "heapTotal": 48402432,
+        "heapUsed": 10042400,
+        "external": 24031735,
+        "arrayBuffers": 13610379
+      },
+      "memoryAfter": {
+        "rss": 172675072,
+        "heapTotal": 48402432,
+        "heapUsed": 10823664,
+        "external": 45831655,
+        "arrayBuffers": 50810259
+      }
+    },
+    {
+      "bytes": 24999984,
+      "triangles": 499998,
+      "parseMs": 18.35050000000001,
+      "analysisMs": 566.913,
+      "binaryExportMs": 474.5803000000001,
+      "exportBytes": 24999984,
+      "topology": "not analyzed (complexity cap)",
+      "memoryBefore": {
+        "rss": 162803712,
+        "heapTotal": 44994560,
+        "heapUsed": 10043224,
+        "external": 45839847,
+        "arrayBuffers": 37218555
+      },
+      "memoryAfter": {
+        "rss": 225083392,
+        "heapTotal": 44994560,
+        "heapUsed": 14938568,
+        "external": 78040619,
+        "arrayBuffers": 103019223
+      }
+    },
+    {
+      "bytes": 50000084,
+      "triangles": 1000000,
+      "parseMs": 40.45250000000033,
+      "analysisMs": 1188.7995,
+      "binaryExportMs": 946.7187999999996,
+      "exportBytes": 50000084,
+      "topology": "not analyzed (complexity cap)",
+      "memoryBefore": {
+        "rss": 204484608,
+        "heapTotal": 44732416,
+        "heapUsed": 10044984,
+        "external": 78040619,
+        "arrayBuffers": 68018571
+      },
+      "memoryAfter": {
+        "rss": 333197312,
+        "heapTotal": 44994560,
+        "heapUsed": 17902200,
+        "external": 146040207,
+        "arrayBuffers": 211018911
+      }
+    }
+  ]
+}

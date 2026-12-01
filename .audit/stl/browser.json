@@ -1,0 +1,242 @@
+{
+  "checks": [
+    "STL page returns 200",
+    "Cube sample metrics",
+    "dark 1920px has no horizontal overflow",
+    "dark 1440px has no horizontal overflow",
+    "dark 1024px has no horizontal overflow",
+    "dark 768px has no horizontal overflow",
+    "dark 430px has no horizontal overflow",
+    "dark 390px has no horizontal overflow",
+    "dark 360px has no horizontal overflow",
+    "light 1920px has no horizontal overflow",
+    "light 1440px has no horizontal overflow",
+    "light 1024px has no horizontal overflow",
+    "light 768px has no horizontal overflow",
+    "light 430px has no horizontal overflow",
+    "light 390px has no horizontal overflow",
+    "light 360px has no horizontal overflow",
+    "Binary upload and linear/squared/cubed unit conversion",
+    "All display controls, dimension overlays and seven orientations",
+    "Raycast vertex measurement survives scaling/rotation/translation and reset; copy/delete",
+    "Stopping measurement clears an unfinished point",
+    "Nonuniform scale, center, ground, clipping axes/inversion/reset and overhang controls",
+    "stl reopened axis 0",
+    "stl reopened axis 1",
+    "stl reopened axis 2",
+    "ascii reopened axis 0",
+    "ascii reopened axis 1",
+    "ascii reopened axis 2",
+    "obj reopened axis 0",
+    "obj reopened axis 1",
+    "obj reopened axis 2",
+    "glb reopened axis 0",
+    "glb reopened axis 1",
+    "glb reopened axis 2",
+    "PNG screenshot signature",
+    "Screenshot overlay toggle changes output",
+    "Inspection JSON uses selected units",
+    "Malformed file preserves previous model; ASCII replacement clears measurements and source units",
+    "Automated accessibility checks in dark/light themes",
+    "Sample knot, remove and workspace reset",
+    "SEO title",
+    "Canonical URL",
+    "Indexable content and structured data in initial HTML",
+    "No noindex",
+    "Sitemap inclusion",
+    "All page internal links resolve",
+    "WebGL fallback retains text analysis",
+    "No browser JavaScript exceptions",
+    "No WebGL shader/console errors",
+    "No file/geometry network transmission during use"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "widths": [
+    {
+      "theme": "dark",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "format": "stl",
+      "bytes": 684,
+      "dimensions": [
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "format": "ascii",
+      "bytes": 1199,
+      "dimensions": [
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "format": "obj",
+      "bytes": 595,
+      "dimensions": [
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "format": "glb",
+      "bytes": 1784,
+      "dimensions": [
+        0.019999999552965164,
+        0.029999999329447746,
+        0.03999999910593033
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "network": [],
+  "links": [
+    {
+      "link": "/",
+      "status": 200
+    },
+    {
+      "link": "/tools/",
+      "status": 200
+    },
+    {
+      "link": "/3d-text-generator/",
+      "status": 200
+    },
+    {
+      "link": "/3d-vase-generator/",
+      "status": 200
+    },
+    {
+      "link": "/lithophane-maker/",
+      "status": 200
+    },
+    {
+      "link": "/stl-volume-calculator/",
+      "status": 200
+    },
+    {
+      "link": "/3d-printing-cost-calculator/",
+      "status": 200
+    },
+    {
+      "link": "/gcode-viewer/",
+      "status": 200
+    },
+    {
+      "link": "/3d-model-viewer/",
+      "status": 200
+    },
+    {
+      "link": "/obj-viewer/",
+      "status": 200
+    },
+    {
+      "link": "/stl-to-obj/",
+      "status": 200
+    },
+    {
+      "link": "/obj-to-stl/",
+      "status": 200
+    },
+    {
+      "link": "/3d-keychain-generator/",
+      "status": 200
+    },
+    {
+      "link": "/svg-to-stl/",
+      "status": 200
+    },
+    {
+      "link": "/3d-cookie-cutter-generator/",
+      "status": 200
+    },
+    {
+      "link": "/contact/",
+      "status": 200
+    }
+  ]
+}

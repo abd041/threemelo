@@ -18,7 +18,8 @@ const sample = {
 
 function walk(dir, acc = []) {
   for (const name of readdirSync(dir)) {
-    if (name === 'node_modules' || name === '.next' || name === 'out' || name === '.git') continue;
+    // Generated audit reports and downloaded test browsers are not shipped site source.
+    if (name === 'node_modules' || name === '.next' || name === 'out' || name === '.git' || name === '.audit') continue;
     const path = join(dir, name);
     if (statSync(path).isDirectory()) walk(path, acc);
     else if (/\.(jsx|js|mjs|md|css|json|txt|example)$/.test(name) || name === '.env.example') acc.push(path);

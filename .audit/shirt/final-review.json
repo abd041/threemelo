@@ -1,0 +1,54 @@
+{
+  "checks": [
+    "Default garment remains framed at all ten widths after resizing",
+    "Keyboard slider, undo shortcut, dialog Enter/Escape and returned focus",
+    "Unavailable browser storage gives a recoverable project-file alternative",
+    "All six real gallery images and social image resolve",
+    "Instructions, all FAQs and six related links available with JavaScript disabled",
+    "No remote requests during artwork editing with analytics consent denied"
+  ],
+  "framing": [
+    {
+      "width": 320,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 360,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 375,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 390,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 430,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 768,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 1024,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 1280,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 1440,
+      "edgeCoverage": 0
+    },
+    {
+      "width": 1920,
+      "edgeCoverage": 0
+    }
+  ],
+  "errors": [],
+  "remoteRequests": []
+}

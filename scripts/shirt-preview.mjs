@@ -1,0 +1,4 @@
+import {chromium} from '@playwright/test';
+import fs from 'node:fs';
+const browser=await chromium.launch({executablePath:'C:/Users/HP/AppData/Local/ms-playwright/chromium-1223/chrome-win64/chrome.exe',headless:true});
+try{const page=await browser.newPage({viewport:{width:1440,height:1100}});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.addInitScript(()=>localStorage.setItem('threemelo-consent',JSON.stringify({analytics:false})));await page.goto('http://127.0.0.1:4194/t-shirt-mockup-generator/');await page.getByRole('button',{name:'Export mockup',exact:true}).waitFor({timeout:60000});await page.waitForTimeout(2500);await page.locator('.tee-studio').screenshot({path:'.audit/shirt/first-preview.png'});console.log(JSON.stringify({errors,status:await page.locator('.tee-status').textContent()}));fs.writeFileSync('.audit/shirt/first-preview.json',JSON.stringify(errors));}finally{await browser.close();}

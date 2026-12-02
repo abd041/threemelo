@@ -14,6 +14,8 @@
     "test:graph:browser": "node scripts/graph-browser.mjs && node scripts/graph-edge-browser.mjs",
     "test:floor:browser": "node scripts/floor-browser-audit.mjs",
     "test:browser": "node scripts/browser-audit.mjs",
+    "test:shirt:browser": "node scripts/shirt-browser.mjs && node scripts/shirt-edge-browser.mjs",
+    "audit:shirt:performance": "node scripts/shirt-performance.mjs",
     "test:css:browser": "node scripts/css-studio-browser.mjs",
     "test:gcode:browser": "node scripts/gcode-browser.mjs",
     "test:vase:browser": "node scripts/vase-browser.mjs && node scripts/vase-edge-browser.mjs",
@@ -21,7 +23,9 @@
     "test:text:browser": "node scripts/text-browser.mjs && node scripts/text-edge-browser.mjs && node scripts/text-interaction.mjs",
     "audit:text:performance": "node scripts/text-performance.mjs",
     "test:stl:browser": "node scripts/stl-browser.mjs && node scripts/stl-edge-browser.mjs",
-    "audit:stl:performance": "node --expose-gc scripts/stl-performance.mjs"
+    "audit:stl:performance": "node --expose-gc scripts/stl-performance.mjs",
+    "test:panorama:browser": "node scripts/panorama-browser.mjs && node scripts/panorama-edge-browser.mjs",
+    "audit:panorama:performance": "node scripts/panorama-performance.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",
@@ -37,6 +41,7 @@
     "@playwright/test": "^1.65.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
     "eslint": "^10.15.0",
     "lighthouse": "^13.6.0",
     "typescript": "^6.0.3"

@@ -1,0 +1,358 @@
+{
+  "checks": [
+    "Route returns HTTP 200",
+    "Empty state loads without a WebGL context",
+    "Nature sample loads into accessible canvas",
+    "Idle scene does not draw continuously",
+    "Projection defaults and numeric camera settings synchronize",
+    "Keyboard navigation, zoom and reset are scoped to the canvas",
+    "Mouse dragging and wheel zoom change the camera",
+    "Auto rotation runs in selected direction and stops",
+    "Fullscreen moves keyboard focus into the panorama",
+    "Fullscreen keyboard exit restores focus",
+    "dark layout at 320px has no overflow",
+    "dark layout at 375px has no overflow",
+    "dark layout at 390px has no overflow",
+    "dark layout at 430px has no overflow",
+    "dark layout at 768px has no overflow",
+    "dark layout at 1024px has no overflow",
+    "dark layout at 1440px has no overflow",
+    "dark layout at 1920px has no overflow",
+    "dark accessibility scan has no violations",
+    "light layout at 320px has no overflow",
+    "light layout at 375px has no overflow",
+    "light layout at 390px has no overflow",
+    "light layout at 430px has no overflow",
+    "light layout at 768px has no overflow",
+    "light layout at 1024px has no overflow",
+    "light layout at 1440px has no overflow",
+    "light layout at 1920px has no overflow",
+    "light accessibility scan has no violations",
+    "JPEG, PNG and WebP files load with actual dimensions",
+    "EXIF rotation preserves the oriented source aspect ratio",
+    "PNG export has exact preset dimensions",
+    "Panorama texture places sky above the horizon",
+    "Panorama texture places ground below the horizon",
+    "JPEG quality control and export",
+    "Custom square export",
+    "Custom dimensions are bounded and aspect locking works",
+    "Viewport export restores the normal renderer resolution",
+    "1920x1080 preset exports exact dimensions",
+    "2560x1440 preset exports exact dimensions",
+    "3840x2160 preset exports exact dimensions",
+    "fisheye screenshots export",
+    "planet screenshots export",
+    "Invalid file preserves previous image",
+    "Corrupt image gives a recoverable decoding error",
+    "Files over 50 MB are rejected",
+    "Excessive encoded dimensions are rejected before decoding",
+    "Nonstandard ratio renders with warning",
+    "8K image is downscaled with honest diagnostics",
+    "Embedded GPano crop, initial heading/pitch and uncaptured-area masking",
+    "All photographic samples and original illustrated demo load",
+    "Repeated image replacement does not accumulate GPU textures",
+    "Rapid selections install only the last requested image",
+    "Cancel prevents pending sample from replacing current image",
+    "Context loss displays recovery UI and restoration permits export",
+    "Remove releases the image and returns to the empty state",
+    "One self-referencing trailing-slash canonical",
+    "15 visible FAQs, one H1 and indexable robots",
+    "Structured data has one application and one matching breadcrumb",
+    "Internal link / returns 200",
+    "Internal link /tools/#3d-viewers returns 200",
+    "Internal link /3d-model-viewer/ returns 200",
+    "Internal link /3d-room-planner/ returns 200",
+    "Internal link /3d-floor-plan-generator/ returns 200",
+    "Internal link /contact/ returns 200",
+    "Internal link /glb-viewer/ returns 200",
+    "Internal link /obj-viewer/ returns 200",
+    "No image, filename or metadata requests leave the origin",
+    "No uncaught browser errors",
+    "No browser console errors"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "widths": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "name": "threemelo-panorama-view-1280x720.png",
+      "width": 1280,
+      "height": 720,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-1280x720.jpg",
+      "width": 1280,
+      "height": 720,
+      "format": "jpeg"
+    },
+    {
+      "name": "threemelo-panorama-view-900x900.png",
+      "width": 900,
+      "height": 900,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-970x520.png",
+      "width": 970,
+      "height": 520,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-1920x1080.png",
+      "width": 1920,
+      "height": 1080,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-2560x1440.png",
+      "width": 2560,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-3840x2160.png",
+      "width": 3840,
+      "height": 2160,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-1280x720.png",
+      "width": 1280,
+      "height": 720,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-1280x720.png",
+      "width": 1280,
+      "height": 720,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-1280x720.png",
+      "width": 1280,
+      "height": 720,
+      "format": "png"
+    },
+    {
+      "name": "threemelo-panorama-view-1280x720.png",
+      "width": 1280,
+      "height": 720,
+      "format": "png"
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/tools/#3d-viewers",
+      "status": 200
+    },
+    {
+      "href": "/3d-model-viewer/",
+      "status": 200
+    },
+    {
+      "href": "/3d-room-planner/",
+      "status": 200
+    },
+    {
+      "href": "/3d-floor-plan-generator/",
+      "status": 200
+    },
+    {
+      "href": "/contact/",
+      "status": 200
+    },
+    {
+      "href": "/glb-viewer/",
+      "status": 200
+    },
+    {
+      "href": "/obj-viewer/",
+      "status": 200
+    }
+  ],
+  "network": [],
+  "seo": {
+    "title": "360° Image Viewer – Free Online Panorama Viewer | ThreeMelo",
+    "description": "View 360° photos and equirectangular panoramas online. Rotate, zoom, switch projections and capture screenshots privately in your browser.",
+    "canonical": [
+      "https://threemelo.com/360-image-viewer/"
+    ],
+    "h1": [
+      "Free Online 360° Image & Panorama Viewer"
+    ],
+    "robots": "index, follow",
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://threemelo.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "3D viewers",
+            "item": "https://threemelo.com/tools/#3d-viewers"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "360° Image Viewer",
+            "item": "https://threemelo.com/360-image-viewer/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "@id": "https://threemelo.com/360-image-viewer/#application",
+        "name": "ThreeMelo 360° Image Viewer",
+        "description": "View 360° photos and equirectangular panoramas online. Rotate, zoom, switch projections and capture screenshots privately in your browser.",
+        "url": "https://threemelo.com/360-image-viewer/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript, WebGL 2 and browser image decoding.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://threemelo.com/#organization"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://threemelo.com/#organization",
+        "name": "ThreeMelo",
+        "url": "https://threemelo.com/",
+        "logo": "https://threemelo.com/brand-mark.svg",
+        "email": "everydaytools.pro@gmail.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "everydaytools.pro@gmail.com",
+          "url": "https://threemelo.com/contact/",
+          "availableLanguage": "English"
+        }
+      }
+    ],
+    "links": [
+      "/",
+      "/tools/#3d-viewers",
+      "/tools/#3d-viewers",
+      "/3d-model-viewer/",
+      "/3d-room-planner/",
+      "/3d-floor-plan-generator/",
+      "/contact/",
+      "/3d-model-viewer/",
+      "/3d-room-planner/",
+      "/3d-floor-plan-generator/",
+      "/glb-viewer/",
+      "/obj-viewer/"
+    ],
+    "faqs": 15
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "browser": "Chromium mobile emulation",
+    "checks": [
+      "Sample renders with motion off under reduced-motion preference",
+      "Three projections, camera numeric inputs, zoom and reset",
+      "Real CDP touch drag, two-finger pinch, portrait and landscape",
+      "PNG screenshot is nonblank and exactly 1280 × 720",
+      "iOS-style motion permission denial gives actionable feedback",
+      "Simulated sensor data drives yaw/pitch; disabling removes motion control",
+      "Drag and drop file loading",
+      "Remove, navigate away and return without persisting image",
+      "WebGL unavailable is recoverable and file picker remains usable"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "browser": "Microsoft Edge",
+    "checks": [
+      "Sample renders with motion off under reduced-motion preference",
+      "Three projections, camera numeric inputs, zoom and reset",
+      "PNG screenshot is nonblank and exactly 1280 × 720",
+      "Remove, navigate away and return without persisting image"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "browser": "Firefox",
+    "checks": [
+      "Sample renders with motion off under reduced-motion preference",
+      "Three projections, camera numeric inputs, zoom and reset",
+      "PNG screenshot is nonblank and exactly 1280 × 720",
+      "Remove, navigate away and return without persisting image"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "browser": "WebKit desktop engine",
+    "checks": [
+      "Sample renders with motion off under reduced-motion preference",
+      "Three projections, camera numeric inputs, zoom and reset",
+      "PNG screenshot is nonblank and exactly 1280 × 720",
+      "Remove, navigate away and return without persisting image"
+    ],
+    "errors": [],
+    "passed": true
+  }
+]

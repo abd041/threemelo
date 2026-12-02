@@ -1,0 +1,30 @@
+[
+  {
+    "mode": "mobile",
+    "performanceMedian": 93,
+    "performanceRange": [
+      91,
+      95
+    ],
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMedianMs": 911.185,
+    "clsMedian": 0.000352,
+    "tbtMedianMs": 333
+  },
+  {
+    "mode": "desktop",
+    "performanceMedian": 96,
+    "performanceRange": [
+      96,
+      96
+    ],
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMedianMs": 348.173,
+    "clsMedian": 0.000356,
+    "tbtMedianMs": 162.9449999997616
+  }
+]

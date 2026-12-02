@@ -1,0 +1,33 @@
+{
+  "initial": [
+    {
+      "url": "webpack-93baf13218a6da22.js",
+      "bytes": 5190
+    },
+    {
+      "url": "4bd1b696-f785427dddbba9fb.js",
+      "bytes": 173020
+    },
+    {
+      "url": "1255-925cc58e720b4caf.js",
+      "bytes": 174421
+    },
+    {
+      "url": "main-app-7fb169874ff740af.js",
+      "bytes": 560
+    },
+    {
+      "url": "8123-3e5a284a1c306175.js",
+      "bytes": 15216
+    },
+    {
+      "url": "layout-e00eb3003e51e9c0.js",
+      "bytes": 25500
+    },
+    {
+      "url": "page-95c415afe7356dde.js",
+      "bytes": 34943
+    }
+  ],
+  "totalBytes": 428850
+}

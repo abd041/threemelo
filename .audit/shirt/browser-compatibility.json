@@ -1,0 +1,67 @@
+[
+  {
+    "browser": "Chromium edge cases",
+    "checks": [
+      "3D initialized",
+      "Safe SVG rasterized and uploaded",
+      "Transparent 1024px PNG downloaded and decoded",
+      "IndexedDB save",
+      "External SVG references and event handlers blocked",
+      "Oversized raster rejected from header before decode",
+      "Actual 4096px render",
+      "Unsafe export dimensions rejected with recovery",
+      "Batch cancellation and original state restoration",
+      "Fullscreen entry and exit",
+      "Local artwork restored across page reload",
+      "No-WebGL error with accessible supporting content"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  {
+    "browser": "Microsoft Edge",
+    "checks": [
+      "3D initialized",
+      "Safe SVG rasterized and uploaded",
+      "Transparent 1024px PNG downloaded and decoded",
+      "IndexedDB save"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  {
+    "browser": "Chromium mobile emulation",
+    "checks": [
+      "3D initialized",
+      "Safe SVG rasterized and uploaded",
+      "Transparent 1024px PNG downloaded and decoded",
+      "IndexedDB save",
+      "Touch interaction opt-in and page-scroll mode"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  {
+    "browser": "WebKit mobile emulation",
+    "checks": [
+      "3D initialized",
+      "Safe SVG rasterized and uploaded",
+      "Transparent 1024px PNG downloaded and decoded",
+      "IndexedDB save",
+      "Touch interaction opt-in and page-scroll mode"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  {
+    "browser": "Firefox",
+    "checks": [
+      "3D initialized",
+      "Safe SVG rasterized and uploaded",
+      "Transparent 1024px PNG downloaded and decoded",
+      "IndexedDB save"
+    ],
+    "errors": [],
+    "status": "passed"
+  }
+]

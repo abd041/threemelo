@@ -11,8 +11,23 @@
   "robots_valid": true,
   "xml_valid": true,
   "xml_namespace": "http://www.sitemaps.org/schemas/sitemap/0.9",
-  "rendering_assets_checked": 54,
-  "errors": [],
+  "rendering_assets_checked": 128,
+  "errors": [
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22classic%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23b5a2dd%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22straight%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A80%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23d5ccb9%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22classic%22%2C%22pattern%22%3A%22vertical-ribs%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A36%2C%22depth%22%3A1.3%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23c1c8b5%22%2C%22material%22%3A%22matte-pla%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22straight%22%2C%22pattern%22%3A%22spiral-ribs%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A72%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A20%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A120%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23c39669%22%2C%22material%22%3A%22silk%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22hourglass%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A160%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A88%2C%22opening%22%3A84%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23d29f97%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22bulb%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A140%2C%22diameter%22%3A110%2C%22baseDiameter%22%3A64%2C%22opening%22%3A38%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23b6c9d6%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22straight%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22hexagon%22%2C%22height%22%3A150%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.12%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23899ba6%22%2C%22material%22%3A%22stone%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22rounded%22%2C%22pattern%22%3A%22diamond%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A18%2C%22depth%22%3A1.8%2C%22intensity%22%3A1%2C%22frequency%22%3A6%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23c5afce%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22flared%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22petal%22%2C%22height%22%3A150%2C%22diameter%22%3A100%2C%22baseDiameter%22%3A64%2C%22opening%22%3A100%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.12%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23dfa8b8%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22bottle%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A180%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A36%2C%22neck%22%3A40%2C%22neckHeight%22%3A35%2C%22shoulder%22%3A0.5%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23b7c2a2%22%2C%22material%22%3A%22clay%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22rounded%22%2C%22pattern%22%3A%22horizontal-waves%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A2%2C%22intensity%22%3A1%2C%22frequency%22%3A8%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23d29b78%22%2C%22material%22%3A%22terracotta%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22tapered%22%2C%22pattern%22%3A%22smooth%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A165%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A72%2C%22opening%22%3A58%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23d9d3c7%22%2C%22material%22%3A%22satin%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22bell%22%2C%22pattern%22%3A%22vertical-ribs%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A110%2C%22baseDiameter%22%3A100%2C%22opening%22%3A50%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A30%2C%22depth%22%3A1%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A0%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A6%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23a4bac9%22%2C%22material%22%3A%22ceramic%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D",
+    "Broken fragment: https://threemelo.com/3d-vase-generator/ -> #vase=%7B%22version%22%3A1%2C%22mode%22%3A%22hollow%22%2C%22profile%22%3A%22straight%22%2C%22pattern%22%3A%22faceted%22%2C%22section%22%3A%22circle%22%2C%22height%22%3A150%2C%22diameter%22%3A90%2C%22baseDiameter%22%3A64%2C%22opening%22%3A54%2C%22neck%22%3A60%2C%22neckHeight%22%3A25%2C%22shoulder%22%3A0.55%2C%22curvature%22%3A0%2C%22taper%22%3A0%2C%22flare%22%3A0%2C%22wall%22%3A2%2C%22bottom%22%3A2%2C%22ribs%22%3A24%2C%22depth%22%3A1.4%2C%22intensity%22%3A1%2C%22frequency%22%3A5%2C%22twist%22%3A35%2C%22phase%22%3A0%2C%22smoothness%22%3A1%2C%22sides%22%3A8%2C%22rounding%22%3A0.5%2C%22aspect%22%3A1%2C%22petals%22%3A6%2C%22petalDepth%22%3A0.08%2C%22points%22%3A%5B%7B%22t%22%3A0%2C%22r%22%3A0.72%7D%2C%7B%22t%22%3A0.35%2C%22r%22%3A1%7D%2C%7B%22t%22%3A0.7%2C%22r%22%3A0.8%7D%2C%7B%22t%22%3A1%2C%22r%22%3A0.64%7D%5D%2C%22color%22%3A%22%23a5aaae%22%2C%22material%22%3A%22stone%22%2C%22density%22%3A1.24%2C%22nozzle%22%3A0.4%2C%22printerX%22%3A220%2C%22printerY%22%3A220%2C%22printerZ%22%3A250%7D"
+  ],
   "pages": [
     {
       "url": "https://threemelo.com/",
@@ -30,7 +45,7 @@
       "description": [
         "Explore 30 free online 3D tools to view, convert and create 3D models, mockups and printable designs. No sign-up or software installation required."
       ],
-      "main_text_characters": 9650
+      "main_text_characters": 9999
     },
     {
       "url": "https://threemelo.com/tools/",
@@ -48,7 +63,7 @@
       "description": [
         "Browse 30 free browser-based 3D viewers, converters, mockup generators, printing utilities and design planners."
       ],
-      "main_text_characters": 4064
+      "main_text_characters": 4401
     },
     {
       "url": "https://threemelo.com/about/",
@@ -138,7 +153,7 @@
       "description": [
         "Create free 2D and 3D floor plans online. Draw rooms, add furniture, doors and windows, customize dimensions and export your design without signing up."
       ],
-      "main_text_characters": 11523
+      "main_text_characters": 11584
     },
     {
       "url": "https://threemelo.com/3d-room-planner/",
@@ -152,11 +167,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "3D Room Planner – Free Online Furniture Layout Tool | ThreeMelo",
+      "title": "Free 3D Room Planner Online – Design Your Room | ThreeMelo",
       "description": [
-        "Plan a room in 3D with custom dimensions, furniture placement, wall and floor colors. Save your layout locally or download a PNG."
+        "Design your room online with our free 3D room planner. Arrange furniture, customize dimensions and colors, and export your layout. No signup required."
       ],
-      "main_text_characters": 2242
+      "main_text_characters": 12460
     },
     {
       "url": "https://threemelo.com/3d-css-transform-generator/",
@@ -170,11 +185,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "3D CSS Transform Generator – Free Live CSS Editor | ThreeMelo",
+      "title": "3D CSS Transform Generator – Free Live CSS Playground | ThreeMelo",
       "description": [
-        "Generate CSS 3D transforms with live cube and card previews. Adjust perspective, rotation, translation, scale and animation, then copy or download CSS."
+        "Generate CSS 3D transforms with live previews. Customize rotation, perspective, scale, translation and animations. Copy ready-to-use CSS, HTML and React code."
       ],
-      "main_text_characters": 2988
+      "main_text_characters": 17843
     },
     {
       "url": "https://threemelo.com/gcode-viewer/",
@@ -188,11 +203,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "G-Code Viewer – Free Online 3D Printing Toolpath Viewer | ThreeMelo",
+      "title": "Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo | ThreeMelo",
       "description": [
-        "Open G-code files locally, explore extrusion and travel paths, inspect Z levels and estimate linear move time in your browser."
+        "Open and visualize G-code files online for free. Inspect 3D printing toolpaths, layers, travel moves and print estimates privately in your browser."
       ],
-      "main_text_characters": 2360
+      "main_text_characters": 12582
     },
     {
       "url": "https://threemelo.com/3d-graphing-calculator/",
@@ -206,11 +221,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "3D Graphing Calculator – Free Online Surface Plotter | ThreeMelo",
+      "title": "3D Graphing Calculator – Free Online 3D Plotter",
       "description": [
-        "Plot z=f(x,y) equations and parametric surfaces online. Rotate, zoom, adjust domains and download a PNG of your 3D graph."
+        "Plot 3D equations, functions and parametric surfaces online. Explore interactive XYZ graphs, customize your visualization and download high-quality images."
       ],
-      "main_text_characters": 2584
+      "main_text_characters": 23878
     },
     {
       "url": "https://threemelo.com/3d-vase-generator/",
@@ -224,11 +239,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "3D Vase Generator – Free Custom Vase STL Maker | ThreeMelo",
+      "title": "Free 3D Vase Generator – Custom STL Maker | ThreeMelo",
       "description": [
-        "Design a hollow 3D vase with custom height, diameter, ribs, spiral twist and wall thickness. Preview and download STL locally."
+        "Design custom 3D-printable vases online. Adjust shape, size, patterns and spiral twist, preview your model in 3D and download a free STL file."
       ],
-      "main_text_characters": 2777
+      "main_text_characters": 15313
     },
     {
       "url": "https://threemelo.com/lithophane-maker/",
@@ -244,9 +259,9 @@
       ],
       "title": "Lithophane Maker – Free Photo to STL Generator | ThreeMelo",
       "description": [
-        "Turn a photo into a flat or curved lithophane STL. Adjust thickness, size and curvature, preview in 3D and download locally."
+        "Turn any photo into a 3D printable lithophane. Customize shape, size and thickness, preview in 3D and download STL for free. No server uploads."
       ],
-      "main_text_characters": 2641
+      "main_text_characters": 17464
     },
     {
       "url": "https://threemelo.com/3d-cookie-cutter-generator/",
@@ -264,7 +279,7 @@
       "description": [
         "Create custom cookie cutter STL files online. Choose a shape or upload an SVG outline, adjust wall thickness and cutting height, and preview your model."
       ],
-      "main_text_characters": 2694
+      "main_text_characters": 2788
     },
     {
       "url": "https://threemelo.com/3d-nameplate-generator/",
@@ -282,7 +297,7 @@
       "description": [
         "Create a personalized 3D nameplate with custom text, dimensions, stand and raised lettering. Preview your design and download STL, GLB or PNG locally."
       ],
-      "main_text_characters": 2661
+      "main_text_characters": 2811
     },
     {
       "url": "https://threemelo.com/3d-keychain-generator/",
@@ -300,7 +315,7 @@
       "description": [
         "Create a personalized 3D keychain with custom text, shape, dimensions and ring hole. Preview your design and download STL, GLB or PNG locally."
       ],
-      "main_text_characters": 2653
+      "main_text_characters": 2803
     },
     {
       "url": "https://threemelo.com/3d-text-generator/",
@@ -314,11 +329,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "3D Text Generator – Create & Download 3D Text Online Free | ThreeMelo",
+      "title": "Free 3D Text Generator – Create 3D Text Online | ThreeMelo",
       "description": [
-        "Create custom 3D text online with fonts, extrusion, bevels, colors and lighting. Download PNG, JPG, STL, OBJ or GLB without signing up."
+        "Create 3D text online for free. Customize fonts, colors, depth and metallic effects. Download transparent PNG, GLB or STL files without signing up."
       ],
-      "main_text_characters": 2736
+      "main_text_characters": 11716
     },
     {
       "url": "https://threemelo.com/3d-logo-generator/",
@@ -336,7 +351,7 @@
       "description": [
         "Turn your SVG logo into an extruded 3D design. Customize depth, bevel, metallic colors and lighting, then download PNG or 3D models locally."
       ],
-      "main_text_characters": 2353
+      "main_text_characters": 2414
     },
     {
       "url": "https://threemelo.com/book-cover-mockup-generator/",
@@ -354,7 +369,7 @@
       "description": [
         "Create paperback and hardcover book mockups with your own front, back and spine artwork. Customize the 3D view and download PNG images for free."
       ],
-      "main_text_characters": 2671
+      "main_text_characters": 2726
     },
     {
       "url": "https://threemelo.com/box-mockup-generator/",
@@ -372,7 +387,7 @@
       "description": [
         "Create a custom 3D packaging box mockup with artwork on all six faces, adjustable dimensions, lighting and free PNG or GLB downloads."
       ],
-      "main_text_characters": 2839
+      "main_text_characters": 2894
     },
     {
       "url": "https://threemelo.com/bottle-mockup-generator/",
@@ -390,7 +405,7 @@
       "description": [
         "Wrap your artwork around a customizable 3D bottle. Adjust colors, dimensions, lighting and camera, then download PNG or GLB locally."
       ],
-      "main_text_characters": 2573
+      "main_text_characters": 2628
     },
     {
       "url": "https://threemelo.com/t-shirt-mockup-generator/",
@@ -404,11 +419,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "Free 3D T-Shirt Mockup Generator – Front & Back Designs | ThreeMelo",
+      "title": "Free T-Shirt Mockup Generator – 3D & No Watermark",
       "description": [
-        "Create a free 3D T-shirt mockup with your own front and back artwork. Adjust print placement, shirt colors and lighting. Download PNG or GLB privately."
+        "Create free 3D T-shirt mockups online. Upload front and back designs, customize colors, and download high-quality PNG or GLB files without watermarks."
       ],
-      "main_text_characters": 2489
+      "main_text_characters": 10287
     },
     {
       "url": "https://threemelo.com/mug-mockup-generator/",
@@ -426,7 +441,7 @@
       "description": [
         "Wrap your artwork around a customizable 3D mug. Adjust colors, dimensions, lighting and camera, then download PNG or GLB locally."
       ],
-      "main_text_characters": 2415
+      "main_text_characters": 2470
     },
     {
       "url": "https://threemelo.com/3d-model-viewer/",
@@ -444,7 +459,7 @@
       "description": [
         "View STL, OBJ, GLB, glTF and FBX models online. Inspect dimensions, rotate, measure and export static 3D meshes locally."
       ],
-      "main_text_characters": 3355
+      "main_text_characters": 3431
     },
     {
       "url": "https://threemelo.com/3d-printing-cost-calculator/",
@@ -462,7 +477,7 @@
       "description": [
         "Estimate 3D printing costs from filament weight, print time, electricity, machine wear and labor. Calculate selling prices and export a CSV for free."
       ],
-      "main_text_characters": 3769
+      "main_text_characters": 3817
     },
     {
       "url": "https://threemelo.com/stl-volume-calculator/",
@@ -480,7 +495,7 @@
       "description": [
         "Calculate STL volume, surface area, dimensions and solid material weight online. Inspect binary or ASCII STL meshes privately in your browser."
       ],
-      "main_text_characters": 2701
+      "main_text_characters": 2749
     },
     {
       "url": "https://threemelo.com/stl-viewer/",
@@ -494,11 +509,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "STL Viewer – View STL Files Online Free | ThreeMelo",
+      "title": "Free Online STL Viewer – Measure & Inspect 3D Models | ThreeMelo",
       "description": [
-        "Open binary and ASCII STL files online. Inspect 3D models, measure distances, check dimensions and export PNG, OBJ, STL or GLB. No upload required."
+        "Open binary and ASCII STL files locally. Measure dimensions, inspect mesh geometry and cross-sections, and export STL, OBJ, GLB or PNG. Free, no signup."
       ],
-      "main_text_characters": 3980
+      "main_text_characters": 11600
     },
     {
       "url": "https://threemelo.com/obj-viewer/",
@@ -516,7 +531,7 @@
       "description": [
         "Open OBJ models online with optional MTL materials and local textures. Inspect geometry, measure distances and export models privately."
       ],
-      "main_text_characters": 2964
+      "main_text_characters": 3020
     },
     {
       "url": "https://threemelo.com/glb-viewer/",
@@ -534,7 +549,7 @@
       "description": [
         "Open GLB files online with embedded materials. Inspect static 3D meshes, measure distances and export models privately."
       ],
-      "main_text_characters": 2833
+      "main_text_characters": 2889
     },
     {
       "url": "https://threemelo.com/gltf-viewer/",
@@ -624,7 +639,7 @@
       "description": [
         "Convert filled SVG outlines into STL models online. Set dimensions in millimeters, preview your extrusion and download binary or ASCII STL privately."
       ],
-      "main_text_characters": 2695
+      "main_text_characters": 2723
     },
     {
       "url": "https://threemelo.com/obj-to-stl/",
@@ -656,11 +671,11 @@
       "robots": [
         "index, follow"
       ],
-      "title": "360° Image Viewer – Free Online | ThreeMelo",
+      "title": "360° Image Viewer – Free Online Panorama Viewer | ThreeMelo",
       "description": [
-        "View 360-degree panoramic JPG, PNG and WebP photos online. Explore perspective, fisheye and little planet projections without uploading your images."
+        "View 360° photos and equirectangular panoramas online. Rotate, zoom, switch projections and capture screenshots privately in your browser."
       ],
-      "main_text_characters": 2204
+      "main_text_characters": 12462
     }
   ]
 }

@@ -1,0 +1,202 @@
+{
+  "checks": [
+    "Page loads and default WebGL garment initializes",
+    "All ten requested viewport widths have no horizontal overflow",
+    "Garment choices, color, undo and redo",
+    "Invalid HEX validation",
+    "Independent transparent front/back uploads",
+    "Placement presets, scale, rotation, position, opacity and reset",
+    "Unsupported, corrupted and unsafe SVG files rejected without losing artwork",
+    "Fabric presets, six lighting presets, all camera views and zoom",
+    "Actual PNG pixels: transparency, resolution, independent red/blue artwork and both composite layouts",
+    "GLB header, embedded textures, materials and garment meshes",
+    "Sequential batch ZIP with three actual PNGs and original color restored",
+    "IndexedDB save/restore and validated project file import/export",
+    "Reset confirmation, cancellation and undo recovery",
+    "Automated WCAG checks in dark and light themes",
+    "Native dialog keyboard dismissal and focus restoration",
+    "Metadata, single app/breadcrumb schemas and functioning internal links",
+    "WebGL context-loss recovery",
+    "Exported GLB reimported through the independent model-viewer workflow"
+  ],
+  "errors": [],
+  "responsive": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "exports": [
+    {
+      "file": ".audit/shirt/front-export.png",
+      "bytes": 198361
+    },
+    {
+      "file": ".audit/shirt/back-export.png",
+      "bytes": 228187
+    },
+    {
+      "file": ".audit/shirt/combined-export.png",
+      "bytes": 155664
+    },
+    {
+      "file": ".audit/shirt/vertical-export.png",
+      "bytes": 277050
+    },
+    {
+      "file": ".audit/shirt/shirt.glb",
+      "bytes": 831080
+    },
+    {
+      "file": ".audit/shirt/colors.zip",
+      "bytes": 680701
+    }
+  ],
+  "frontPixels": {
+    "width": 1024,
+    "height": 1024,
+    "cornerAlpha": 0,
+    "opaque": 432188,
+    "red": 41979,
+    "blue": 0
+  },
+  "backPixels": {
+    "width": 1024,
+    "height": 1024,
+    "cornerAlpha": 0,
+    "opaque": 436707,
+    "red": 0,
+    "blue": 20368
+  },
+  "combinedPixels": {
+    "width": 1024,
+    "height": 576,
+    "cornerAlpha": 0,
+    "opaque": 208262,
+    "red": 9857,
+    "blue": 4816
+  },
+  "glb": {
+    "meshes": 11,
+    "images": 3,
+    "bytes": 831080
+  },
+  "metadata": {
+    "title": "Free T-Shirt Mockup Generator – 3D & No Watermark",
+    "canonical": "https://threemelo.com/t-shirt-mockup-generator/",
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://threemelo.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Product mockups",
+            "item": "https://threemelo.com/tools/#product-mockups"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3D T-Shirt Mockup Generator",
+            "item": "https://threemelo.com/t-shirt-mockup-generator/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ThreeMelo T-Shirt Mockup Generator",
+        "description": "Create free 3D T-shirt mockups online. Upload front and back designs, customize colors, and download high-quality PNG or GLB files without watermarks.",
+        "url": "https://threemelo.com/t-shirt-mockup-generator/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "JavaScript and WebGL 2 enabled; a modern browser with local file and canvas support.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://threemelo.com/#organization"
+        },
+        "featureList": [
+          "Independent front and back artwork",
+          "PNG and GLB export",
+          "Combined front and back images",
+          "Batch color ZIP export",
+          "Local project saving"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://threemelo.com/#organization",
+        "name": "ThreeMelo",
+        "url": "https://threemelo.com/",
+        "logo": "https://threemelo.com/brand-mark.svg",
+        "email": "everydaytools.pro@gmail.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "everydaytools.pro@gmail.com",
+          "url": "https://threemelo.com/contact/",
+          "availableLanguage": "English"
+        }
+      }
+    ]
+  }
+}

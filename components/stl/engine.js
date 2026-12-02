@@ -192,7 +192,7 @@ export function createViewer(host, callbacks) {
         const old = g;
         g = g.toNonIndexed();
         old.dispose();
-    } const p = g.attributes.position.array; g.dispose(); return p; }
+    } const p = new Float32Array(g.attributes.position.array); g.dispose(); return p; }
     function transform(t, metrics) { if (!mesh)
         return; currentMetrics = metrics; group.position.fromArray(t.translation); group.rotation.set(...t.rotation.map(T.MathUtils.degToRad)); group.scale.fromArray(t.scale); group.updateMatrixWorld(true); bounds(); clipping(); refreshOverlays(); invalidate(); }
     let down = null;

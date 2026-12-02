@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kloofendal_48d_partly_cloudy",
+    "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/kloofendal_48d_partly_cloudy.jpg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "original": [
+      8192,
+      4096
+    ],
+    "output": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "id": "entrance_hall",
+    "page": "https://polyhaven.com/a/entrance_hall",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/entrance_hall.jpg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "original": [
+      8192,
+      4096
+    ],
+    "output": [
+      2048,
+      1024
+    ]
+  },
+  {
+    "id": "modern_buildings_2",
+    "page": "https://polyhaven.com/a/modern_buildings_2",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/modern_buildings_2.jpg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "original": [
+      8192,
+      4096
+    ],
+    "output": [
+      2048,
+      1024
+    ]
+  }
+]

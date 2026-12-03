@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "Compressed local lighting renders normally",
+    "Uncompressed lighting fallback renders without DecompressionStream"
+  ],
+  "errors": []
+}

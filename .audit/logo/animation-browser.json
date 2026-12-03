@@ -1,0 +1,34 @@
+{
+  "animations": [
+    {
+      "animation": "turntable",
+      "occupancy": 0.041881561279296875
+    },
+    {
+      "animation": "horizontal",
+      "occupancy": 0.042186737060546875
+    },
+    {
+      "animation": "vertical",
+      "occupancy": 0.042423248291015625
+    },
+    {
+      "animation": "float",
+      "occupancy": 0.0420074462890625
+    },
+    {
+      "animation": "bounce",
+      "occupancy": 0.042118072509765625
+    },
+    {
+      "animation": "orbit",
+      "occupancy": 0.04107666015625
+    },
+    {
+      "animation": "reveal",
+      "occupancy": 0.042613983154296875
+    }
+  ],
+  "errors": [],
+  "durationLimit": "48-second request is rejected explicitly instead of silently accelerated or truncated"
+}

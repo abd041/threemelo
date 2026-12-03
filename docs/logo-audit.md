@@ -1,0 +1,9 @@
+# Logo studio repository audit
+
+The existing `/3d-logo-generator/` is a statically exported Next.js page with a client SVG editor. It already provides SVG compound-path extrusion, a generated RoomEnvironment, orbit controls, front/side materials, PNG/GLB/OBJ/STL downloads and resource disposal. The route is indexed in the shared registry and sitemap; canonical URLs use trailing slashes. Shared analytics explicitly gates collection on consent and strips unapproved properties.
+
+Gaps found before implementation: settings rebuild geometry synchronously, a perpetual frame loop runs when idle, exporters are eagerly imported, SVG validation is primarily a regular expression, original fills are discarded, no raster/text workflow, four material presets, no projects/history, limited mobile layout, and only six SVG validation unit tests. The page has short server-rendered content and no visual output examples.
+
+Implementation direction: keep Next.js static export, Three.js and local generated environment; use the existing local typeface loader and image-header validation. Add bounded raster tracing in a worker, typed project validation, grouped history, a scoped responsive workspace, lazy exporters, and explicit local-only saving. Retain the original validator entry point for compatibility. No new runtime dependency or remote artwork processing is required. Keep unrelated page layouts intact; only update relevant registry entries for reciprocal links.
+
+Validation will cover numeric/project boundaries, SVG security and normalization, raster contours, real browser workflows and export reimports, all eight requested responsive widths, accessibility, static SEO, production build and measured performance. Browser and Lighthouse results are evidence from this machine, not real-user Core Web Vitals.

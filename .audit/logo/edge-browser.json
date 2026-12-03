@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "Rendering stops while idle and reduced-motion preference does not autoplay",
+    "All 13 templates render twice; live WebGL buffer/texture counts return to bounded baseline",
+    "Empty, oversized and externally referencing SVG; corrupt and oversized image headers rejected",
+    "New-project empty state and rapid text edit recovery",
+    "Hostile project values rejected and unavailable storage produces a visible message",
+    "Maximum advertised image resolution exports at exact pixel dimensions",
+    "WebGL-unavailable state keeps explanations and educational content accessible"
+  ],
+  "errors": [],
+  "gpuResources": {
+    "initial": {
+      "buffers": 3,
+      "textures": 5,
+      "draws": 60
+    },
+    "final": {
+      "buffers": 3,
+      "textures": 5,
+      "draws": 2400
+    }
+  },
+  "highResolution": {
+    "width": 4096,
+    "height": 4096,
+    "bytes": 510696
+  }
+}

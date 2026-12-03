@@ -1,0 +1,6 @@
+{
+  "beforeHtmlDeclaredScriptsGzipBytes": 160975,
+  "afterHtmlDeclaredScriptsGzipBytes": 158222,
+  "changePercent": -1.7102034477403327,
+  "note": "Sum of HTML-declared script gzip sizes; includes shared scripts and nomodule polyfills. Excludes dynamically imported editor, engine, font and export chunks."
+}

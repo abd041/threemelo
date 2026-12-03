@@ -1,0 +1,124 @@
+[
+  {
+    "mode": "mobile",
+    "measurement": "Lighthouse simulated mobile, local gzip server",
+    "cpuBenchmarkIndex": 3492,
+    "scores": {
+      "performance": 70,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 2583.141,
+    "cls": 0.000405,
+    "tbtMs": 1692.953,
+    "failures": [
+      {
+        "id": "first-contentful-paint",
+        "value": "1.1 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "value": "2.6 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "value": "1,690 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "990 ms"
+      },
+      {
+        "id": "interactive",
+        "value": "4.8 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "value": "4.3 s"
+      },
+      {
+        "id": "bootup-time",
+        "value": "3.1 s"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 95 KiB"
+      },
+      {
+        "id": "forced-reflow-insight"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight",
+        "value": "Est savings of 300 ms"
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "measurement": "Desktop unthrottled, local gzip server",
+    "cpuBenchmarkIndex": 2771,
+    "scores": {
+      "performance": 67,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 369.01,
+    "cls": 0.12063900000000001,
+    "tbtMs": 1124.8679999997614,
+    "failures": [
+      {
+        "id": "total-blocking-time",
+        "value": "1,120 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "590 ms"
+      },
+      {
+        "id": "cumulative-layout-shift",
+        "value": "0.121"
+      },
+      {
+        "id": "interactive",
+        "value": "2.1 s"
+      },
+      {
+        "id": "bootup-time",
+        "value": "1.5 s"
+      },
+      {
+        "id": "layout-shifts",
+        "value": "3 layout shifts found"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 95 KiB"
+      },
+      {
+        "id": "cls-culprits-insight"
+      },
+      {
+        "id": "forced-reflow-insight"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight"
+      }
+    ]
+  }
+]

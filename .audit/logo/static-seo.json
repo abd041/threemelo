@@ -1,0 +1,8 @@
+{
+  "canonical": true,
+  "sitemap": true,
+  "robots": "User-Agent: *\nAllow: /\n\nSitemap: https://threemelo.com/sitemap.xml\n",
+  "images": 7,
+  "fontsLicense": true,
+  "noindex": false
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "mobile",
+    "measurement": "Lighthouse simulated mobile, local gzip server",
+    "cpuBenchmarkIndex": 3338.5,
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 1286.344,
+    "cls": 0,
+    "tbtMs": 100,
+    "failures": [
+      {
+        "id": "first-contentful-paint",
+        "value": "1.3 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "value": "100 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "90 ms"
+      },
+      {
+        "id": "interactive",
+        "value": "4.8 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "value": "2.2 s"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 97 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight",
+        "value": "Est savings of 410 ms"
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "measurement": "Desktop unthrottled, local gzip server",
+    "cpuBenchmarkIndex": 3244.5,
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 260.986,
+    "cls": 0.000598,
+    "tbtMs": 0,
+    "failures": [
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 97 KiB"
+      },
+      {
+        "id": "forced-reflow-insight"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight"
+      }
+    ]
+  }
+]

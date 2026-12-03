@@ -1,0 +1,267 @@
+{
+  "checks": [
+    "HTTP 200, exact metadata, one H1, server HTML content, JSON-LD and eight responsive widths",
+    "Grouped undo/redo and shortcuts, five local fonts, unsupported glyph recovery",
+    "Geometry, independent front/back/side, lighting, gradient, floor, grid, all camera views and projection",
+    "Explicit local save, restore, JSON download, invalid import, clearing storage, Escape and focus return",
+    "Unsafe/malformed SVG errors, nested transforms, compound paths, two shapes and original colors in GLB",
+    "Transparent PNG traces in worker, preview shown, hole-bearing silhouette extrudes",
+    "Worker topology inspection checks dimensions, components, open edges and degeneracies",
+    "PNG/JPG/WebP decode with exact dimensions and real alpha; GLB/glTF/OBJ/STL reimport, model units agree and hole remains open",
+    "Nonloop playback, GIF multiframe decode, browser-supported video exports decode, export cancellation",
+    "Mobile tabs, materials, text and download controls",
+    "Context-loss recovery guidance, all content links return 200, no external artwork requests or page errors"
+  ],
+  "errors": [],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "format": "glb",
+      "path": ".audit/logo/export-colors.glb",
+      "bytes": 24172
+    },
+    {
+      "format": "png",
+      "path": ".audit/logo/export.png",
+      "bytes": 12816,
+      "decoded": {
+        "width": 512,
+        "height": 320,
+        "transparent": 153267,
+        "opaque": 10098
+      }
+    },
+    {
+      "format": "jpg",
+      "path": ".audit/logo/export.jpg",
+      "bytes": 7374,
+      "decoded": {
+        "width": 512,
+        "height": 320,
+        "transparent": 0,
+        "opaque": 163840
+      }
+    },
+    {
+      "format": "webp",
+      "path": ".audit/logo/export.webp",
+      "bytes": 3428,
+      "decoded": {
+        "width": 512,
+        "height": 320,
+        "transparent": 153267,
+        "opaque": 10098
+      }
+    },
+    {
+      "format": "glb",
+      "path": ".audit/logo/export.glb",
+      "bytes": 6080
+    },
+    {
+      "format": "gltf",
+      "path": ".audit/logo/export.gltf",
+      "bytes": 7184
+    },
+    {
+      "format": "obj",
+      "path": ".audit/logo/export.obj",
+      "bytes": 10952
+    },
+    {
+      "format": "stl",
+      "path": ".audit/logo/export.stl",
+      "bytes": 1684
+    },
+    {
+      "format": "gif",
+      "path": ".audit/logo/export.gif",
+      "bytes": 186991
+    },
+    {
+      "format": "webm",
+      "path": ".audit/logo/export.webm",
+      "bytes": 9252,
+      "decoded": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "format": "mp4",
+      "path": ".audit/logo/export.mp4",
+      "bytes": 19042,
+      "decoded": {
+        "width": 128,
+        "height": 128
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "requests": [],
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://threemelo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Creative & developer tools",
+          "item": "https://threemelo.com/tools/#creative-and-developer-tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "3D Logo Generator",
+          "item": "https://threemelo.com/3d-logo-generator/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://threemelo.com/3d-logo-generator/#page",
+          "url": "https://threemelo.com/3d-logo-generator/",
+          "name": "Free 3D Logo Generator & Logo Maker | ThreeMelo",
+          "description": "Create 3D logos online for free. Convert images, SVG files or text into 3D logos, customize materials and lighting, and export PNG, GLB or STL.",
+          "mainEntity": {
+            "@id": "https://threemelo.com/3d-logo-generator/#app"
+          },
+          "publisher": {
+            "@id": "https://threemelo.com/#organization"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://threemelo.com/3d-logo-generator/#app",
+          "name": "ThreeMelo 3D Logo Generator",
+          "url": "https://threemelo.com/3d-logo-generator/",
+          "description": "Create 3D logos online for free. Convert images, SVG files or text into 3D logos, customize materials and lighting, and export PNG, GLB or STL.",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Any modern browser with WebGL",
+          "browserRequirements": "Requires JavaScript and WebGL",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": [
+            "SVG extrusion",
+            "Local raster silhouette tracing",
+            "Text outline extrusion",
+            "Editable logo templates",
+            "Physical materials and studio lighting",
+            "PNG, JPG, WebP, GLB, glTF, OBJ and STL export",
+            "GIF animation export",
+            "Local project saving"
+          ],
+          "publisher": {
+            "@id": "https://threemelo.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://threemelo.com/#organization",
+      "name": "ThreeMelo",
+      "url": "https://threemelo.com/",
+      "logo": "https://threemelo.com/brand-mark.svg",
+      "email": "everydaytools.pro@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "everydaytools.pro@gmail.com",
+        "url": "https://threemelo.com/contact/",
+        "availableLanguage": "English"
+      }
+    }
+  ],
+  "modelValidation": {
+    "glbMeters": [
+      0.03,
+      0.03,
+      0.0034999999403953555
+    ],
+    "stlMillimeters": [
+      30,
+      30,
+      3.5
+    ],
+    "triangles": 32
+  },
+  "gif": {
+    "supported": true,
+    "frames": 10,
+    "width": 128,
+    "height": 128
+  },
+  "links": [
+    "/svg-to-stl/",
+    "/3d-text-generator/",
+    "/3d-model-viewer/",
+    "/t-shirt-mockup-generator/",
+    "/mug-mockup-generator/",
+    "/box-mockup-generator/",
+    "/stl-viewer/",
+    "/3d-keychain-generator/",
+    "/3d-nameplate-generator/",
+    "/3d-printing-cost-calculator/",
+    "/bottle-mockup-generator/",
+    "/3d-css-transform-generator/",
+    "/contact/"
+  ]
+}

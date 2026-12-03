@@ -25,7 +25,10 @@
     "test:stl:browser": "node scripts/stl-browser.mjs && node scripts/stl-edge-browser.mjs",
     "audit:stl:performance": "node --expose-gc scripts/stl-performance.mjs",
     "test:panorama:browser": "node scripts/panorama-browser.mjs && node scripts/panorama-edge-browser.mjs",
-    "audit:panorama:performance": "node scripts/panorama-performance.mjs"
+    "audit:panorama:performance": "node scripts/panorama-performance.mjs",
+    "test:logo:browser": "node scripts/logo-browser.mjs && node scripts/logo-edge-browser.mjs && node scripts/logo-animation-browser.mjs",
+    "audit:logo:performance": "node scripts/logo-performance.mjs",
+    "assets:logo": "node scripts/logo-assets.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "Points mode pauses playback; nonlooping clip completion updates controls and Play restarts the clip",
+    "Binary FBX with compressed arrays; skinned and morph glTF clips change the rendered pose and survive animated GLB export/import",
+    "OBJ/MTL texture, GLTF/BIN/PNG texture, byte-identical original PNG after mode switching, textured GLB round trip",
+    "A delayed file import cannot replace a newer sample",
+    "No idle draws; auto-rotation draws; offscreen preview pauses rendering",
+    "WebGL context loss has an actionable message and sample reload creates one working canvas",
+    "Oversized decoded texture rejected before image allocation; clean recovery"
+  ],
+  "errors": [],
+  "requests": [],
+  "compressed": [
+    "draco.gltf",
+    "meshopt.gltf",
+    "ktx.gltf"
+  ]
+}

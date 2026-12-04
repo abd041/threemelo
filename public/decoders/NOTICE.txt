@@ -1,0 +1,16 @@
+ThreeMelo local decoder assets
+
+These files are copied without modification from the installed three.js 0.180 distribution.
+
+draco/draco_decoder.wasm and draco/draco_wasm_wrapper.js:
+Google Draco, Apache License 2.0.
+Source: https://github.com/google/draco
+
+basis/basis_transcoder.wasm and basis/basis_transcoder.js:
+Basis Universal, Binomial LLC and contributors, Apache License 2.0.
+Source: https://github.com/BinomialLLC/basis_universal
+
+See LICENSE-APACHE-2.0.txt and the upstream README files in each directory.
+The three.js integration is MIT licensed; see LICENSE-THREE.txt.
+Meshopt is bundled from three.js only when used and retains its upstream license header.
+No user-uploaded models or texture files are included here.

@@ -1,0 +1,41 @@
+{
+  "checks": [
+    "Idle draw calls stop; repeated sample/preset replacement keeps GPU resources bounded",
+    "Reduced-motion preference prevents auto rotation",
+    "Safe SVG rasterizes; scripts, remote SVG references, corrupt raster and unsupported type rejected",
+    "Context loss reports a recovery path; Retry 3D restores the scene",
+    "No-WebGL fallback still downloads a flat cover",
+    "Touch rotation and 2048 px low-memory mobile cap",
+    "Unavailable/quota-exceeded storage gives download guidance"
+  ],
+  "resources": {
+    "initial": {
+      "buffers": 36,
+      "textures": 11,
+      "draws": 42
+    },
+    "final": {
+      "buffers": 36,
+      "textures": 11,
+      "draws": 192
+    }
+  },
+  "browsers": [
+    {
+      "engine": "Chromium",
+      "version": "148.0.7778.96",
+      "status": "passed"
+    },
+    {
+      "engine": "Edge",
+      "version": "158.0.4370.45",
+      "status": "preview and PNG export passed"
+    },
+    {
+      "engine": "WebKit",
+      "status": "unverified",
+      "reason": "Installed browser did not respond to automation within 20 seconds."
+    }
+  ],
+  "errors": []
+}

@@ -213,7 +213,7 @@ test('noscript is withheld when static HTML cannot verify consent', () => {
 
 test('every programmatic tool download invokes the reusable tracker exactly once', () => {
   let downloadComponents = 0;
-  const componentDirs = ['../components/', '../components/room/', '../components/css-studio/', '../components/stl/', '../components/shirt/', '../components/panorama/', '../components/logo/'];
+  const componentDirs = ['../components/', '../components/room/', '../components/css-studio/', '../components/stl/', '../components/shirt/', '../components/panorama/', '../components/logo/', '../components/book/', '../components/model-viewer/'];
   const downloadFiles = [...componentDirs.flatMap(dir => readdirSync(new URL(dir, import.meta.url)).filter(file => /\.(jsx|tsx)$/.test(file)).map(file => `${dir}${file}`)), '../lib/floor/exports.mjs'];
   for (const file of downloadFiles) {
     const source = read(file);
@@ -222,5 +222,5 @@ test('every programmatic tool download invokes the reusable tracker exactly once
     assert.match(source, /import \{[^}\r\n]*\btrackDownload\b[^}\r\n]*\} from '(?:\.\.\/)+(?:lib\/)?analytics\.mjs'/, file);
     assert.equal((source.match(/a\.click\(\)/g) || []).length, (source.match(/trackDownload\(a\.download\);\s*a\.click\(\)/g) || []).length, file);
   }
-  assert.equal(downloadComponents, 26);
+  assert.equal(downloadComponents, 27);
 });

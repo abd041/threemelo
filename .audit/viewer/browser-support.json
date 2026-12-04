@@ -1,0 +1,15 @@
+{
+  "touch": [
+    "One-finger orbit changes synchronized cube orientation",
+    "Two-finger pinch/pan completes without errors",
+    "Mobile inspector analysis reports reference cube volume"
+  ],
+  "webkit": {
+    "status": "unverified: automation could not complete",
+    "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚═══════════════════════════════════════════"
+  },
+  "limitations": [
+    "No physical iOS or Android device attached.",
+    "Firefox is not installed in this environment."
+  ]
+}

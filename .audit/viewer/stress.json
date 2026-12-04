@@ -1,0 +1,13 @@
+{
+  "triangles": 149000,
+  "bytes": 7450084,
+  "coldImportMs": 560,
+  "analysisMs": 337,
+  "analysisText": "Surface area\n5,026.207 units²\n\nVolume\nUnavailable\n\nClosed topology\nNot checked\n\nDegenerate faces\n0\n\nTopology not analyzed (limit: 100,000 triangles).\nCopy raw analysis",
+  "checks": [
+    "149,000-triangle STL imported and analyzed within configured limits",
+    "Topology budget clearly withholds volume above 100,000 triangles per mesh",
+    "50 MiB + 1 byte rejected with old scene recoverable",
+    "Fullscreen entered and exited"
+  ]
+}

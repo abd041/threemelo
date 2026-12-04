@@ -28,7 +28,14 @@
     "audit:panorama:performance": "node scripts/panorama-performance.mjs",
     "test:logo:browser": "node scripts/logo-browser.mjs && node scripts/logo-edge-browser.mjs && node scripts/logo-animation-browser.mjs",
     "audit:logo:performance": "node scripts/logo-performance.mjs",
-    "assets:logo": "node scripts/logo-assets.mjs"
+    "assets:logo": "node scripts/logo-assets.mjs",
+    "test:book:browser": "node scripts/book-browser.mjs && node scripts/book-edge-browser.mjs && node scripts/book-interaction.mjs",
+    "audit:book:performance": "node scripts/book-performance.mjs",
+    "assets:book": "node scripts/book-assets.mjs",
+    "test:viewer:browser": "node scripts/viewer-browser.mjs && node scripts/viewer-edge-cases.mjs",
+    "audit:viewer:performance": "node scripts/viewer-performance.mjs",
+    "assets:viewer": "node scripts/viewer-assets.mjs",
+    "fixtures:viewer": "node scripts/viewer-fixtures.mjs && node scripts/viewer-compressed-fixtures.mjs && node scripts/viewer-animation-fixtures.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "Drag/drop processes a real local File",
+    "JPEG and WebP uploads decode successfully in addition to PNG and SVG",
+    "front artwork left/right orientation verified with exported pixel centroids",
+    "back artwork left/right orientation verified with exported pixel centroids",
+    "spine artwork left/right orientation verified with exported pixel centroids",
+    "Auto rotation runs when requested and stops while document is hidden",
+    "Fullscreen enter/exit and permission-denial message",
+    "Blocked clipboard falls back to PNG download",
+    "Synchronous repeated export clicks produce one download"
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "dialog": "export",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "dialog": "export",
+      "violations": []
+    }
+  ],
+  "errors": []
+}

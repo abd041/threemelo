@@ -1,0 +1,10 @@
+mtllib textured.mtl
+o Textured triangle
+v 0 0 0
+v 20 0 0
+v 0 20 0
+vt 0 0
+vt 1 0
+vt 0 1
+usemtl colors
+f 1/1 2/2 3/3

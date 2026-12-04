@@ -1,0 +1,45 @@
+{
+  "scripts": [
+    {
+      "src": "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "bytes": 173020,
+      "gzip": 54359
+    },
+    {
+      "src": "/_next/static/chunks/1255-925cc58e720b4caf.js",
+      "bytes": 174421,
+      "gzip": 46832
+    },
+    {
+      "src": "/_next/static/chunks/main-app-7fb169874ff740af.js",
+      "bytes": 560,
+      "gzip": 227
+    },
+    {
+      "src": "/_next/static/chunks/8123-f32927ed51a4c3e3.js",
+      "bytes": 15528,
+      "gzip": 3193
+    },
+    {
+      "src": "/_next/static/chunks/app/layout-ec8b0a7a99d52338.js",
+      "bytes": 25764,
+      "gzip": 8610
+    },
+    {
+      "src": "/_next/static/chunks/app/book-cover-mockup-generator/page-23814bf699f67ae9.js",
+      "bytes": 58720,
+      "gzip": 19601
+    },
+    {
+      "src": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "gzip": 39627
+    },
+    {
+      "src": "/_next/static/chunks/webpack-6e136fb756dce4f7.js",
+      "bytes": 5397,
+      "gzip": 3029
+    }
+  ],
+  "htmlBytes": 81999
+}

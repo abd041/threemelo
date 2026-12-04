@@ -1,0 +1,402 @@
+{
+  "checks": [
+    "Static educational content, 15 visible FAQs, canonical, title, one H1, Twitter card, parsable schema and deferred WebGL",
+    "All 14 presets render with matching labels and no graphics errors",
+    "Front/back/spine upload, replace/remove and all fits with positioning, scale and rotation",
+    "Full-wrap boundaries and front/back/spine panel orientation verified by exported pixel colors",
+    "Dimensions and units, undo/redo and shortcuts, materials, automatic spine, seven lighting presets, eight backgrounds, floor/shadows and camera controls",
+    "Local save/restore, optional autosave, JSON download/import/rejection, clear storage, dialog Escape/focus return and reset confirmation",
+    "PNG, JPEG, WebP decoded at exact dimensions; alpha and JPEG flattening; 2048 and eligible 4096 export; invalid export recovery",
+    "No external artwork requests or page errors, all content/related links HTTP 200, sitemap and robots"
+  ],
+  "errors": [],
+  "requests": [],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "path": ".audit/book/export-300x300-Front.png",
+      "format": "png",
+      "width": 300,
+      "height": 300,
+      "clear": 50518,
+      "opaque": 35960,
+      "partial": 3522,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": ".audit/book/export-300x300-Back.png",
+      "format": "png",
+      "width": 300,
+      "height": 300,
+      "clear": 46655,
+      "opaque": 35960,
+      "partial": 7385,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": ".audit/book/export-300x300-Left-spine.png",
+      "format": "png",
+      "width": 300,
+      "height": 300,
+      "clear": 76354,
+      "opaque": 7020,
+      "partial": 6626,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": ".audit/book/export-512x320.png",
+      "format": "png",
+      "width": 512,
+      "height": 320,
+      "clear": 125411,
+      "opaque": 35250,
+      "partial": 3179,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": ".audit/book/export-512x320.jpeg",
+      "format": "jpeg",
+      "width": 512,
+      "height": 320,
+      "clear": 0,
+      "opaque": 163840,
+      "partial": 0,
+      "corner": [
+        231,
+        233,
+        232,
+        255
+      ]
+    },
+    {
+      "path": ".audit/book/export-512x320.webp",
+      "format": "webp",
+      "width": 512,
+      "height": 320,
+      "clear": 125411,
+      "opaque": 35250,
+      "partial": 3179,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": ".audit/book/export-2048x2048.png",
+      "format": "png",
+      "width": 2048,
+      "height": 2048,
+      "clear": 2628489,
+      "opaque": 1453438,
+      "partial": 112377,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": ".audit/book/export-4096x4096.png",
+      "format": "png",
+      "width": 4096,
+      "height": 4096,
+      "clear": 10516477,
+      "opaque": 5817345,
+      "partial": 443394,
+      "corner": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://threemelo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Product mockups",
+          "item": "https://threemelo.com/tools/#product-mockups"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "3D Book Cover Mockup Generator",
+          "item": "https://threemelo.com/book-cover-mockup-generator/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://threemelo.com/book-cover-mockup-generator/#page",
+          "url": "https://threemelo.com/book-cover-mockup-generator/",
+          "name": "Free 3D Book Cover Mockup Generator – No Watermark",
+          "description": "Create realistic 3D book cover mockups online for free. Customize hardcover, paperback and ebook mockups and download high-resolution PNG images.",
+          "mainEntity": {
+            "@id": "https://threemelo.com/book-cover-mockup-generator/#app"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://threemelo.com/book-cover-mockup-generator/#app",
+          "name": "ThreeMelo Book Cover Mockup Generator",
+          "url": "https://threemelo.com/book-cover-mockup-generator/",
+          "description": "Create realistic 3D book cover mockups online for free. Customize hardcover, paperback and ebook mockups and download high-resolution PNG images.",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Any",
+          "browserRequirements": "JavaScript and WebGL 2 for 3D rendering; a current browser with Canvas support.",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": [
+            "Hardcover and paperback mockups",
+            "Tablet and smartphone ebook mockups",
+            "Local artwork and full-wrap import",
+            "PNG and JPEG image export",
+            "Transparent PNG backgrounds",
+            "Local project settings"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://threemelo.com/book-cover-mockup-generator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a book mockup generator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A book mockup generator places your flat cover artwork on a virtual book or device. It creates promotional images that show depth, binding and perspective without photographing a printed copy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I create a 3D book mockup for free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Start the preview or select Try Sample, upload your artwork, choose a preset and export an image. ThreeMelo requires no account, payment or watermark removal."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I create hardcover and paperback mockups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Switch the binding to change board thickness and cover overhang. You can also adjust these dimensions independently for your visual mockup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I create ebook mockups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Choose the tablet, smartphone or book-and-tablet preset. These use generic device geometry, not branded device models."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I upload my own book cover?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Add separate front, back and spine images, or import a full-wrap image ordered back–spine–front. Adjust the wrap boundaries to match your artwork."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which image formats are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "PNG, JPEG, WebP and plain SVG are accepted. Files are limited to 20 MB and 32 megapixels, with a 1 MB SVG limit. SVG scripts, external references and embedded images are rejected; convert text to paths. Textures are resized to at most 2048 pixels per edge."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I customize the book spine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Enter a title, author and publisher, then adjust the font, color, alignment, direction and position. Uploaded spine artwork or an active full wrap takes precedence over generated text."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I download a transparent book mockup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Use PNG and enable a transparent image background in the export dialog. This preserves alpha transparency and removes the solid floor. Turn contact shadows off if you want only the object. JPEG cannot preserve transparency."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export a high-resolution or 4K book mockup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Export dimensions are independent of the preview. The dialog offers up to 4096 pixels per edge on eligible desktop devices and a lower 2048-pixel cap on smaller or memory-constrained devices. Available GPU limits can reduce this further. A large output does not add detail to a low-resolution upload."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are exported mockups watermarked?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. ThreeMelo adds no watermark. The original sample cover includes fictional title and publisher text as part of its artwork; replace that cover with your own design."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use my mockups for Amazon KDP marketing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can use mockups to promote your book on your own website, social accounts and marketing materials. They are not print-ready cover files or a guarantee of acceptance by a marketplace. Check current KDP specifications separately. ThreeMelo is not affiliated with Amazon."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use exported mockups commercially?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can use the generated mockup in commercial projects, provided you have the appropriate rights to the artwork, fonts and other assets you upload."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is my uploaded book artwork stored online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Artwork is decoded, cropped and rendered in your browser. Optional local saves store settings on your device, not images. Downloaded project JSON also contains settings only. You can remove saved settings in the Project dialog."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the tool work on mobile devices?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The workspace puts the preview first on small screens and supports touch rotation and pinch zoom on WebGL-capable browsers. Use the camera buttons for precise views. If 3D is unavailable, the tool offers a flat front-cover download and a retry action."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What book cover dimensions should I use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Start with the proportions of your intended trim size, such as 6 × 9 inches. Use the closest suggested trim after uploading a front cover, then refine it. Final print dimensions depend on page count, paper, binding, bleed and your publishing specifications."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://threemelo.com/#organization",
+      "name": "ThreeMelo",
+      "url": "https://threemelo.com/",
+      "logo": "https://threemelo.com/brand-mark.svg",
+      "email": "everydaytools.pro@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "everydaytools.pro@gmail.com",
+        "url": "https://threemelo.com/contact/",
+        "availableLanguage": "English"
+      }
+    }
+  ],
+  "links": [
+    "/box-mockup-generator/",
+    "/t-shirt-mockup-generator/",
+    "/3d-text-generator/",
+    "/3d-logo-generator/",
+    "/tools/#product-mockups",
+    "/mug-mockup-generator/",
+    "/bottle-mockup-generator/",
+    "/3d-model-viewer/",
+    "/contact/"
+  ]
+}

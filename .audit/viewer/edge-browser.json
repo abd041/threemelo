@@ -1,0 +1,109 @@
+{
+  "checks": [
+    "Lazy WebGL startup, server-rendered content, one H1, canonical, title and 14 FAQs",
+    "20-unit cube: 2,400 area, 8,000 volume; mm/in conversion",
+    "Eight display modes, three shading options, lighting/helpers, seven views, orthographic camera and multiple measurements",
+    "Transform undo/redo, independent clipping planes, hierarchy select/isolate/restore/fit",
+    "PNG exact dimensions and transparency; STL, OBJ, GLB exported and re-imported",
+    "Animation playback, seek/speed/loop/stop and animated GLB round trip",
+    "Malformed JSON, remote URI, missing local buffer and invalid OBJ rejection; recovery"
+  ],
+  "errors": [],
+  "external": [],
+  "formats": [
+    [
+      "cube.stl"
+    ],
+    [
+      "cube.obj"
+    ],
+    [
+      "cube.glb"
+    ],
+    [
+      "cube.gltf",
+      "cube.bin"
+    ],
+    [
+      "triangle.fbx"
+    ],
+    [
+      "cube.glb"
+    ]
+  ],
+  "exports": [
+    {
+      "kind": "png",
+      "path": ".audit/viewer/export-1796418926242.png",
+      "bytes": 166027
+    },
+    {
+      "kind": "stl",
+      "path": ".audit/viewer/export-1796418926737.stl",
+      "bytes": 684
+    },
+    {
+      "kind": "obj",
+      "path": ".audit/viewer/export-1796418927235.obj",
+      "bytes": 1041
+    },
+    {
+      "kind": "glb",
+      "path": ".audit/viewer/export-1796418927615.glb",
+      "bytes": 1688
+    },
+    {
+      "kind": "glb",
+      "path": ".audit/viewer/export-1796418928999.glb",
+      "bytes": 33564
+    }
+  ],
+  "widths": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "measurement": {
+    "measured": 3.983719,
+    "expected": 3.983716857408417
+  },
+  "png": {
+    "width": 640,
+    "height": 480,
+    "transparent": 199923,
+    "opaque": 94511
+  },
+  "links": [
+    "/stl-viewer/",
+    "/obj-viewer/",
+    "/glb-viewer/",
+    "/gltf-viewer/",
+    "/fbx-viewer/",
+    "/3d-printing-cost-calculator/",
+    "/glb-to-stl/",
+    "/obj-to-stl/",
+    "/stl-to-obj/",
+    "/3d-floor-plan-generator/",
+    "/3d-room-planner/",
+    "/3d-css-transform-generator/",
+    "/3d-graphing-calculator/",
+    "/360-image-viewer/",
+    "/contact/",
+    "/tools/"
+  ]
+}

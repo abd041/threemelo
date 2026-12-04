@@ -1,0 +1,12 @@
+[
+  {
+    "cpuSlowdown": 1,
+    "clickToFirstDrawMs": 394.79999999998836,
+    "note": "Local browser with existing GPU driver; not field INP or a physical mobile device."
+  },
+  {
+    "cpuSlowdown": 4,
+    "clickToFirstDrawMs": 538.5999999999767,
+    "note": "Local browser with existing GPU driver; not field INP or a physical mobile device."
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "mode": "mobile",
+    "measurement": "Lighthouse simulated mobile, local gzip server",
+    "cpuBenchmarkIndex": 2875,
+    "scores": {
+      "performance": 73,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 770.117,
+    "cls": 0,
+    "tbtMs": 1793.4999999999995,
+    "failures": [
+      {
+        "id": "speed-index",
+        "value": "2.3 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "value": "1,790 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "1,120 ms"
+      },
+      {
+        "id": "interactive",
+        "value": "4.2 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "value": "4.5 s"
+      },
+      {
+        "id": "bootup-time",
+        "value": "2.9 s"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 103 KiB"
+      },
+      {
+        "id": "forced-reflow-insight"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight",
+        "value": "Est savings of 150 ms"
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "measurement": "Desktop unthrottled, local gzip server",
+    "cpuBenchmarkIndex": 2578.5,
+    "scores": {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 516.913,
+    "cls": 0.00042,
+    "tbtMs": 167.28499999999997,
+    "failures": [
+      {
+        "id": "total-blocking-time",
+        "value": "170 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "220 ms"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 103 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight"
+      }
+    ]
+  }
+]

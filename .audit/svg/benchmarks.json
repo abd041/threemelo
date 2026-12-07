@@ -1,0 +1,75 @@
+{
+  "environment": "Node v24.4.0, local CPU, in-process conversion; excludes worker startup and rendering",
+  "results": [
+    {
+      "name": "Geometric block",
+      "inputBytes": 110,
+      "runsMs": [
+        12.720200000000006,
+        1.9659000000000049,
+        1.2869999999999777
+      ],
+      "medianMs": 1.9659000000000049,
+      "triangles": 12,
+      "components": 1,
+      "closed": true,
+      "volume": 6480
+    },
+    {
+      "name": "Keychain",
+      "inputBytes": 200,
+      "runsMs": [
+        23.6498,
+        23.164299999999997,
+        10.953899999999976
+      ],
+      "medianMs": 23.164299999999997,
+      "triangles": 784,
+      "components": 1,
+      "closed": true,
+      "volume": 6285.691751610757
+    },
+    {
+      "name": "Multiple holes",
+      "inputBytes": 164,
+      "runsMs": [
+        2.95150000000001,
+        2.1773999999999774,
+        1.81310000000002
+      ],
+      "medianMs": 2.1773999999999774,
+      "triangles": 72,
+      "components": 1,
+      "closed": true,
+      "volume": 3888
+    },
+    {
+      "name": "Overlapping shapes",
+      "inputBytes": 141,
+      "runsMs": [
+        1.6359999999999673,
+        1.290900000000022,
+        1.0781000000000063
+      ],
+      "medianMs": 1.290900000000022,
+      "triangles": 28,
+      "components": 1,
+      "closed": true,
+      "volume": 5184
+    },
+    {
+      "name": "100 disconnected curved components",
+      "inputBytes": 3226,
+      "runsMs": [
+        219.29990000000004,
+        218.63440000000003,
+        163.91729999999995
+      ],
+      "medianMs": 218.63440000000003,
+      "triangles": 18800,
+      "components": 100,
+      "closed": true,
+      "volume": 5873.676951243817
+    }
+  ]
+}

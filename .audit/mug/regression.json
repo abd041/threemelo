@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Mug favorites persist, theme buttons work, shared tools menu/search and Escape work, homepage search/filter shows mug, 30 tools remain, footer retained",
+    "390px touch-emulated full workflow: local upload, shape, camera, transparent PNG download at 512×512"
+  ],
+  "compatibility": [
+    {
+      "engine": "Playwright WebKit on Windows",
+      "result": "NOT VERIFIED",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    }
+  ],
+  "errors": []
+}

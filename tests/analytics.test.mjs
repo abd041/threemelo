@@ -165,7 +165,7 @@ test('directory, contact and privacy stay free of raw user content', () => {
   assert.match(privacy, /filenames/);
   assert.match(privacy, /does not claim that Google Analytics is collecting data/);
   assert.doesNotMatch(privacy, /Google Analytics is collecting data now|GA4 is collecting/i);
-  assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['next', 'react', 'react-dom', 'three']);
+  assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['@xmldom/xmldom', 'clipper-lib', 'next', 'react', 'react-dom', 'three']);
 });
 
 
@@ -213,7 +213,7 @@ test('noscript is withheld when static HTML cannot verify consent', () => {
 
 test('every programmatic tool download invokes the reusable tracker exactly once', () => {
   let downloadComponents = 0;
-  const componentDirs = ['../components/', '../components/room/', '../components/css-studio/', '../components/stl/', '../components/shirt/', '../components/panorama/', '../components/logo/', '../components/book/', '../components/model-viewer/'];
+  const componentDirs = ['../components/', '../components/room/', '../components/css-studio/', '../components/stl/', '../components/shirt/', '../components/panorama/', '../components/logo/', '../components/book/', '../components/model-viewer/', '../components/mug/', '../components/svg/'];
   const downloadFiles = [...componentDirs.flatMap(dir => readdirSync(new URL(dir, import.meta.url)).filter(file => /\.(jsx|tsx)$/.test(file)).map(file => `${dir}${file}`)), '../lib/floor/exports.mjs'];
   for (const file of downloadFiles) {
     const source = read(file);

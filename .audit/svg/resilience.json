@@ -1,0 +1,32 @@
+{
+  "checks": [
+    "18 repeated geometry swaps with preview retained; one active worker and bounded instrumented GPU resources",
+    "Forced WebGL context loss leaves STL export working; preview reload succeeds",
+    "Remove cancels the worker and disposes the viewer",
+    "Unresponsive worker is terminated after the 15-second deadline and cannot export"
+  ],
+  "memory": [
+    {
+      "cycle": 6,
+      "buffers": 6,
+      "textures": 4,
+      "workers": 1,
+      "heap": 8089089
+    },
+    {
+      "cycle": 12,
+      "buffers": 6,
+      "textures": 4,
+      "workers": 1,
+      "heap": 8229749
+    },
+    {
+      "cycle": 18,
+      "buffers": 6,
+      "textures": 4,
+      "workers": 1,
+      "heap": 8294225
+    }
+  ],
+  "errors": []
+}

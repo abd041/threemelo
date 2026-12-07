@@ -80,6 +80,18 @@ class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *_): return None
 
 
+def valid_state_fragment(path, fragment):
+    # Application configuration fragments are not DOM ids. Validate recognized
+    # formats with the actual editor parsers instead of exempting arbitrary hashes.
+    if not ((path == '/3d-vase-generator/' and fragment.startswith('vase=')) or
+            (path == '/mug-mockup-generator/' and fragment.startswith('mug='))):
+        return False
+    result = subprocess.run(['node', 'scripts/validate-state-fragment.mjs'],
+                            input=json.dumps({'path': path, 'fragment': fragment}),
+                            capture_output=True, text=True, cwd=ROOT)
+    return result.returncode == 0
+
+
 def audit():
     registry = json.loads(subprocess.check_output([
         'node', '--input-type=module', '-e',
@@ -171,7 +183,7 @@ def audit():
                 if destination in pages:
                     check(target.scheme == 'https' and target.netloc == 'threemelo.com' and not target.query, f'Noncanonical internal link: {url} -> {href}')
                     graph[url].add(destination)
-                    if target.fragment: check(unquote(target.fragment) in pages[destination].ids, f'Broken fragment: {url} -> {href}')
+                    if target.fragment: check(unquote(target.fragment) in pages[destination].ids or valid_state_fragment(path, target.fragment), f'Broken fragment: {url} -> {href}')
                 else:
                     status, _, _ = fetch(path, 'HEAD')
                     if status != 200: broken.append(f'{url} -> {href}')

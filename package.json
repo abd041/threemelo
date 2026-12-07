@@ -35,9 +35,18 @@
     "test:viewer:browser": "node scripts/viewer-browser.mjs && node scripts/viewer-edge-cases.mjs",
     "audit:viewer:performance": "node scripts/viewer-performance.mjs",
     "assets:viewer": "node scripts/viewer-assets.mjs",
-    "fixtures:viewer": "node scripts/viewer-fixtures.mjs && node scripts/viewer-compressed-fixtures.mjs && node scripts/viewer-animation-fixtures.mjs"
+    "fixtures:viewer": "node scripts/viewer-fixtures.mjs && node scripts/viewer-compressed-fixtures.mjs && node scripts/viewer-animation-fixtures.mjs",
+    "test:mug:browser": "node scripts/mug-browser.mjs && node scripts/mug-edge-browser.mjs && node scripts/mug-regression.mjs",
+    "assets:mug": "node scripts/mug-assets.mjs",
+    "audit:mug:performance": "node scripts/mug-performance.mjs",
+    "test:svg:browser": "node scripts/svg-browser.mjs && node scripts/svg-resilience.mjs",
+    "audit:svg:performance": "node scripts/svg-performance.mjs",
+    "assets:svg": "node scripts/svg-assets.mjs",
+    "audit:svg:conversion": "node scripts/svg-benchmark.mjs"
   },
   "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "clipper-lib": "6.4.2",
     "next": "^15.5.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
@@ -49,6 +58,7 @@
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@fontsource-variable/space-grotesk": "^5.3.0",
     "@playwright/test": "^1.65.1",
+    "@types/clipper-lib": "6.4.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.180.0",

@@ -1,0 +1,666 @@
+{
+  "checks": [
+    "HTTP 200, exact title/canonical, one H1, social metadata, static SEO content, 14 FAQs, valid JSON-LD and deferred WebGL",
+    "Preview versus export pixel comparison: color difference below 5 of 255 levels",
+    "All eight presets and dimensional controls/reset",
+    "Raster upload/replace/remove; corrupt and SVG rejection; aspect fits, placement, rotation, horizontal flip; front/back orientation verified from exported pixels; full wrap",
+    "All materials, independent colors, scenes, lighting and non-pointer camera controls",
+    "PNG/JPEG/WebP decode at requested dimensions; alpha/JPEG flattening; true 2048/4096 renders; embedded GLB; four-entry ZIP",
+    "Bounded settings undo/redo and keyboard shortcuts, local save/clear, safe settings-only share, reset, flat preview, related links, sitemap, robots and neighboring route responses"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "widths": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "file": ".audit/mug/color-match-512-1x1.png",
+      "format": "png",
+      "redX": null,
+      "blueX": null,
+      "width": 512,
+      "height": 512,
+      "clear": 0,
+      "opaque": 262144,
+      "center": [
+        228,
+        227,
+        224,
+        255
+      ],
+      "left": [
+        230,
+        229,
+        226,
+        255
+      ],
+      "right": [
+        225,
+        223,
+        220,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/orientation-512-1x1.png",
+      "format": "png",
+      "redX": 157.5,
+      "blueX": 255,
+      "width": 512,
+      "height": 512,
+      "clear": 194387,
+      "opaque": 66804,
+      "center": [
+        44,
+        25,
+        232,
+        255
+      ],
+      "left": [
+        49,
+        25,
+        234,
+        255
+      ],
+      "right": [
+        34,
+        23,
+        228,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/flipped-512-1x1.png",
+      "format": "png",
+      "redX": 255,
+      "blueX": 157.5,
+      "width": 512,
+      "height": 512,
+      "clear": 194387,
+      "opaque": 66804,
+      "center": [
+        255,
+        58,
+        44,
+        255
+      ],
+      "left": [
+        255,
+        64,
+        45,
+        255
+      ],
+      "right": [
+        251,
+        50,
+        40,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/back-512-1x1.png",
+      "format": "png",
+      "redX": 256,
+      "blueX": 353.5,
+      "width": 512,
+      "height": 512,
+      "clear": 194380,
+      "opaque": 66789,
+      "center": [
+        201,
+        0,
+        15,
+        255
+      ],
+      "left": [
+        204,
+        0,
+        28,
+        255
+      ],
+      "right": [
+        202,
+        0,
+        21,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/wrap-512-1x1.png",
+      "format": "png",
+      "redX": 334.5,
+      "blueX": 398.5,
+      "width": 512,
+      "height": 512,
+      "clear": 194380,
+      "opaque": 66789,
+      "center": [
+        191,
+        189,
+        185,
+        255
+      ],
+      "left": [
+        193,
+        191,
+        186,
+        255
+      ],
+      "right": [
+        192,
+        190,
+        186,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/image-512-4x5.png",
+      "format": "png",
+      "redX": 259,
+      "blueX": null,
+      "width": 410,
+      "height": 512,
+      "clear": 156393,
+      "opaque": 52616,
+      "center": [
+        226,
+        224,
+        221,
+        255
+      ],
+      "left": [
+        228,
+        227,
+        224,
+        255
+      ],
+      "right": [
+        223,
+        221,
+        218,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/image-512-4x5.jpeg",
+      "format": "jpeg",
+      "redX": 259,
+      "blueX": 86.5,
+      "width": 410,
+      "height": 512,
+      "clear": 0,
+      "opaque": 209920,
+      "center": [
+        225,
+        224,
+        220,
+        255
+      ],
+      "left": [
+        228,
+        227,
+        223,
+        255
+      ],
+      "right": [
+        222,
+        221,
+        217,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/image-512-4x5.webp",
+      "format": "webp",
+      "redX": 259,
+      "blueX": 88.5,
+      "width": 410,
+      "height": 512,
+      "clear": 156364,
+      "opaque": 52643,
+      "center": [
+        226,
+        225,
+        221,
+        255
+      ],
+      "left": [
+        229,
+        227,
+        225,
+        255
+      ],
+      "right": [
+        223,
+        221,
+        217,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/image-2048-1x1.png",
+      "format": "png",
+      "redX": 1294,
+      "blueX": null,
+      "width": 2048,
+      "height": 2048,
+      "clear": 2859826,
+      "opaque": 1330029,
+      "center": [
+        226,
+        225,
+        221,
+        255
+      ],
+      "left": [
+        228,
+        227,
+        224,
+        255
+      ],
+      "right": [
+        223,
+        221,
+        218,
+        255
+      ]
+    },
+    {
+      "file": ".audit/mug/image-4096-1x1.png",
+      "format": "png",
+      "redX": 2588.5,
+      "blueX": null,
+      "width": 4096,
+      "height": 4096,
+      "clear": 11443518,
+      "opaque": 5324553,
+      "center": [
+        226,
+        225,
+        221,
+        255
+      ],
+      "left": [
+        228,
+        227,
+        224,
+        255
+      ],
+      "right": [
+        223,
+        221,
+        218,
+        255
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "timings": [
+    {
+      "action": "preset classic",
+      "elapsedIncluding150msWait": 377
+    },
+    {
+      "action": "preset large",
+      "elapsedIncluding150msWait": 254
+    },
+    {
+      "action": "preset latte",
+      "elapsedIncluding150msWait": 275
+    },
+    {
+      "action": "preset espresso",
+      "elapsedIncluding150msWait": 251
+    },
+    {
+      "action": "preset wide",
+      "elapsedIncluding150msWait": 329
+    },
+    {
+      "action": "preset camp",
+      "elapsedIncluding150msWait": 371
+    },
+    {
+      "action": "preset modern",
+      "elapsedIncluding150msWait": 256
+    },
+    {
+      "action": "preset tapered",
+      "elapsedIncluding150msWait": 289
+    }
+  ],
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://threemelo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Product mockups",
+          "item": "https://threemelo.com/tools/#product-mockups"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "3D Mug Mockup Generator",
+          "item": "https://threemelo.com/mug-mockup-generator/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://threemelo.com/mug-mockup-generator/#app",
+          "name": "ThreeMelo Mug Mockup Generator",
+          "url": "https://threemelo.com/mug-mockup-generator/",
+          "description": "Create realistic 3D mug mockups online for free. Upload your artwork, customize mug colors and lighting, and download high-resolution PNG or GLB files.",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Any",
+          "browserRequirements": "Requires JavaScript and WebGL 2",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "publisher": {
+            "@id": "https://threemelo.com/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://threemelo.com/mug-mockup-generator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is a mug mockup generator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is a visual design workspace that places your artwork on a virtual mug. Rotate the model to judge placement, choose materials and lighting, and download a presentation image. It does not manufacture or print the mug."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I create a mug mockup for free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Start the 3D preview, choose a mug style, and select an original sample or upload your image. Customize its placement and download a mockup. There is no account, watermark, payment step or download quota."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I upload my own logo or artwork?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Drag an image into the artwork area or choose a file from your device. Replace and remove controls let you try different designs. Transparent PNG is useful for logos because the mug color remains visible around the design."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What image formats are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "PNG, JPEG and WebP uploads are supported up to 20 MB, 32 megapixels and 16,384 pixels on either edge. Artwork is resized to a maximum edge of 2048 pixels to protect browser memory. Convert SVG files to PNG before importing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I create transparent PNG mug mockups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Enable Transparent background in Scene & lighting, then download PNG. Disable Ground shadow as well if you want only the mug silhouette. JPEG cannot store transparency and uses a white background."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I customize the mug color and handle?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Exterior, interior, handle and rim have separate color controls with HEX entry. The interior can follow the exterior. Glossy, matte, satin, enamel and a rough stoneware-style finish use different surface properties. Stoneware is a smooth material approximation, not a textured clay simulation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I create front and back mug designs?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Choose Double sided and reuse the front artwork, or turn off Reuse front artwork and upload a separate back image. Each side has its own positioning controls. Full wrap uses the front image across the selected wrap angle."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I download high-resolution mug mockups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "PNG, JPEG and supported WebP exports render at the selected resolution, up to a 4096-pixel longest edge where device memory permits. Choose a square, portrait or landscape ratio. A four-view ZIP contains front, back, right and perspective images."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use these mockups for Etsy or Shopify?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can use mockups to present your own designs, compare options or prepare product listing images. Check the marketplace image requirements and match the real mug you sell. A mockup cannot verify print colors, actual capacity or manufacturing tolerances."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the generator work on mobile devices?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The workspace puts the preview first on smaller screens and uses expandable settings. Drag to rotate or pinch to zoom inside the preview, and scroll from outside it. A browser with WebGL 2 and sufficient graphics memory is required; try a smaller export if a large image fails."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my uploaded images stored online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Artwork is decoded and edited locally in your browser. Optional local storage remembers settings only. Share links also contain settings only, so recipients need to add artwork themselves. Closing or reloading the tab clears uploaded images. Existing site analytics follows your consent choice and does not receive artwork or filenames."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export my mug as a 3D GLB model?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Download GLB embeds the mug geometry, surface materials and artwork, scaled in meters. Open it in a compatible 3D viewer to inspect the model. The editor’s studio background, ground plane and lighting are not included, so appearance can vary between viewers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use the generated mockup commercially?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You may use your exported mockup with artwork you own or are licensed to use. The six original ThreeMelo sample designs are provided for use in mockups, including commercial presentations. Uploading another person’s artwork does not grant you permission to use it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is a visual mockup the same as a sublimation print template?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The flat preview and guides explain visual placement on this model. They are not calibrated for a printer, press, coating or supplier. Obtain the manufacturer’s template and bleed specifications, then proof your design on the real product."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://threemelo.com/#organization",
+      "name": "ThreeMelo",
+      "url": "https://threemelo.com/",
+      "logo": "https://threemelo.com/brand-mark.svg",
+      "email": "everydaytools.pro@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "everydaytools.pro@gmail.com",
+        "url": "https://threemelo.com/contact/",
+        "availableLanguage": "English"
+      }
+    }
+  ],
+  "initialScripts": [
+    {
+      "url": "/_next/static/chunks/webpack-2ce8c587d314d39c.js",
+      "decodedBytes": 5661,
+      "transferBytes": 3173
+    },
+    {
+      "url": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "decodedBytes": 173025,
+      "transferBytes": 54364
+    },
+    {
+      "url": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "decodedBytes": 174931,
+      "transferBytes": 46538
+    },
+    {
+      "url": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "decodedBytes": 572,
+      "transferBytes": 237
+    },
+    {
+      "url": "/_next/static/chunks/8123-5d2f743cceab8ae3.js",
+      "decodedBytes": 15530,
+      "transferBytes": 3199
+    },
+    {
+      "url": "/_next/static/chunks/app/layout-062993b3321ce610.js",
+      "decodedBytes": 26031,
+      "transferBytes": 8698
+    },
+    {
+      "url": "/_next/static/chunks/3756-efec112973cf6b79.js",
+      "decodedBytes": 19771,
+      "transferBytes": 7599
+    },
+    {
+      "url": "/_next/static/chunks/app/mug-mockup-generator/page-90caee81cc21d07a.js",
+      "decodedBytes": 32126,
+      "transferBytes": 10692
+    }
+  ],
+  "previewScripts": [
+    {
+      "url": "/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "decodedBytes": 379026,
+      "transferBytes": 100507
+    },
+    {
+      "url": "/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "decodedBytes": 333366,
+      "transferBytes": 79461
+    },
+    {
+      "url": "/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "decodedBytes": 19225,
+      "transferBytes": 4307
+    },
+    {
+      "url": "/_next/static/chunks/7649.6dea93bc018b211f.js",
+      "decodedBytes": 11495,
+      "transferBytes": 5012
+    }
+  ],
+  "colorMatch": {
+    "meanAbsoluteChannelDifference": 1.1781935267643397
+  },
+  "glb": {
+    "bytes": 229124,
+    "meshes": 2,
+    "embeddedImages": 1
+  },
+  "exportScripts": [
+    {
+      "url": "/_next/static/chunks/9457.1aecb56c47dc1e54.js",
+      "decodedBytes": 34786,
+      "transferBytes": 10156
+    },
+    {
+      "url": "/_next/static/chunks/4518.db4099d51d3c455d.js",
+      "decodedBytes": 1161,
+      "transferBytes": 544
+    }
+  ],
+  "links": [
+    "/t-shirt-mockup-generator/",
+    "/bottle-mockup-generator/",
+    "/box-mockup-generator/",
+    "/glb-viewer/",
+    "/3d-model-viewer/",
+    "/book-cover-mockup-generator/",
+    "/contact/",
+    "/3d-logo-generator/",
+    "/3d-text-generator/"
+  ]
+}

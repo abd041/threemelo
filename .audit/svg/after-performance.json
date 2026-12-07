@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "mode": "mobile",
+      "measurement": "Median of three local Lighthouse lab runs, initial navigation; not field data",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "range": [
+        70,
+        100
+      ],
+      "lcpMs": 1167.753,
+      "cls": 0.001202,
+      "tbtMs": 93
+    },
+    {
+      "mode": "desktop",
+      "measurement": "Median of three local Lighthouse lab runs, initial navigation; not field data",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "range": [
+        100,
+        100
+      ],
+      "lcpMs": 309.811,
+      "cls": 0.00067,
+      "tbtMs": 0
+    }
+  ],
+  "htmlBytes": 83298,
+  "scripts": [
+    {
+      "src": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "gzip": 54364
+    },
+    {
+      "src": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "gzip": 46538
+    },
+    {
+      "src": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "gzip": 237
+    },
+    {
+      "src": "/_next/static/chunks/8123-5d2f743cceab8ae3.js",
+      "gzip": 3199
+    },
+    {
+      "src": "/_next/static/chunks/app/layout-9edfde828e8f6db0.js",
+      "gzip": 8741
+    },
+    {
+      "src": "/_next/static/chunks/app/svg-to-stl/page-5d7d059870c46f69.js",
+      "gzip": 10311
+    },
+    {
+      "src": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "gzip": 39627
+    },
+    {
+      "src": "/_next/static/chunks/webpack-305d3ef069a5c986.js",
+      "gzip": 3193
+    }
+  ]
+}

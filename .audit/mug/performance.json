@@ -1,0 +1,36 @@
+[
+  {
+    "mode": "mobile",
+    "measurement": "Median of three local Lighthouse lab runs before WebGL activation; not field data",
+    "scores": {
+      "performance": 75,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "performanceRange": [
+      68,
+      83
+    ],
+    "lcpMs": 2590.9225,
+    "cls": 0,
+    "tbtMs": 1047.874
+  },
+  {
+    "mode": "desktop",
+    "measurement": "Median of three local Lighthouse lab runs before WebGL activation; not field data",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "performanceRange": [
+      90,
+      100
+    ],
+    "lcpMs": 362.865,
+    "cls": 0.00571,
+    "tbtMs": 98.65700000000004
+  }
+]

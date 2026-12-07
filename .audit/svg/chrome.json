@@ -1,0 +1,8 @@
+{
+  "browser": "Installed Google Chrome",
+  "version": "158.0.8127.107",
+  "checks": [
+    "Keychain conversion, WebGL preview, mouse orbit/pan, keyboard zoom/fit, fullscreen/Escape and both STL downloads"
+  ],
+  "errors": []
+}

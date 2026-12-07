@@ -1,0 +1,19 @@
+export const title='SVG to STL Converter – Free Online for 3D Printing';
+export const description='Convert SVG files to STL online for free. Customize dimensions, extrusion thickness and preview your 3D model. No signup or server uploads required.';
+export const faqs=[
+  ['How do I convert SVG to STL?','Upload or paste a self-contained SVG, or choose a sample. Set width, height and thickness, review the sanitized 2D preview and mesh diagnostics, then download Binary or ASCII STL.'],
+  ['Can I convert SVG to STL for free?','Yes. Conversion, previews and both STL formats are free, with no signup or watermark. Safety limits protect browser memory and processing time.'],
+  ['Can I convert SVG to STL without installing software?','Yes. The converter runs in your browser. You still need a slicer and an appropriate printer workflow to manufacture a physical part.'],
+  ['Can I use the STL file for 3D printing?','STL is a common slicer input. Import using millimeters and inspect the model for suitable dimensions, wall thickness, supports and separate components. Passing the available mesh checks does not guarantee printability.'],
+  ['How do I change extrusion thickness?','Use Extrusion thickness in millimeters. It controls the distance between the two flat caps, from 0.5 to 50 mm. Changing orientation rotates this dimension into the selected up axis.'],
+  ['Can I convert a logo into a 3D model?','Yes, when the logo consists of supported filled vector paths. Convert live text and strokes to outlines first. Colors and textures are not stored in standard STL files.'],
+  ['Does the converter preserve holes?','Supported compound paths preserve holes according to their evenodd or nonzero fill rule. The sample library includes a keychain and a plate with three holes. Check the preview if an editor exported the wrong winding or fill rule.'],
+  ['Can I convert SVG text?','Live SVG text is omitted with a warning. Convert text to paths in your vector editor so the intended font shapes are included without requiring fonts in the browser.'],
+  ['Why are parts of my SVG missing?','Images, text, effects, clipping, masks and unsupported styling cannot become reliable filled geometry here. Warnings identify omitted content. Strokes must be converted to filled outlines. Hidden elements and fill="none" do not create solids.'],
+  ['What is the difference between Binary and ASCII STL?','Both encode the same triangles. Binary is compact and is the default. ASCII is readable text and usually larger. Neither format carries a reliable physical unit declaration or standard material data.'],
+  ['Are my SVG files uploaded to a server?','No. XML parsing, polygon operations, mesh checks and STL serialization run locally in a Web Worker. This tool does not persist your SVG or generated model.'],
+  ['Can I use the converter on my phone?','The workspace adapts to small screens and supports touch orbit and pinch gestures. Processing limits still apply, and complex files can exceed a device’s memory. WebGL is needed only for the interactive 3D preview.'],
+  ['Why is my exported model the wrong size?','STL stores unitless coordinates. Select millimeters in the slicer. Width and height refer to occupied artwork bounds, not blank margins in the SVG viewBox. Read the actual X × Y × Z dimensions before downloading.'],
+  ['Can I merge overlapping SVG shapes?','Yes. Merge overlapping filled shapes resolves planar unions before extrusion, removing overlapping interior walls. Turning merging off preserves separate filled objects but may produce intersecting shells and an ambiguous volume.'],
+  ['Is every exported model guaranteed to be printable?','No. Mesh diagnostics check implemented geometric properties. They cannot certify printer tolerances, material strength, supports, minimum features or every possible intersection. Inspect the exported file in a slicer before printing.'],
+] as const;

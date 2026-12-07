@@ -1,0 +1,50 @@
+{
+  "htmlBytes": 92446,
+  "scripts": [
+    {
+      "src": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 173025,
+      "gzip": 54364
+    },
+    {
+      "src": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 174931,
+      "gzip": 46538
+    },
+    {
+      "src": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 572,
+      "gzip": 237
+    },
+    {
+      "src": "/_next/static/chunks/8123-5d2f743cceab8ae3.js",
+      "bytes": 15530,
+      "gzip": 3199
+    },
+    {
+      "src": "/_next/static/chunks/app/layout-062993b3321ce610.js",
+      "bytes": 26031,
+      "gzip": 8698
+    },
+    {
+      "src": "/_next/static/chunks/3756-efec112973cf6b79.js",
+      "bytes": 19771,
+      "gzip": 7599
+    },
+    {
+      "src": "/_next/static/chunks/app/mug-mockup-generator/page-90caee81cc21d07a.js",
+      "bytes": 32126,
+      "gzip": 10692
+    },
+    {
+      "src": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "gzip": 39627
+    },
+    {
+      "src": "/_next/static/chunks/webpack-2ce8c587d314d39c.js",
+      "bytes": 5661,
+      "gzip": 3173
+    }
+  ]
+}

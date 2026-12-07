@@ -1,0 +1,12 @@
+import {chromium,expect} from '@playwright/test';
+import fs from 'node:fs';
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||'C:/Users/HP/AppData/Local/ms-playwright/chromium-1223/chrome-win64/chrome.exe'}),page=await browser.newPage({viewport:{width:1440,height:1000}}),base=process.env.MUG_URL||'http://127.0.0.1:4207';
+const dir='public/examples/mug';fs.mkdirSync(dir,{recursive:true});
+try{
+  await page.addInitScript(()=>localStorage.setItem('threemelo-consent','{"analytics":false}'));await page.goto(base+'/mug-mockup-generator/');await page.getByRole('button',{name:'Start 3D preview',exact:true}).click();await expect(page.getByRole('button',{name:'Download PNG',exact:true})).toBeEnabled({timeout:60000});
+  await page.getByLabel('Image format',{exact:true}).selectOption('webp');await page.getByLabel('Longest edge (px)',{exact:true}).selectOption('1280');await page.getByLabel('Aspect ratio',{exact:true}).selectOption('3:2');
+  const pending=page.waitForEvent('download');await page.getByRole('button',{name:'Download WEBP',exact:true}).click();await(await pending).saveAs(dir+'/default.webp');
+  for(let i=0;i<6;i++){await page.getByLabel('Original sample designs',{exact:true}).selectOption(String(i));const uri=await page.getByAltText('front artwork preview').getAttribute('src');fs.writeFileSync(`${dir}/sample-${i+1}.png`,Buffer.from(uri.split(',')[1],'base64'));}
+  const uri='data:image/webp;base64,'+fs.readFileSync(dir+'/default.webp').toString('base64');
+  await page.setViewportSize({width:1200,height:630});await page.setContent(`<html><body style="margin:0;background:#e8ded0;color:#292737;font-family:Arial,sans-serif"><main style="width:1200px;height:630px;display:flex;align-items:center;position:relative;overflow:hidden"><img src="${uri}" style="position:absolute;right:-140px;width:1000px;height:667px;object-fit:cover"/><section style="z-index:1;padding-left:60px;width:470px"><p style="font-size:18px;letter-spacing:4px;color:#695197">THREEMELO</p><h1 style="font-size:58px;line-height:1.05;letter-spacing:-2.5px;margin:34px 0 24px">Your artwork.<br/>A fresh<br/>perspective.</h1><p style="font-size:23px;line-height:1.5">Free 3D Mug<br/>Mockup Generator</p><p style="font-size:15px;margin-top:42px;color:#554a60">LOCAL EDITING · NO WATERMARK</p></section></main></body></html>`);await page.screenshot({path:'public/social/mug-mockup-generator.png'});console.log('Created six original sample PNGs, a real rendered preview and a 1200×630 social image.');
+}finally{await browser.close();}

@@ -1,0 +1,167 @@
+{
+  "checks": [
+    "Eight samples, exact dimensions/volume, aspect lock, binary/ASCII equivalence, camera directions, orthographic/wireframe/color/grid/axes and idle demand rendering",
+    "Upload, replace, paste, unsupported-feature warnings, malicious SVG rejection and recovery",
+    "Responsive matrix, light/dark axe, metadata/schema/sitemap/links, favorites/theme/search/menu and remove/reset",
+    "Export reopened in existing independent STL Viewer",
+    "WebGL failure still allows STL downloads",
+    "390px touch-emulated upload, 3D inspection and STL download"
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false
+    }
+  ],
+  "exports": [
+    {
+      "name": "rectangle-binary.stl",
+      "suggested": "Geometric-block-20mm-4mm.stl",
+      "bytes": 684,
+      "dimensions": [
+        20,
+        30,
+        4
+      ],
+      "triangles": 12,
+      "closed": true
+    },
+    {
+      "name": "rectangle-ascii.stl",
+      "suggested": "Geometric-block-20mm-4mm.stl",
+      "bytes": 1181,
+      "dimensions": [
+        20,
+        30,
+        4
+      ],
+      "triangles": 12,
+      "closed": true
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "external": [],
+  "benchmarks": [
+    {
+      "sample": "Geometric block",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 36.000 × 3.000 mm\nTriangles / unique vertices\n12 / 8\nComponents\n1\nSurface area\n4896.00 mm²\nEstimated volume\n6480.00 mm³\nConversion time\n10 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Outline logo",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 60.000 × 3.000 mm\nTriangles / unique vertices\n32 / 16\nComponents\n1\nSurface area\n3463.68 mm²\nEstimated volume\n4050.00 mm³\nConversion time\n10 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Keychain",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 36.000 × 3.000 mm\nTriangles / unique vertices\n400 / 200\nComponents\n1\nSurface area\n4806.73 mm²\nEstimated volume\n6285.20 mm³\nConversion time\n68 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Decorative star",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 58.125 × 3.000 mm\nTriangles / unique vertices\n36 / 20\nComponents\n1\nSurface area\n2952.09 mm²\nEstimated volume\n3387.89 mm³\nConversion time\n38 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Multiple holes",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 36.000 × 3.000 mm\nTriangles / unique vertices\n72 / 32\nComponents\n1\nSurface area\n3816.00 mm²\nEstimated volume\n3888.00 mm³\nConversion time\n36 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Overlapping shapes",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 36.000 × 3.000 mm\nTriangles / unique vertices\n28 / 16\nComponents\n1\nSurface area\n4032.00 mm²\nEstimated volume\n5184.00 mm³\nConversion time\n39 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Rounded badge",
+      "stats": "Mesh passed the available geometry checks.\nActual X × Y × Z\n60.000 × 36.000 × 3.000 mm\nTriangles / unique vertices\n204 / 104\nComponents\n1\nSurface area\n4637.95 mm²\nEstimated volume\n6176.57 mm³\nConversion time\n52 ms\nDetailed mesh checks\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    },
+    {
+      "sample": "Separate components",
+      "stats": "Geometry needs your attention.\nActual X × Y × Z\n60.000 × 21.600 × 3.000 mm\nTriangles / unique vertices\n104 / 56\nComponents\n2\nSurface area\n2278.58 mm²\nEstimated volume\n2680.87 mm³\nConversion time\n39 ms\nDetailed mesh checks\n2 disconnected components will export together. They are separate physical pieces.\n\nGeometry checks do not certify manufacturability. Inspect wall thickness, supports, disconnected pieces and material suitability in your slicer."
+    }
+  ],
+  "compatibility": [
+    {
+      "name": "Firefox",
+      "result": "NOT VERIFIED",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    },
+    {
+      "name": "WebKit",
+      "result": "NOT VERIFIED",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    },
+    {
+      "name": "Edge",
+      "version": "158.0.4370.61",
+      "result": "PASS: sample conversion and binary download"
+    }
+  ],
+  "initialScripts": [
+    {
+      "url": "/_next/static/chunks/webpack-305d3ef069a5c986.js",
+      "bytes": 3193
+    },
+    {
+      "url": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 54364
+    },
+    {
+      "url": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 237
+    },
+    {
+      "url": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 46538
+    },
+    {
+      "url": "/_next/static/chunks/8123-5d2f743cceab8ae3.js",
+      "bytes": 3199
+    },
+    {
+      "url": "/_next/static/chunks/app/layout-9edfde828e8f6db0.js",
+      "bytes": 8741
+    },
+    {
+      "url": "/_next/static/chunks/app/svg-to-stl/page-5d7d059870c46f69.js",
+      "bytes": 10311
+    }
+  ]
+}

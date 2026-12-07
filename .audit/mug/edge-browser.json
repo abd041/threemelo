@@ -1,0 +1,567 @@
+{
+  "checks": [
+    "Shared settings restore with uploaded images excluded",
+    "Idle preview stops submitting GPU draw calls",
+    "Reduced motion disables automatic rotation",
+    "WebGL context-loss message, disabled export and preview reload",
+    "18 upload/preset/export cycles: GPU allocation counts stable and retained JS heap bounded",
+    "Exported GLB successfully opened in the separate existing GLB Viewer",
+    "Invalid configuration recovery and useful WebGL-unavailable fallback with educational content retained"
+  ],
+  "memory": [
+    {
+      "cycle": 6,
+      "textures": 12,
+      "buffers": 20,
+      "heapBytes": 8604008
+    },
+    {
+      "cycle": 12,
+      "textures": 12,
+      "buffers": 20,
+      "heapBytes": 8351128
+    },
+    {
+      "cycle": 18,
+      "textures": 12,
+      "buffers": 20,
+      "heapBytes": 8519268
+    }
+  ],
+  "errors": [],
+  "events": [
+    {
+      "name": "pointerdown",
+      "duration": 24
+    },
+    {
+      "name": "pointerup",
+      "duration": 24
+    },
+    {
+      "name": "click",
+      "duration": 24
+    },
+    {
+      "name": "pointerdown",
+      "duration": 48
+    },
+    {
+      "name": "pointerup",
+      "duration": 48
+    },
+    {
+      "name": "click",
+      "duration": 48
+    },
+    {
+      "name": "pointerdown",
+      "duration": 32
+    },
+    {
+      "name": "pointerup",
+      "duration": 32
+    },
+    {
+      "name": "click",
+      "duration": 32
+    },
+    {
+      "name": "pointerdown",
+      "duration": 64
+    },
+    {
+      "name": "pointerup",
+      "duration": 64
+    },
+    {
+      "name": "click",
+      "duration": 64
+    },
+    {
+      "name": "pointerdown",
+      "duration": 40
+    },
+    {
+      "name": "pointerup",
+      "duration": 40
+    },
+    {
+      "name": "click",
+      "duration": 40
+    },
+    {
+      "name": "pointerdown",
+      "duration": 24
+    },
+    {
+      "name": "pointerup",
+      "duration": 24
+    },
+    {
+      "name": "click",
+      "duration": 24
+    },
+    {
+      "name": "pointerdown",
+      "duration": 416
+    },
+    {
+      "name": "pointerup",
+      "duration": 416
+    },
+    {
+      "name": "click",
+      "duration": 416
+    },
+    {
+      "name": "pointerdown",
+      "duration": 24
+    },
+    {
+      "name": "pointerup",
+      "duration": 24
+    },
+    {
+      "name": "click",
+      "duration": 24
+    },
+    {
+      "name": "pointerdown",
+      "duration": 16
+    },
+    {
+      "name": "pointerup",
+      "duration": 16
+    },
+    {
+      "name": "click",
+      "duration": 16
+    },
+    {
+      "name": "pointerdown",
+      "duration": 48
+    },
+    {
+      "name": "pointerup",
+      "duration": 48
+    },
+    {
+      "name": "click",
+      "duration": 48
+    },
+    {
+      "name": "pointerdown",
+      "duration": 176
+    },
+    {
+      "name": "pointerup",
+      "duration": 176
+    },
+    {
+      "name": "click",
+      "duration": 176
+    },
+    {
+      "name": "pointerdown",
+      "duration": 64
+    },
+    {
+      "name": "pointerup",
+      "duration": 64
+    },
+    {
+      "name": "click",
+      "duration": 64
+    },
+    {
+      "name": "pointerdown",
+      "duration": 80
+    },
+    {
+      "name": "pointerup",
+      "duration": 80
+    },
+    {
+      "name": "click",
+      "duration": 80
+    },
+    {
+      "name": "pointerdown",
+      "duration": 48
+    },
+    {
+      "name": "pointerup",
+      "duration": 40
+    },
+    {
+      "name": "click",
+      "duration": 40
+    },
+    {
+      "name": "pointerdown",
+      "duration": 96
+    },
+    {
+      "name": "pointerup",
+      "duration": 96
+    },
+    {
+      "name": "click",
+      "duration": 96
+    },
+    {
+      "name": "pointerdown",
+      "duration": 72
+    },
+    {
+      "name": "pointerup",
+      "duration": 72
+    },
+    {
+      "name": "click",
+      "duration": 72
+    },
+    {
+      "name": "pointerdown",
+      "duration": 224
+    },
+    {
+      "name": "pointerup",
+      "duration": 224
+    },
+    {
+      "name": "click",
+      "duration": 224
+    },
+    {
+      "name": "pointerdown",
+      "duration": 112
+    },
+    {
+      "name": "pointerup",
+      "duration": 112
+    },
+    {
+      "name": "click",
+      "duration": 112
+    },
+    {
+      "name": "pointerdown",
+      "duration": 200
+    },
+    {
+      "name": "pointerup",
+      "duration": 200
+    },
+    {
+      "name": "click",
+      "duration": 200
+    },
+    {
+      "name": "pointerdown",
+      "duration": 128
+    },
+    {
+      "name": "pointerup",
+      "duration": 128
+    },
+    {
+      "name": "click",
+      "duration": 128
+    },
+    {
+      "name": "pointerdown",
+      "duration": 112
+    },
+    {
+      "name": "pointerup",
+      "duration": 112
+    },
+    {
+      "name": "click",
+      "duration": 112
+    },
+    {
+      "name": "pointerdown",
+      "duration": 72
+    },
+    {
+      "name": "pointerup",
+      "duration": 72
+    },
+    {
+      "name": "click",
+      "duration": 72
+    },
+    {
+      "name": "pointerdown",
+      "duration": 160
+    },
+    {
+      "name": "pointerup",
+      "duration": 160
+    },
+    {
+      "name": "click",
+      "duration": 160
+    },
+    {
+      "name": "pointerdown",
+      "duration": 56
+    },
+    {
+      "name": "pointerup",
+      "duration": 56
+    },
+    {
+      "name": "click",
+      "duration": 56
+    },
+    {
+      "name": "pointerdown",
+      "duration": 96
+    },
+    {
+      "name": "pointerup",
+      "duration": 96
+    },
+    {
+      "name": "click",
+      "duration": 96
+    },
+    {
+      "name": "pointerdown",
+      "duration": 72
+    },
+    {
+      "name": "pointerup",
+      "duration": 72
+    },
+    {
+      "name": "click",
+      "duration": 72
+    },
+    {
+      "name": "pointerdown",
+      "duration": 96
+    },
+    {
+      "name": "pointerup",
+      "duration": 96
+    },
+    {
+      "name": "click",
+      "duration": 96
+    },
+    {
+      "name": "pointerdown",
+      "duration": 40
+    },
+    {
+      "name": "pointerup",
+      "duration": 40
+    },
+    {
+      "name": "click",
+      "duration": 40
+    },
+    {
+      "name": "pointerdown",
+      "duration": 176
+    },
+    {
+      "name": "pointerup",
+      "duration": 176
+    },
+    {
+      "name": "click",
+      "duration": 176
+    },
+    {
+      "name": "pointerdown",
+      "duration": 72
+    },
+    {
+      "name": "pointerup",
+      "duration": 72
+    },
+    {
+      "name": "click",
+      "duration": 72
+    },
+    {
+      "name": "pointerdown",
+      "duration": 80
+    },
+    {
+      "name": "pointerup",
+      "duration": 80
+    },
+    {
+      "name": "click",
+      "duration": 80
+    },
+    {
+      "name": "pointerdown",
+      "duration": 40
+    },
+    {
+      "name": "pointerup",
+      "duration": 40
+    },
+    {
+      "name": "click",
+      "duration": 40
+    },
+    {
+      "name": "pointerdown",
+      "duration": 56
+    },
+    {
+      "name": "pointerup",
+      "duration": 56
+    },
+    {
+      "name": "click",
+      "duration": 56
+    },
+    {
+      "name": "pointerdown",
+      "duration": 64
+    },
+    {
+      "name": "pointerup",
+      "duration": 64
+    },
+    {
+      "name": "click",
+      "duration": 64
+    },
+    {
+      "name": "pointerdown",
+      "duration": 160
+    },
+    {
+      "name": "pointerup",
+      "duration": 160
+    },
+    {
+      "name": "click",
+      "duration": 160
+    },
+    {
+      "name": "pointerdown",
+      "duration": 72
+    },
+    {
+      "name": "pointerup",
+      "duration": 72
+    },
+    {
+      "name": "click",
+      "duration": 72
+    },
+    {
+      "name": "pointerdown",
+      "duration": 184
+    },
+    {
+      "name": "pointerup",
+      "duration": 184
+    },
+    {
+      "name": "click",
+      "duration": 184
+    },
+    {
+      "name": "pointerdown",
+      "duration": 48
+    },
+    {
+      "name": "pointerup",
+      "duration": 48
+    },
+    {
+      "name": "click",
+      "duration": 48
+    },
+    {
+      "name": "pointerdown",
+      "duration": 80
+    },
+    {
+      "name": "pointerup",
+      "duration": 80
+    },
+    {
+      "name": "click",
+      "duration": 80
+    },
+    {
+      "name": "pointerdown",
+      "duration": 280
+    },
+    {
+      "name": "pointerup",
+      "duration": 280
+    },
+    {
+      "name": "click",
+      "duration": 280
+    },
+    {
+      "name": "pointerdown",
+      "duration": 104
+    },
+    {
+      "name": "pointerup",
+      "duration": 104
+    },
+    {
+      "name": "click",
+      "duration": 104
+    },
+    {
+      "name": "pointerdown",
+      "duration": 88
+    },
+    {
+      "name": "pointerup",
+      "duration": 88
+    },
+    {
+      "name": "click",
+      "duration": 88
+    },
+    {
+      "name": "pointerdown",
+      "duration": 136
+    },
+    {
+      "name": "pointerup",
+      "duration": 136
+    },
+    {
+      "name": "click",
+      "duration": 136
+    },
+    {
+      "name": "pointerdown",
+      "duration": 72
+    },
+    {
+      "name": "pointerup",
+      "duration": 72
+    },
+    {
+      "name": "click",
+      "duration": 72
+    }
+  ],
+  "viewerDimensions": [
+    "Width0.11265",
+    "Height0.095",
+    "Depth0.08"
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "mode": "mobile",
+    "measurement": "Local production static export over gzip; initial page before explicit WebGL activation; lab data, not field INP",
+    "scores": {
+      "performance": 68,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 2690.946,
+    "cls": 0.000811,
+    "tbtMs": 2377.027,
+    "failures": [
+      {
+        "id": "first-contentful-paint",
+        "value": "1.1 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "value": "2.7 s"
+      },
+      {
+        "id": "speed-index",
+        "value": "2.6 s"
+      },
+      {
+        "id": "total-blocking-time",
+        "value": "2,380 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "1,080 ms"
+      },
+      {
+        "id": "interactive",
+        "value": "4.3 s"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "value": "5.9 s"
+      },
+      {
+        "id": "bootup-time",
+        "value": "1.6 s"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 21 KiB"
+      },
+      {
+        "id": "forced-reflow-insight"
+      },
+      {
+        "id": "image-delivery-insight",
+        "value": "Est savings of 6 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight",
+        "value": "Est savings of 290 ms"
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "measurement": "Local production static export over gzip; initial page before explicit WebGL activation; lab data, not field INP",
+    "scores": {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 377.391,
+    "cls": 0.005744,
+    "tbtMs": 171.23399999999998,
+    "failures": [
+      {
+        "id": "total-blocking-time",
+        "value": "170 ms"
+      },
+      {
+        "id": "max-potential-fid",
+        "value": "250 ms"
+      },
+      {
+        "id": "unused-javascript",
+        "value": "Est savings of 21 KiB"
+      },
+      {
+        "id": "image-delivery-insight",
+        "value": "Est savings of 5 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "value": "Est savings of 12 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight"
+      },
+      {
+        "id": "render-blocking-insight"
+      }
+    ]
+  }
+]

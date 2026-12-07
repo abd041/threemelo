@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "IndexedDB abort after request success triggers localStorage fallback; fallback remains visible when IndexedDB works on reload",
+    "Editor shortcuts scoped to focus; Help dialog Tab wraps and Escape closes",
+    "Real WebGL context loss activates 2D fallback; restored context returns to 3D",
+    "Storage denial reports actionable error and refuses replacement that would lose current work",
+    "390px touch emulation: catalog, numeric resize, touch drag, local save and JSON/PNG download"
+  ],
+  "errors": []
+}

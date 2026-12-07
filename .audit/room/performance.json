@@ -1,0 +1,104 @@
+{
+  "browser": "148.0.7778.96",
+  "quality": "balanced",
+  "samples": [
+    {
+      "count": 0,
+      "importMs": 239.82310000000007,
+      "renderedCallbacks": 56,
+      "medianCallbackCpuMs": 0.6999999992549419,
+      "p95CallbackCpuMs": 1.5,
+      "resources": {
+        "Buffer": 18,
+        "Texture": 5,
+        "Program": 3
+      },
+      "heap": 10898975
+    },
+    {
+      "count": 10,
+      "importMs": 260.5845999999997,
+      "renderedCallbacks": 57,
+      "medianCallbackCpuMs": 1.300000000745058,
+      "p95CallbackCpuMs": 2.7999999970197678,
+      "resources": {
+        "Buffer": 218,
+        "Texture": 5,
+        "Program": 3
+      },
+      "heap": 13474696
+    },
+    {
+      "count": 25,
+      "importMs": 273.59400000000005,
+      "renderedCallbacks": 60,
+      "medianCallbackCpuMs": 3.900000002235174,
+      "p95CallbackCpuMs": 6.199999999254942,
+      "resources": {
+        "Buffer": 518,
+        "Texture": 5,
+        "Program": 3
+      },
+      "heap": 16460619
+    },
+    {
+      "count": 50,
+      "importMs": 277.28639999999996,
+      "renderedCallbacks": 63,
+      "medianCallbackCpuMs": 5.199999999254942,
+      "p95CallbackCpuMs": 8,
+      "resources": {
+        "Buffer": 1018,
+        "Texture": 5,
+        "Program": 3
+      },
+      "heap": 17995096
+    },
+    {
+      "count": 100,
+      "importMs": 264.3936999999996,
+      "renderedCallbacks": 57,
+      "medianCallbackCpuMs": 6,
+      "p95CallbackCpuMs": 9.600000001490116,
+      "resources": {
+        "Buffer": 2018,
+        "Texture": 5,
+        "Program": 3
+      },
+      "heap": 19622954
+    },
+    {
+      "count": 200,
+      "importMs": 380.2711999999992,
+      "renderedCallbacks": 57,
+      "medianCallbackCpuMs": 6.800000000745058,
+      "p95CallbackCpuMs": 10.299999997019768,
+      "resources": {
+        "Buffer": 4018,
+        "Texture": 5,
+        "Program": 3
+      },
+      "heap": 28658824
+    }
+  ],
+  "limitations": "Headless desktop browser. Callback CPU time excludes asynchronous GPU completion. Import time includes Playwright/file validation and a 200ms settling delay. Not physical mobile FPS.",
+  "graphics": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dpr": 1,
+    "cores": 12
+  },
+  "resourceCycles": {
+    "before": {
+      "Buffer": 4018,
+      "Texture": 5,
+      "Program": 3
+    },
+    "after": {
+      "Buffer": 4018,
+      "Texture": 5,
+      "Program": 3
+    },
+    "cycles": 12
+  }
+}

@@ -42,7 +42,8 @@ test('rotated footprints and elevation rules', () => {
   const lamp = {id: 'lamp', type: 'table-lamp', place: 'surface', x: 0, z: 0, width: 0.25, depth: 0.25, height: 0.45, rotation: 0, elevation: 0.75};
   const project = {...room, items: [rug, table, lamp]};
   assert.deepEqual(placementIssues(project, rug), []);
-  assert.deepEqual(placementIssues(project, lamp), []);
+  assert.ok(placementIssues(project, lamp).includes('has no supporting surface at this elevation'));
+  assert.deepEqual(placementIssues(project, {...lamp, elevation:table.height}), []);
   assert.ok(placementIssues(project, {...table, x: 20}).includes('extends outside the room'));
 });
 

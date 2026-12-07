@@ -1,9 +1,11 @@
 'use client';
 import {useEffect, useRef, useState} from 'react';
 import {trackDownload, track} from '../../lib/analytics.mjs';
-import {FLOORS, FURNITURE, OPENINGS, TEMPLATES, WALL_COLORS, addFurniture, addOpening, blankProject, createHistory, cryptoId, deleteBrowserProject, formatArea, inventoryCsv, listBrowserProjects, metrics, migrateLegacy, parseLength, pdfBytes, placementIssues, readPrefs, rectPoints, saveBrowserProject, snapToWall, snapValue, templateProject, validateProject, writePrefs} from '../../lib/room-planner.mjs';
+import {FLOORS, FURNITURE, OPENINGS, TEMPLATES, WALL_COLORS, addFurniture, addOpening, blankProject, createHistory, cryptoId, deleteBrowserProject, formatArea, formatLength, inventoryCsv, listBrowserProjects, metrics, migrateLegacy, parseLength, pdfBytes, placementIssues, readPrefs, rectPoints, saveBrowserProject, snapToWall, snapValue, templateProject, validateProject, writePrefs} from '../../lib/room-planner.mjs';
 import Library from './Library.jsx';
 import Inspector from './Inspector.jsx';
+import FloorPlan from './FloorPlan';
+import {planPng} from '../../lib/room-image';
 
 const roomEvent = (name, detail) => track(name, {tool: '3d-room-planner', detail});
 
@@ -11,6 +13,7 @@ export default function Studio() {
   const host = useRef(null);
   const shell = useRef(null);
   const engine = useRef(null);
+  const plan = useRef(null);
   const history = useRef(null);
   const projectRef = useRef(validateProject(blankProject()));
   const fileRef = useRef(null);
@@ -30,6 +33,7 @@ export default function Studio() {
   const [distance, setDistance] = useState(null);
   const [pending, setPending] = useState(null);
   const [quality, setQuality] = useState('auto');
+  const [walls, setWalls] = useState('auto');
   const [paper, setPaper] = useState('Letter');
   const [landscape, setLandscape] = useState(true);
   const selectedRef = useRef([]);
@@ -45,7 +49,8 @@ export default function Studio() {
       transient.current = false;
     } else transient.current = true;
     projectRef.current = record ? history.current.peek() : safe;
-    setProject(projectRef.current);
+    if(record || plan.current || !engine.current) setProject(projectRef.current);
+    else engine.current.update(projectRef.current, selectedRef.current);
     return projectRef.current;
   }
   function commit(recipe) {
@@ -89,14 +94,14 @@ export default function Studio() {
       });
     } catch (error) { setStatus(error.message); }
   }
-  function endDrag() {
+  function endDrag(id, cancelled = false) {
     const next = projectRef.current;
-    const blocked = next.strict && next.items.some(item => selectedRef.current.includes(item.id) && placementIssues(next, item).length);
+    const blocked = cancelled || (next.strict && next.items.some(item => selectedRef.current.includes(item.id) && placementIssues(next, item).length));
     if (blocked) {
       projectRef.current = history.current.peek();
       setProject(projectRef.current);
       transient.current = false;
-      setStatus('Strict placement kept the previous position. Warnings are planning aids, not code checks.');
+      setStatus(cancelled ? 'Movement cancelled.' : 'Strict placement kept the previous position. Warnings are planning aids, not code checks.');
       return;
     }
     if (JSON.stringify(history.current.peek()) !== JSON.stringify(next)) {
@@ -132,26 +137,36 @@ export default function Studio() {
   async function refreshProjects() { setProjects(await listBrowserProjects()); }
   async function persist(manual) {
     try {
+      if (transient.current) return;
       const current = validateProject(projectRef.current);
       const id = current.id || cryptoId();
+      if (!current.id) {
+        current.id = id;
+        projectRef.current = {...projectRef.current, id};
+        history.current.setIdentity(id);
+        setProject(projectRef.current);
+      }
       let thumbnail = current.thumbnail || '';
       if (manual && engine.current) { try { thumbnail = engine.current.capture(320, 180); } catch { thumbnail = ''; } }
       const saved = await saveBrowserProject({...current, id, thumbnail: thumbnail || current.thumbnail || ''});
-      if (!current.id) {
-        projectRef.current = {...projectRef.current, id: saved.id};
-        setProject(projectRef.current);
-      }
+      if(projectRef.current.id !== id) return true;
       writePrefs({...readPrefs(), lastId: saved.id, recent});
       setStatus(manual ? 'Saved in this browser.' : 'Saved automatically in this browser.');
       if (manual) roomEvent('project_saved', 'manual');
       await refreshProjects();
-    } catch (error) { setStatus(error.message); }
+      return true;
+    } catch (error) { setStatus(error.message); return false; }
   }
-  function loadProject(record, eventName) {
+  async function loadProject(record, eventName, keepHistory = false) {
     const next = validateProject(record);
-    history.current = createHistory(next);
+    if(eventName && (projectRef.current.items.length || projectRef.current.openings.length) && !await persist(false)) return;
+    if(keepHistory) history.current.commit(next);
+    else history.current = createHistory(next);
     projectRef.current = next;
     setProject(next);
+    transient.current = false;
+    engine.current?.update(next, []);
+    engine.current?.fit(view);
     select(null);
     writePrefs({...readPrefs(), lastId: next.id});
     setDialog('');
@@ -162,11 +177,12 @@ export default function Studio() {
     if (projectRef.current.items.length || projectRef.current.openings.length) setPending({kind, id});
     else applyPending({kind, id});
   }
-  function applyPending(request) {
+  async function applyPending(request) {
     try {
-      if (request.kind === 'template') loadProject({...templateProject(request.id), id: ''}, null);
+      if((projectRef.current.items.length || projectRef.current.openings.length) && !await persist(false)) return;
+      if (request.kind === 'template') await loadProject({...templateProject(request.id), id: cryptoId()}, null, true);
       if (request.kind === 'template') roomEvent('room_template_loaded', request.id);
-      if (request.kind === 'blank') loadProject({...blankProject(), id: ''});
+      if (request.kind === 'blank') await loadProject({...blankProject(), id: cryptoId()}, null, true);
       setPending(null);
       setDialog('');
     } catch (error) { setStatus(error.message); }
@@ -182,10 +198,11 @@ export default function Studio() {
     setTimeout(() => URL.revokeObjectURL(url), 2000);
     setStatus('Download started. Your browser confirms the file.');
   }
-  function exportPng(width, height, detail) {
-    if (!engine.current) { setFailed('The 3D view is unavailable, so this image cannot be rendered.'); return; }
+  async function exportPng(width, height, detail) {
+    if (!engine.current && !plan.current) { setStatus('Wait for the plan to load before exporting.'); return; }
     try {
-      const url = engine.current.capture(width, height);
+      const svg=shell.current?.querySelector('.rp-plan svg');
+      const url = svg ? await planPng(svg,width,height) : engine.current.capture(width, height);
       const a = document.createElement('a');
       a.href = url;
       a.download = 'threemelo-room.png';
@@ -207,12 +224,12 @@ export default function Studio() {
         if (gone) return;
         setProjects(rows);
         const last = rows.find(item => item.id === prefs.lastId) || rows[0];
-        if (last) loadProject(last);
+        if (last) await loadProject(last);
         else {
           const legacy = localStorage.getItem('tm-room');
-          if (legacy) loadProject(migrateLegacy(JSON.parse(legacy)));
+          if (legacy) await loadProject(migrateLegacy(JSON.parse(legacy)));
         }
-      } catch { /* start from the blank room already on screen */ }
+      } catch (error) { setStatus(`Saved project could not be restored: ${error.message}. The original saved data has been kept.`); }
       hydrated.current = true;
       roomEvent('room_planner_start', 'editor');
     })();
@@ -224,6 +241,7 @@ export default function Studio() {
         onDragEnd: endDrag,
         onMeasure: value => { setDistance(value); roomEvent('measurement_tool_used', 'distance'); },
         onLost: () => setFailed('The 3D view was interrupted. Dimensions, the object list and export still work.'),
+        onRestored: () => setFailed(''),
       });
       engine.current.update(projectRef.current, []);
       engine.current.fit('perspective');
@@ -233,6 +251,7 @@ export default function Studio() {
   }, []);
   useEffect(() => { if (ready) engine.current?.update(project, selected); }, [ready, project, selected, view]);
   useEffect(() => { engine.current?.quality(quality); }, [ready, quality]);
+  useEffect(() => { engine.current?.setWalls(walls); }, [ready, walls]);
   useEffect(() => {
     if (!dialog && !pending) return undefined;
     const node = shell.current?.querySelector('.rp-dialog');
@@ -240,7 +259,9 @@ export default function Studio() {
     node?.querySelector('button,input,select')?.focus();
     return () => { if (previous instanceof HTMLElement) previous.focus(); };
   }, [dialog, pending]);
-  useEffect(() => { if (ready) { engine.current?.fit(view); engine.current?.setMode(mode); engine.current?.setMeasuring(measureOn); } }, [ready, view, mode, measureOn]);
+  useEffect(() => { if (ready) fitView(); }, [ready, view]);
+  useEffect(() => { engine.current?.setMode(mode); }, [ready, mode]);
+  useEffect(() => { engine.current?.setMeasuring(measureOn); }, [ready, measureOn]);
   useEffect(() => {
     if (!hydrated.current || (!project.id && !project.items.length && !project.openings.length)) return undefined;
     const timer = setTimeout(() => persist(false), 1500);
@@ -248,16 +269,25 @@ export default function Studio() {
   }, [project]);
   useEffect(() => {
     function onKey(event) {
-      const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName);
+      if (!shell.current?.contains(event.target)) return;
+      const typing = event.target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName);
+      if(event.key === 'Tab' && (dialog || pending)) {
+        const nodes=[...shell.current.querySelectorAll('.rp-dialog button,.rp-dialog input,.rp-dialog select')].filter(node=>!node.disabled);
+        const first=nodes[0],last=nodes.at(-1);
+        if(event.shiftKey && event.target===first) {event.preventDefault();last?.focus();}
+        else if(!event.shiftKey && event.target===last) {event.preventDefault();first?.focus();}
+        return;
+      }
       if (event.key === 'Escape') { select(null); setDialog(''); setPending(null); return; }
-      if (typing) return;
+      if (typing || dialog || pending) return;
       const meta = event.metaKey || event.ctrlKey;
       if (meta && event.key.toLowerCase() === 'z' && event.shiftKey) { event.preventDefault(); redo(); }
       else if (meta && event.key.toLowerCase() === 'z') { event.preventDefault(); undo(); }
       else if (meta && event.key.toLowerCase() === 'y') { event.preventDefault(); redo(); }
       else if (meta && event.key.toLowerCase() === 'd') { event.preventDefault(); act('duplicate'); }
       else if (event.key === 'Delete') { event.preventDefault(); act('delete'); }
-      else if (event.key === 'f') { engine.current?.fit(view); }
+      else if (event.key === 'f') { fitView(true); }
+      else if (event.key === 'Home') { event.preventDefault(); fitView(); }
       else if (event.key === 'g') commit(draft => ({...draft, showGrid: !draft.showGrid}));
       else if (event.key.startsWith('Arrow')) {
         event.preventDefault();
@@ -269,7 +299,7 @@ export default function Studio() {
     }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [view]);
+  }, [view, dialog, pending]);
   function act(action, id) {
     if (action === 'select') { select(id); return; }
     if (action === 'clear') { select(null); return; }
@@ -300,7 +330,7 @@ export default function Studio() {
         if (patch.wallThickness != null) draft.wallThickness = parseLength(patch.wallThickness, draft.units);
         if (patch.cutW != null) draft.cutW = parseLength(patch.cutW, draft.units);
         if (patch.cutD != null) draft.cutD = parseLength(patch.cutD, draft.units);
-        if (patch.floorMaterial && patch.floorMaterial !== 'custom') { draft.floorMaterial = patch.floorMaterial; draft.floor = FLOORS.find(([id]) => id === patch.floorMaterial)[2]; }
+        if (patch.floorMaterial) { draft.floorMaterial = patch.floorMaterial; if(patch.floorMaterial !== 'custom') draft.floor = FLOORS.find(([id]) => id === patch.floorMaterial)[2]; }
         if (patch.floor) draft.floor = patch.floor;
         if (patch.wallPreset && patch.wallPreset !== 'custom') draft.wall = WALL_COLORS.find(([id]) => id === patch.wallPreset)[2];
         if (patch.wall) { draft.wall = patch.wall; draft.wallColors = draft.points.map(() => patch.wall); }
@@ -334,7 +364,7 @@ export default function Studio() {
   function onPoint(index, key, value) {
     try {
       commit(draft => {
-        if (key === 'add') draft.points = [...draft.points, {x: draft.points[0].x + 0.6, z: draft.points[0].z + 0.6}];
+        if (key === 'add') { const a=draft.points.at(-1),b=draft.points[0]; draft.points = [...draft.points, {x:(a.x+b.x)/2,z:(a.z+b.z)/2}]; }
         else if (key === 'remove') draft.points = draft.points.filter((_, pointIndex) => pointIndex !== index);
         else draft.points = draft.points.map((point, pointIndex) => pointIndex === index ? {...point, [key]: parseLength(value, draft.units)} : point);
         draft.shape = 'polygon';
@@ -342,11 +372,13 @@ export default function Studio() {
       });
     } catch (error) { setStatus(error.message); }
   }
+  function fitView(focus=false) { if(plan.current) plan.current.fit(focus); else engine.current?.fit(view,focus); }
+  function zoomView(factor) { if(plan.current) plan.current.zoom(factor); else engine.current?.zoom(factor); }
   function changeView(next) { setView(next); roomEvent('view_mode_changed', next); }
   const stats = (() => { try { return metrics(project); } catch { return null; } })();
   const selectedItem = project.items.find(item => item.id === selected[0]);
   const warning = selectedItem ? placementIssues(project, selectedItem)[0] : '';
-  return <section className="rp-studio" ref={shell} aria-label="3D room planner">
+  return <section className="rp-studio" ref={shell} aria-label="3D room planner" tabIndex={0}>
     <div className="rp-toolbar" role="toolbar" aria-label="Editor">
       <button type="button" onClick={() => ask('blank')}>New</button>
       <button type="button" onClick={() => setDialog('templates')}>Templates</button>
@@ -355,11 +387,15 @@ export default function Studio() {
       <button type="button" onClick={() => persist(true)}>Save</button>
       <button type="button" onClick={() => { setDialog('projects'); refreshProjects(); }}>Open</button>
       <button type="button" onClick={() => setDialog('export')}>Export</button>
-      <label>View<select value={view} onChange={event => changeView(event.target.value)}><option value="perspective">Perspective</option><option value="top">Top</option><option value="front">Front</option><option value="side">Side</option></select></label>
+      <label>View<select value={view} onChange={event => changeView(event.target.value)}><option value="perspective">Perspective</option><option value="isometric">Isometric</option><option value="top">2D top</option><option value="front">Front</option><option value="back">Back</option><option value="left">Left</option><option value="right">Right</option></select></label>
+      <label>Walls<select value={walls} onChange={event=>setWalls(event.target.value)}><option value="auto">Automatic cutaway</option><option value="all">All walls</option><option value="half">Half height</option><option value="hidden">Hidden</option></select></label>
       <button type="button" aria-pressed={mode === 'move'} onClick={() => setMode('move')}>Move</button>
       <button type="button" aria-pressed={mode === 'rotate'} onClick={() => setMode('rotate')}>Rotate</button>
       <button type="button" aria-pressed={mode === 'scale'} onClick={() => setMode('scale')}>Scale</button>
-      <button type="button" onClick={() => engine.current?.fit(view)}>Fit</button>
+      <button type="button" onClick={() => fitView()}>Fit</button>
+      <button type="button" disabled={!selected.length} onClick={() => fitView(true)}>Focus selection</button>
+      <button type="button" onClick={() => zoomView(1.2)}>Zoom in</button>
+      <button type="button" onClick={() => zoomView(1/1.2)}>Zoom out</button>
       <button type="button" aria-pressed={project.showGrid} onClick={() => onRoom({showGrid: !project.showGrid})}>Grid</button>
       <label>Quality<select value={quality} onChange={event => setQuality(event.target.value)}><option value="auto">Auto</option><option value="performance">Performance</option><option value="balanced">Balanced</option><option value="high">High quality</option></select></label>
       <button type="button" aria-pressed={measureOn} onClick={() => { setMeasureOn(value => !value); setDistance(null); }}>Measure</button>
@@ -369,20 +405,22 @@ export default function Studio() {
     <div className={`rp-body ${sheet ? `sheet-${sheet}` : ''}`}>
       <Library query={query} onQuery={setQuery} recent={recent} onAdd={add}/>
       <div className="rp-stage" onDragOver={event => event.preventDefault()} onDrop={event => { event.preventDefault(); const id = event.dataTransfer.getData('text/plain'); if (FURNITURE[id] || OPENINGS[id]) add(id); }}>
-        <div className="rp-viewport" ref={host} role="img" aria-label="Room preview. Use the object list to edit without the canvas.">{!ready && !failed && <p className="rp-loading">Loading the 3D workspace…</p>}{!!failed && <p className="rp-fallback" role="alert">{failed}</p>}</div>
-        <p className="rp-compass" aria-live="polite">{view} view{project.showMeasures ? ` · ${formatArea(stats?.area || 0, project.units)}` : ''}{distance != null ? ` · measured ${distance.toFixed(2)} m` : ''}</p>
+        <div className="rp-viewport" ref={host} style={{display:view==='top'||failed?'none':undefined}} role="img" aria-label="Room preview. Use the object list to edit without the canvas.">{!ready && !failed && <p className="rp-loading">Loading the 3D workspace…</p>}</div>
+        {(view==='top'||failed)&&<FloorPlan ref={plan} project={project} selected={selected} mode={mode} measuring={measureOn} onSelect={select} onDrag={drag} onEnd={endDrag} onMeasure={setDistance}/>}
+        {!!failed&&<p role="alert">{failed} The 2D plan remains available.</p>}
+        <p className="rp-compass" aria-live="polite">{view} view{project.showMeasures ? ` · ${formatArea(stats?.area || 0, project.units)}` : ''}{distance != null ? ` · measured ${formatLength(distance, project.units)}` : ''}</p>
       </div>
       <Inspector project={project} selected={selected} onRoom={onRoom} onItem={onItem} onOpening={onOpening} onPoint={onPoint} onAction={act}/>
     </div>
     <div className="rp-mobile" role="toolbar" aria-label="Mobile editor">
       {['library', 'room', 'edit', 'view', 'export'].map(id => <button key={id} type="button" aria-pressed={sheet === id} onClick={() => { if (id === 'view') changeView(view === 'perspective' ? 'top' : 'perspective'); else if (id === 'export') setDialog('export'); else setSheet(sheet === id ? '' : id); }}>{id === 'library' ? 'Furniture' : id[0].toUpperCase() + id.slice(1)}</button>)}
     </div>
-    <footer className="rp-status"><span>{stats ? formatArea(stats.area, project.units) : 'Invalid outline'}</span><span>{project.items.length === 1 ? '1 object' : `${project.items.length} objects`}</span><span>{selectedItem ? `${selectedItem.name} ${selectedItem.width.toFixed(2)} × ${selectedItem.depth.toFixed(2)} m` : 'Nothing selected'}</span><span>{view}</span><span>Grid {project.grid} m</span><span>{status}</span>{!!warning && <span className="rp-warning">{warning}</span>}</footer>
+    <footer className="rp-status" role="status" aria-live="polite"><span>{stats ? formatArea(stats.area, project.units) : 'Invalid outline'}</span><span>{project.items.length === 1 ? '1 object' : `${project.items.length} objects`}</span><span>{selectedItem ? `${selectedItem.name} ${selectedItem.width.toFixed(2)} × ${selectedItem.depth.toFixed(2)} m` : 'Nothing selected'}</span><span>{view}</span><span>Grid {project.grid} m</span><span>{status}</span>{!!warning && <span className="rp-warning">{warning}</span>}</footer>
     {dialog === 'templates' && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-templates"><h2 id="rp-templates">Room templates</h2><p>Templates load editable furniture, not pictures. Replacing the current room asks for confirmation.</p><ul>{TEMPLATES.map(template => <li key={template.id}><button type="button" onClick={() => ask('template', template.id)}><strong>{template.name}</strong><span>{template.description}</span></button></li>)}</ul><button type="button" onClick={() => setDialog('')}>Close</button></div>}
-    {dialog === 'projects' && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-projects"><h2 id="rp-projects">Projects in this browser</h2><p>Your room designs are saved in this browser on your device. They are not uploaded to our servers. Export a project file to keep a backup or move your design to another device.</p>{!projects.length && <p className="rp-empty">No saved projects yet.</p>}<ul>{projects.map(item => <li key={item.id}><button type="button" onClick={() => loadProject(item, 'project_opened')}><strong>{item.name}</strong><span>{new Date(item.updated || Date.now()).toLocaleString()}</span></button><button type="button" onClick={() => { const name = prompt('Project name', item.name); if (name) saveBrowserProject({...item, name}).then(refreshProjects); }}>Rename</button><button type="button" onClick={() => saveBrowserProject({...item, id: cryptoId(), name: `${item.name} copy`}).then(refreshProjects)}>Duplicate</button><button type="button" onClick={() => deleteBrowserProject(item.id).then(refreshProjects)}>Delete</button></li>)}</ul><button type="button" onClick={() => setDialog('')}>Close</button></div>}
-    {dialog === 'export' && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-export"><h2 id="rp-export">Export</h2><p>PNG uses the current view. PDF is a fitted planning illustration, not a scaled architectural drawing.</p><div className="rp-export-row">{[[1280, 720, '720'], [1920, 1080, '1080'], [2560, 1440, '1440'], [3840, 2160, '2160']].map(([width, height, detail]) => <button key={detail} type="button" onClick={() => exportPng(width, height, detail)}>{width} × {height}</button>)}</div><label>Paper<select value={paper} onChange={event => setPaper(event.target.value)}><option>Letter</option><option>A4</option></select></label><label className="rp-check"><input type="checkbox" checked={landscape} onChange={event => setLandscape(event.target.checked)}/>Landscape</label><button type="button" onClick={() => download(new Blob([pdfBytes(project, {paper, landscape})], {type: 'application/pdf'}), 'threemelo-room.pdf', 'pdf_download', 'pdf')}>Download PDF</button><button type="button" onClick={() => download(new Blob([JSON.stringify(validateProject(project), null, 2)], {type: 'application/json'}), 'threemelo-room.json', 'json_download', 'json')}>Download JSON</button><button type="button" onClick={() => download(new Blob([inventoryCsv(project)], {type: 'text/csv'}), 'threemelo-room.csv', 'project_exported', 'csv')}>Download CSV</button><button type="button" onClick={() => fileRef.current?.click()}>Import JSON</button><input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={async event => { const file = event.target.files?.[0]; event.target.value = ''; if (!file) return; try { if (file.size > 1500000) throw Error('That project file is larger than 1.5 MB.'); const raw = JSON.parse(await file.text()); loadProject(raw.version === 2 ? validateProject(raw) : migrateLegacy(raw), 'project_imported'); } catch (error) { setStatus(error.message || 'That file is not a valid room project.'); } }}/><button type="button" onClick={() => setDialog('')}>Close</button></div>}
+    {dialog === 'projects' && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-projects"><h2 id="rp-projects">Projects in this browser</h2><p>Your room designs are saved in this browser on your device. They are not uploaded to our servers. Export a project file to keep a backup or move your design to another device.</p>{!projects.length && <p className="rp-empty">No saved projects yet.</p>}<ul>{projects.map(item => <li key={item.id}><button type="button" onClick={() => loadProject(item, 'project_opened').catch(error=>setStatus(error.message))}><strong>{item.name}</strong><span>{new Date(item.updated || Date.now()).toLocaleString()}</span></button><button type="button" onClick={() => { const name = prompt('Project name', item.name); if (name) saveBrowserProject({...item, name}).then(refreshProjects).catch(error=>setStatus(error.message)); }}>Rename</button><button type="button" onClick={() => saveBrowserProject({...item, id: cryptoId(), name: `${item.name} copy`}).then(refreshProjects).catch(error=>setStatus(error.message))}>Duplicate</button><button type="button" onClick={() => deleteBrowserProject(item.id).then(refreshProjects).catch(error=>setStatus(error.message))}>Delete</button></li>)}</ul><button type="button" onClick={() => setDialog('')}>Close</button></div>}
+    {dialog === 'export' && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-export"><h2 id="rp-export">Export</h2><p>PNG uses the current view. PDF is a fitted planning illustration, not a scaled architectural drawing.</p><div className="rp-export-row">{[[1280, 720, '720'], [1920, 1080, '1080'], [2560, 1440, '1440'], [3840, 2160, '2160']].map(([width, height, detail]) => <button key={detail} type="button" onClick={() => exportPng(width, height, detail)}>{width} × {height}</button>)}</div><label>Paper<select value={paper} onChange={event => setPaper(event.target.value)}><option>Letter</option><option>A4</option></select></label><label className="rp-check"><input type="checkbox" checked={landscape} onChange={event => setLandscape(event.target.checked)}/>Landscape</label><button type="button" onClick={() => download(new Blob([pdfBytes(project, {paper, landscape})], {type: 'application/pdf'}), 'threemelo-room.pdf', 'pdf_download', 'pdf')}>Download PDF</button><button type="button" onClick={() => download(new Blob([JSON.stringify(validateProject(project), null, 2)], {type: 'application/json'}), 'threemelo-room.json', 'json_download', 'json')}>Download JSON</button><button type="button" onClick={() => download(new Blob([inventoryCsv(project)], {type: 'text/csv'}), 'threemelo-room.csv', 'project_exported', 'csv')}>Download CSV</button><button type="button" onClick={() => fileRef.current?.click()}>Import JSON</button><input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={async event => { const file = event.target.files?.[0]; event.target.value = ''; if (!file) return; try { if (file.size > 1500000) throw Error('That project file is larger than 1.5 MB.'); const raw = JSON.parse(await file.text()); await loadProject(raw.version === 2 ? validateProject(raw) : migrateLegacy(raw), 'project_imported'); } catch (error) { setStatus(error.message || 'That file is not a valid room project.'); } }}/><button type="button" onClick={() => setDialog('')}>Close</button></div>}
     {dialog === 'help' && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-help"><h2 id="rp-help">How to plan a room</h2><ol><li>Set the room dimensions.</li><li>Choose furniture.</li><li>Move and rotate objects.</li><li>Customize materials.</li><li>Switch between top and 3D views.</li><li>Save or export the design.</li></ol><p>Shortcuts: Ctrl/Cmd+Z undo, Ctrl/Cmd+Shift+Z or Ctrl+Y redo, Ctrl/Cmd+D duplicate, Delete removes the selection, arrows nudge, F fits the camera, G toggles the grid, Esc deselects. Shortcuts do not run while typing in a field. Hold Shift while dragging to ignore snapping.</p><p>Leave about 36 in (0.9 m) where people need to walk. That is general planning guidance, not a regulatory requirement.</p><button type="button" onClick={() => { writePrefs({...readPrefs(), helpSeen: true}); setDialog(''); }}>Close</button></div>}
-    {pending && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-confirm"><h2 id="rp-confirm">Replace the current room?</h2><p>The current arrangement will be replaced. Undo can bring it back during this visit. Save first if you want a copy.</p><button type="button" onClick={() => applyPending(pending)}>Replace</button><button type="button" onClick={() => setPending(null)}>Cancel</button></div>}
+    {pending && <div className="rp-dialog" role="dialog" aria-modal="true" aria-labelledby="rp-confirm"><h2 id="rp-confirm">Replace the current room?</h2><p>The current arrangement will be replaced. The current room is saved before replacement. Undo can bring it back during this visit.</p><button type="button" onClick={() => applyPending(pending)}>Replace</button><button type="button" onClick={() => setPending(null)}>Cancel</button></div>}
   </section>;
 }
 

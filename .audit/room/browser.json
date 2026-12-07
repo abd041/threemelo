@@ -1,0 +1,182 @@
+{
+  "checks": [
+    "Create 5x4x2.8 room, add four items, numeric position/rotation/color, save/refresh, JSON roundtrip, invalid import preservation, seven views, four wall modes, exact PNG dimensions, PDF and measurement",
+    "Real 2D pointer drag, single undo/redo step, new-room save and undo restoration",
+    "Idle drawing stops and camera controls wake rendering",
+    "WebGL unavailable: independent 2D editing view and PNG export"
+  ],
+  "errors": [],
+  "exports": [
+    {
+      "file": "plan.png",
+      "bytes": 60460
+    },
+    {
+      "file": "plan.pdf",
+      "bytes": 2016
+    },
+    {
+      "file": "living.json",
+      "bytes": 2121
+    },
+    {
+      "file": "perspective.png",
+      "bytes": 118876
+    },
+    {
+      "file": "restored.json",
+      "bytes": 2196
+    },
+    {
+      "file": "roundtrip.json",
+      "bytes": 2121
+    },
+    {
+      "file": "dragged.json",
+      "bytes": 1123
+    },
+    {
+      "file": "undo.json",
+      "bytes": 1088
+    }
+  ],
+  "screens": [
+    "empty",
+    "floor-plan",
+    "living-perspective",
+    "isometric",
+    "front",
+    "back",
+    "left",
+    "right",
+    "perspective",
+    "walls-all",
+    "walls-half",
+    "walls-hidden",
+    "walls-auto",
+    "template-living",
+    "master-bedroom",
+    "home-office",
+    "compact-kitchen",
+    "width-360",
+    "width-390",
+    "width-430",
+    "width-768",
+    "width-1024",
+    "width-1440",
+    "width-1920"
+  ],
+  "widths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "browsers": [
+    {
+      "name": "Edge",
+      "version": "158.0.4370.61",
+      "result": "PASS 2D smoke"
+    },
+    {
+      "name": "Firefox",
+      "result": "NOT TESTED",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\firefox-1572\\firefox\\firefox.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    },
+    {
+      "name": "WebKit",
+      "result": "NOT TESTED",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    }
+  ],
+  "stress": [
+    {
+      "count": 0,
+      "analysisMs": 1.0730000000003201,
+      "importAndRenderMs": 226.2487000000001
+    },
+    {
+      "count": 10,
+      "analysisMs": 17.80399999999827,
+      "importAndRenderMs": 185.32370000000083
+    },
+    {
+      "count": 25,
+      "analysisMs": 14.985099999999875,
+      "importAndRenderMs": 214.29130000000077
+    },
+    {
+      "count": 50,
+      "analysisMs": 31.26800000000003,
+      "importAndRenderMs": 233.95930000000044
+    },
+    {
+      "count": 100,
+      "analysisMs": 47.81770000000142,
+      "importAndRenderMs": 231.90440000000126
+    },
+    {
+      "count": 200,
+      "analysisMs": 93.20529999999962,
+      "importAndRenderMs": 262.0027999999984
+    }
+  ],
+  "version": "148.0.7778.96",
+  "resources": [
+    {
+      "name": "/_next/static/chunks/webpack-61fb9254371a561a.js",
+      "bytes": 3214
+    },
+    {
+      "name": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 54364
+    },
+    {
+      "name": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 46538
+    },
+    {
+      "name": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 237
+    },
+    {
+      "name": "/_next/static/chunks/8123-5d2f743cceab8ae3.js",
+      "bytes": 3199
+    },
+    {
+      "name": "/_next/static/chunks/app/layout-9edfde828e8f6db0.js",
+      "bytes": 8741
+    },
+    {
+      "name": "/_next/static/chunks/app/3d-room-planner/page-31ab02d3978b4848.js",
+      "bytes": 1635
+    },
+    {
+      "name": "/_next/static/chunks/c448fc67.6672e37a0eb259cc.js",
+      "bytes": 25190
+    },
+    {
+      "name": "/_next/static/chunks/3562.d96fced03014e171.js",
+      "bytes": 26201
+    },
+    {
+      "name": "/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "bytes": 100507
+    },
+    {
+      "name": "/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "bytes": 79461
+    },
+    {
+      "name": "/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "bytes": 4307
+    },
+    {
+      "name": "/_next/static/chunks/6740.76626b4277092db4.js",
+      "bytes": 5141
+    }
+  ]
+}

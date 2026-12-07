@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "id": "",
+  "name": "Untitled room",
+  "units": "m",
+  "shape": "rectangle",
+  "width": 5,
+  "depth": 4,
+  "height": 2.7,
+  "wallThickness": 0.12,
+  "cutW": 1.8,
+  "cutD": 1.5,
+  "points": [
+    {
+      "x": -2.5,
+      "z": -2
+    },
+    {
+      "x": 2.5,
+      "z": -2
+    },
+    {
+      "x": 2.5,
+      "z": 2
+    },
+    {
+      "x": -2.5,
+      "z": 2
+    }
+  ],
+  "wall": "#f3eadf",
+  "wallColors": [
+    "#f3eadf",
+    "#f3eadf",
+    "#f3eadf",
+    "#f3eadf"
+  ],
+  "floorMaterial": "light-oak",
+  "floor": "#d7b48a",
+  "lighting": "daylight",
+  "lightLevel": 1,
+  "grid": 0.3048,
+  "snap": false,
+  "wallSnap": false,
+  "rotateSnap": 15,
+  "strict": false,
+  "showGrid": true,
+  "showMeasures": true,
+  "items": [
+    {
+      "id": "f77db09f-38ac-419b-aca6-7e78b70b4e46",
+      "type": "sofa-2",
+      "name": "Two-seat sofa",
+      "x": 0,
+      "z": 0,
+      "elevation": 0,
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.85,
+      "rotation": 0,
+      "color": "#8d7462",
+      "locked": false,
+      "place": "floor"
+    }
+  ],
+  "openings": []
+}

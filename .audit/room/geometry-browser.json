@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "Actual L-room creation with 16m² area; door then window in free wall interval; shared opening geometry in 2D/3D",
+    "Raycast selection of sofa child mesh; direct 3D pointer drag; undo/redo; numeric 45° rotation and three dimensions; duplicate/delete"
+  ],
+  "errors": []
+}

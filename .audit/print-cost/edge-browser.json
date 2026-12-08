@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "Touch controls, printer/project update persists, destructive clear confirmation, cancel/accept replacing unsaved inputs",
+    "Touch STL/G-code imports, reset clears import state, missing time and material preserve their existing inputs",
+    "Clipboard denial has selectable text fallback, invalid quotation dates rejected, touch PDF download",
+    "Existing G-code Viewer upload and reviewed transfer of slicer duration"
+  ],
+  "errors": [],
+  "compatibility": [
+    {
+      "name": "Edge",
+      "result": "PASS",
+      "version": "158.0.4370.61"
+    },
+    {
+      "name": "WebKit",
+      "result": "NOT VERIFIED",
+      "reason": "browserType.launch: Executable doesn't exist at C:\\Users\\HP\\AppData\\Local\\ms-playwright\\webkit-2388\\Playwright.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    }
+  ]
+}

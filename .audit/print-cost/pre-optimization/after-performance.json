@@ -1,0 +1,124 @@
+{
+  "methodology": "Three fresh Lighthouse runs per device, local gzipped production export. Mobile simulated throttling; desktop provided. No field data.",
+  "runs": [
+    {
+      "mode": "mobile",
+      "run": 1,
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 1070.569,
+      "largest-contentful-paint": 1070.569,
+      "total-blocking-time": 425.2155,
+      "cumulative-layout-shift": 0
+    },
+    {
+      "mode": "mobile",
+      "run": 2,
+      "scores": {
+        "performance": 75,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 1072.033,
+      "largest-contentful-paint": 1072.033,
+      "total-blocking-time": 1273.9834999999994,
+      "cumulative-layout-shift": 0.000759
+    },
+    {
+      "mode": "mobile",
+      "run": 3,
+      "scores": {
+        "performance": 90,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 1065.565,
+      "largest-contentful-paint": 1065.565,
+      "total-blocking-time": 421.7175,
+      "cumulative-layout-shift": 0
+    },
+    {
+      "mode": "desktop",
+      "run": 1,
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 801.519,
+      "largest-contentful-paint": 801.519,
+      "total-blocking-time": 144.73999999999978,
+      "cumulative-layout-shift": 0.001397
+    },
+    {
+      "mode": "desktop",
+      "run": 2,
+      "scores": {
+        "performance": 82,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 939.02,
+      "largest-contentful-paint": 939.021,
+      "total-blocking-time": 354.9189999998807,
+      "cumulative-layout-shift": 0.001397
+    },
+    {
+      "mode": "desktop",
+      "run": 3,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "first-contentful-paint": 493.714,
+      "largest-contentful-paint": 493.714,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.001397
+    }
+  ],
+  "htmlBytes": 91867,
+  "scripts": [
+    {
+      "src": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "gzip": 54364
+    },
+    {
+      "src": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "gzip": 46538
+    },
+    {
+      "src": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "gzip": 237
+    },
+    {
+      "src": "/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "gzip": 3219
+    },
+    {
+      "src": "/_next/static/chunks/app/layout-9edfde828e8f6db0.js",
+      "gzip": 8741
+    },
+    {
+      "src": "/_next/static/chunks/app/3d-printing-cost-calculator/page-2b12dce891fde1d7.js",
+      "gzip": 20265
+    },
+    {
+      "src": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "gzip": 39627
+    },
+    {
+      "src": "/_next/static/chunks/webpack-517a00b647b572a5.js",
+      "gzip": 3247
+    }
+  ]
+}

@@ -214,7 +214,7 @@ test('noscript is withheld when static HTML cannot verify consent', () => {
 test('every programmatic tool download invokes the reusable tracker exactly once', () => {
   let downloadComponents = 0;
   const componentDirs = ['../components/', '../components/room/', '../components/css-studio/', '../components/stl/', '../components/shirt/', '../components/panorama/', '../components/logo/', '../components/book/', '../components/model-viewer/', '../components/mug/', '../components/svg/'];
-  const downloadFiles = [...componentDirs.flatMap(dir => readdirSync(new URL(dir, import.meta.url)).filter(file => /\.(jsx|tsx)$/.test(file)).map(file => `${dir}${file}`)), '../lib/floor/exports.mjs'];
+  const downloadFiles = [...componentDirs.flatMap(dir => readdirSync(new URL(dir, import.meta.url)).filter(file => /\.(jsx|tsx)$/.test(file)).map(file => `${dir}${file}`)), '../lib/floor/exports.mjs', '../lib/print-cost/exports.ts'];
   for (const file of downloadFiles) {
     const source = read(file);
     if (!source.includes('a.download')) continue;

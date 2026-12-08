@@ -42,7 +42,9 @@
     "test:svg:browser": "node scripts/svg-browser.mjs && node scripts/svg-resilience.mjs",
     "audit:svg:performance": "node scripts/svg-performance.mjs",
     "assets:svg": "node scripts/svg-assets.mjs",
-    "audit:svg:conversion": "node scripts/svg-benchmark.mjs"
+    "audit:svg:conversion": "node scripts/svg-benchmark.mjs",
+    "test:cost:browser": "node scripts/print-cost-browser.mjs && node scripts/print-cost-edge-browser.mjs",
+    "audit:cost:performance": "node scripts/print-cost-performance.mjs"
   },
   "dependencies": {
     "@xmldom/xmldom": "0.9.12",

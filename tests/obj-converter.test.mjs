@@ -6,4 +6,4 @@ test('negative and slash indices',()=>assert.equal(convertOBJ(triangle.replace('
 test('convex quad',()=>assert.equal(convertOBJ('v 0 0 0\nv 1 0 0\nv 1 1 0\nv 0 1 0\nf 1 2 3 4').triangles,2));
 test('bad index',()=>assert.throws(()=>convertOBJ(triangle.replace('1 2 3','1 2 9'))));
 test('empty and invalid scale',()=>{assert.throws(()=>convertOBJ(''));assert.throws(()=>convertOBJ(triangle,{scale:0}));});
-test('concave face rejected',()=>assert.throws(()=>convertOBJ('v 0 0 0\nv 2 0 0\nv 1 1 0\nv 2 2 0\nv 0 2 0\nf 1 2 3 4 5')));
+test('concave planar face triangulated',()=>assert.equal(convertOBJ('v 0 0 0\nv 2 0 0\nv 1 1 0\nv 2 2 0\nv 0 2 0\nf 1 2 3 4 5').triangles,3));

@@ -1,0 +1,79 @@
+{
+  "browsers": [
+    {
+      "name": "Chrome",
+      "status": "PASS",
+      "version": "158.0.8127.107",
+      "scope": "Narrow viewport, sample worker, binary export and download. Emulation, not a physical device."
+    },
+    {
+      "name": "Edge",
+      "status": "PASS",
+      "version": "158.0.4370.61",
+      "scope": "Narrow viewport, sample worker, binary export and download. Emulation, not a physical device."
+    },
+    {
+      "name": "WebKit",
+      "status": "NOT TESTED",
+      "reason": "Two attempts (native WebGL and disabled WebGL) stalled in this Windows WebKit harness. Set OBJ_WEBKIT=1 to retry; no Safari compatibility claim."
+    },
+    {
+      "name": "Firefox",
+      "status": "NOT TESTED",
+      "reason": "No Firefox executable installed in the available Playwright browser directory."
+    }
+  ],
+  "checks": [
+    "250,000-triangle worker import/export with UI heartbeat; explicit preview/diagnostics cutoffs; reset during export and file replacement ignore stale jobs",
+    "Consented analytics emit one completion/download custom event with allowlisted metadata, no filename",
+    "Existing STL to OBJ converter still imports and converts the exported cube"
+  ],
+  "large": {
+    "triangles": 250000,
+    "inspectMs": 2236.3121999999994,
+    "totalMs": 17888.1713,
+    "heartbeatTicksDuringInspect": 40,
+    "outputBytes": 12500084
+  },
+  "analytics": [
+    {
+      "event": "obj_to_stl_sample_used",
+      "tool": "obj-to-stl",
+      "page_path": "/obj-to-stl/",
+      "page_location": "https://threemelo.com/obj-to-stl/",
+      "page_referrer": ""
+    },
+    {
+      "event": "obj_to_stl_file_selected",
+      "tool": "obj-to-stl",
+      "detail": "under-1m",
+      "page_path": "/obj-to-stl/",
+      "page_location": "https://threemelo.com/obj-to-stl/",
+      "page_referrer": ""
+    },
+    {
+      "event": "obj_to_stl_conversion_started",
+      "tool": "obj-to-stl",
+      "detail": "binary",
+      "page_path": "/obj-to-stl/",
+      "page_location": "https://threemelo.com/obj-to-stl/",
+      "page_referrer": ""
+    },
+    {
+      "event": "obj_to_stl_conversion_completed",
+      "tool": "obj-to-stl",
+      "detail": "binary",
+      "page_path": "/obj-to-stl/",
+      "page_location": "https://threemelo.com/obj-to-stl/",
+      "page_referrer": ""
+    },
+    {
+      "event": "obj_to_stl_download",
+      "tool": "obj-to-stl",
+      "detail": "binary",
+      "page_path": "/obj-to-stl/",
+      "page_location": "https://threemelo.com/obj-to-stl/",
+      "page_referrer": ""
+    }
+  ]
+}

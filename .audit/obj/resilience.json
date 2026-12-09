@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "Chromium mobile touch emulation: drag changes camera; two-finger gesture and fit work; conversion/download remain available",
+    "Reset removes canvas; download object URL is revoked after its grace period",
+    "A failed lazy renderer chunk is contained by the preview error boundary; conversion and download still work"
+  ]
+}

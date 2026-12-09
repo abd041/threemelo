@@ -1,0 +1,666 @@
+{
+  "scope": "Production export served over local HTTP; live hosting not verified",
+  "sitemap_urls": 36,
+  "published_tools": 30,
+  "core_pages": 6,
+  "duplicate_urls": 0,
+  "broken_urls": 0,
+  "canonical_mismatches": 0,
+  "orphan_pages": 0,
+  "noindex_pages": 0,
+  "robots_valid": true,
+  "xml_valid": true,
+  "xml_namespace": "http://www.sitemaps.org/schemas/sitemap/0.9",
+  "rendering_assets_checked": 157,
+  "errors": [],
+  "pages": [
+    {
+      "url": "https://threemelo.com/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free Online 3D Tools, Viewers & Generators | ThreeMelo",
+      "description": [
+        "Explore 30 free online 3D tools to view, convert and create 3D models, mockups and printable designs. No sign-up or software installation required."
+      ],
+      "main_text_characters": 10276
+    },
+    {
+      "url": "https://threemelo.com/tools/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/tools/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/tools/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free Online 3D Tools – All 30 Utilities | ThreeMelo",
+      "description": [
+        "Browse 30 free browser-based 3D viewers, converters, mockup generators, printing utilities and design planners."
+      ],
+      "main_text_characters": 4636
+    },
+    {
+      "url": "https://threemelo.com/about/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/about/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/about/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "About | ThreeMelo",
+      "description": [
+        "Learn about ThreeMelo’s free browser-based 3D tools, local processing and intended uses."
+      ],
+      "main_text_characters": 797
+    },
+    {
+      "url": "https://threemelo.com/privacy/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/privacy/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/privacy/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Privacy Policy | ThreeMelo",
+      "description": [
+        "How ThreeMelo handles local files, consent, Google Tag Manager and hosting logs. Analytics storage stays denied until you allow it."
+      ],
+      "main_text_characters": 2795
+    },
+    {
+      "url": "https://threemelo.com/terms/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/terms/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/terms/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Terms of Use | ThreeMelo",
+      "description": [
+        "Read the terms for using ThreeMelo’s free browser-based 3D tools and exported files."
+      ],
+      "main_text_characters": 423
+    },
+    {
+      "url": "https://threemelo.com/contact/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/contact/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/contact/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Contact ThreeMelo — Support, Feedback and Inquiries",
+      "description": [
+        "Email everydaytools.pro@gmail.com for ThreeMelo support, bug reports, tool ideas, and business or privacy questions. You send the message from your own email app."
+      ],
+      "main_text_characters": 3079
+    },
+    {
+      "url": "https://threemelo.com/3d-floor-plan-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-floor-plan-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-floor-plan-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Floor Plan Generator – Online Floor Plan Maker",
+      "description": [
+        "Create free 2D and 3D floor plans online. Draw rooms, add furniture, doors and windows, customize dimensions and export your design without signing up."
+      ],
+      "main_text_characters": 11584
+    },
+    {
+      "url": "https://threemelo.com/3d-room-planner/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-room-planner/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-room-planner/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Room Planner Online – Design Your Room | ThreeMelo",
+      "description": [
+        "Design your room online with our free 3D room planner. Arrange furniture, customize dimensions and colors, and export your layout. No signup required."
+      ],
+      "main_text_characters": 12460
+    },
+    {
+      "url": "https://threemelo.com/3d-css-transform-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-css-transform-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-css-transform-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "3D CSS Transform Generator – Free Live CSS Playground | ThreeMelo",
+      "description": [
+        "Generate CSS 3D transforms with live previews. Customize rotation, perspective, scale, translation and animations. Copy ready-to-use CSS, HTML and React code."
+      ],
+      "main_text_characters": 17880
+    },
+    {
+      "url": "https://threemelo.com/gcode-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/gcode-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/gcode-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo | ThreeMelo",
+      "description": [
+        "Open and visualize G-code files online for free. Inspect 3D printing toolpaths, layers, travel moves and print estimates privately in your browser."
+      ],
+      "main_text_characters": 12652
+    },
+    {
+      "url": "https://threemelo.com/3d-graphing-calculator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-graphing-calculator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-graphing-calculator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "3D Graphing Calculator – Free Online 3D Plotter",
+      "description": [
+        "Plot 3D equations, functions and parametric surfaces online. Explore interactive XYZ graphs, customize your visualization and download high-quality images."
+      ],
+      "main_text_characters": 23878
+    },
+    {
+      "url": "https://threemelo.com/3d-vase-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-vase-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-vase-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Vase Generator – Custom STL Maker | ThreeMelo",
+      "description": [
+        "Design custom 3D-printable vases online. Adjust shape, size, patterns and spiral twist, preview your model in 3D and download a free STL file."
+      ],
+      "main_text_characters": 15340
+    },
+    {
+      "url": "https://threemelo.com/lithophane-maker/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/lithophane-maker/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/lithophane-maker/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Lithophane Maker – Free Photo to STL Generator | ThreeMelo",
+      "description": [
+        "Turn any photo into a 3D printable lithophane. Customize shape, size and thickness, preview in 3D and download STL for free. No server uploads."
+      ],
+      "main_text_characters": 17491
+    },
+    {
+      "url": "https://threemelo.com/3d-cookie-cutter-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-cookie-cutter-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-cookie-cutter-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "3D Cookie Cutter Generator – Free Custom STL Maker | ThreeMelo",
+      "description": [
+        "Create custom cookie cutter STL files online. Choose a shape or upload an SVG outline, adjust wall thickness and cutting height, and preview your model."
+      ],
+      "main_text_characters": 2788
+    },
+    {
+      "url": "https://threemelo.com/3d-nameplate-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-nameplate-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-nameplate-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "3D Nameplate Generator – Custom Desk Nameplate STL Free | ThreeMelo",
+      "description": [
+        "Create a personalized 3D nameplate with custom text, dimensions, stand and raised lettering. Preview your design and download STL, GLB or PNG locally."
+      ],
+      "main_text_characters": 2868
+    },
+    {
+      "url": "https://threemelo.com/3d-keychain-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-keychain-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-keychain-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "3D Keychain Generator – Custom Name Keychain STL Free | ThreeMelo",
+      "description": [
+        "Create a personalized 3D keychain with custom text, shape, dimensions and ring hole. Preview your design and download STL, GLB or PNG locally."
+      ],
+      "main_text_characters": 2860
+    },
+    {
+      "url": "https://threemelo.com/3d-text-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-text-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-text-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Text Generator – Create 3D Text Online | ThreeMelo",
+      "description": [
+        "Create 3D text online for free. Customize fonts, colors, depth and metallic effects. Download transparent PNG, GLB or STL files without signing up."
+      ],
+      "main_text_characters": 11753
+    },
+    {
+      "url": "https://threemelo.com/3d-logo-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-logo-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-logo-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Logo Generator & Logo Maker | ThreeMelo",
+      "description": [
+        "Create 3D logos online for free. Convert images, SVG files or text into 3D logos, customize materials and lighting, and export PNG, GLB or STL."
+      ],
+      "main_text_characters": 12801
+    },
+    {
+      "url": "https://threemelo.com/book-cover-mockup-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/book-cover-mockup-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/book-cover-mockup-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Book Cover Mockup Generator – No Watermark",
+      "description": [
+        "Create realistic 3D book cover mockups online for free. Customize hardcover, paperback and ebook mockups and download high-resolution PNG images."
+      ],
+      "main_text_characters": 11538
+    },
+    {
+      "url": "https://threemelo.com/box-mockup-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/box-mockup-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/box-mockup-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Box Mockup Generator – Packaging Mockups Online | ThreeMelo",
+      "description": [
+        "Create a custom 3D packaging box mockup with artwork on all six faces, adjustable dimensions, lighting and free PNG or GLB downloads."
+      ],
+      "main_text_characters": 3043
+    },
+    {
+      "url": "https://threemelo.com/bottle-mockup-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/bottle-mockup-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/bottle-mockup-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Bottle Mockup Generator – Create Bottle Designs Online | ThreeMelo",
+      "description": [
+        "Wrap your artwork around a customizable 3D bottle. Adjust colors, dimensions, lighting and camera, then download PNG or GLB locally."
+      ],
+      "main_text_characters": 2777
+    },
+    {
+      "url": "https://threemelo.com/t-shirt-mockup-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/t-shirt-mockup-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/t-shirt-mockup-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free T-Shirt Mockup Generator – 3D & No Watermark",
+      "description": [
+        "Create free 3D T-shirt mockups online. Upload front and back designs, customize colors, and download high-quality PNG or GLB files without watermarks."
+      ],
+      "main_text_characters": 10360
+    },
+    {
+      "url": "https://threemelo.com/mug-mockup-generator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/mug-mockup-generator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/mug-mockup-generator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free Mug Mockup Generator Online – 3D | ThreeMelo",
+      "description": [
+        "Create realistic 3D mug mockups online for free. Upload your artwork, customize mug colors and lighting, and download high-resolution PNG or GLB files."
+      ],
+      "main_text_characters": 14287
+    },
+    {
+      "url": "https://threemelo.com/3d-model-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-model-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-model-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free Online 3D Model Viewer – STL, OBJ, GLB, FBX",
+      "description": [
+        "Open STL, OBJ, GLB, GLTF and FBX locally. Inspect materials, measure distances, explore animations and export PNG or 3D files in a free browser viewer."
+      ],
+      "main_text_characters": 11521
+    },
+    {
+      "url": "https://threemelo.com/3d-printing-cost-calculator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/3d-printing-cost-calculator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/3d-printing-cost-calculator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free 3D Printing Cost Calculator & Price Estimator | ThreeMelo",
+      "description": [
+        "Calculate 3D printing costs for filament, electricity, printer wear and labor. Estimate selling prices, profit margins and batch costs for free."
+      ],
+      "main_text_characters": 17652
+    },
+    {
+      "url": "https://threemelo.com/stl-volume-calculator/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/stl-volume-calculator/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/stl-volume-calculator/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "STL Volume Calculator – Mesh Volume & Surface Area | ThreeMelo",
+      "description": [
+        "Calculate STL volume, surface area, dimensions and solid material weight online. Inspect binary or ASCII STL meshes privately in your browser."
+      ],
+      "main_text_characters": 2776
+    },
+    {
+      "url": "https://threemelo.com/stl-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/stl-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/stl-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "Free Online STL Viewer – Measure & Inspect 3D Models | ThreeMelo",
+      "description": [
+        "Open binary and ASCII STL files locally. Measure dimensions, inspect mesh geometry and cross-sections, and export STL, OBJ, GLB or PNG. Free, no signup."
+      ],
+      "main_text_characters": 11627
+    },
+    {
+      "url": "https://threemelo.com/obj-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/obj-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/obj-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "OBJ Viewer – Free Online | ThreeMelo",
+      "description": [
+        "Open OBJ models online with optional MTL materials and local textures. Inspect geometry, measure distances and export models privately."
+      ],
+      "main_text_characters": 3212
+    },
+    {
+      "url": "https://threemelo.com/glb-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/glb-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/glb-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "GLB Viewer – Free Online | ThreeMelo",
+      "description": [
+        "Open GLB files online with embedded materials. Inspect static 3D meshes, measure distances and export models privately."
+      ],
+      "main_text_characters": 3081
+    },
+    {
+      "url": "https://threemelo.com/gltf-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/gltf-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/gltf-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "GLTF Viewer – Open glTF Files Online Free | ThreeMelo",
+      "description": [
+        "View glTF 2.0 files with local BIN buffers and textures. Rotate, measure and export static 3D models in your browser."
+      ],
+      "main_text_characters": 3091
+    },
+    {
+      "url": "https://threemelo.com/fbx-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/fbx-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/fbx-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "FBX Viewer – View FBX Files Online Free | ThreeMelo",
+      "description": [
+        "Open static FBX models and local textures in your browser. Rotate, inspect, measure and export 3D geometry without uploading files."
+      ],
+      "main_text_characters": 3100
+    },
+    {
+      "url": "https://threemelo.com/glb-to-stl/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/glb-to-stl/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/glb-to-stl/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "GLB to STL Converter – Free Online 3D Conversion | ThreeMelo",
+      "description": [
+        "Convert static GLB models to binary or ASCII STL online. Preview your mesh, choose output units and scale, and download privately."
+      ],
+      "main_text_characters": 2279
+    },
+    {
+      "url": "https://threemelo.com/stl-to-obj/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/stl-to-obj/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/stl-to-obj/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "STL to OBJ Converter – Free Online | ThreeMelo",
+      "description": [
+        "Convert binary or ASCII STL files to OBJ online. Preserve triangle geometry, optionally merge identical vertices and download privately without uploading."
+      ],
+      "main_text_characters": 2154
+    },
+    {
+      "url": "https://threemelo.com/svg-to-stl/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/svg-to-stl/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/svg-to-stl/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "SVG to STL Converter – Free Online for 3D Printing",
+      "description": [
+        "Convert SVG files to STL online for free. Customize dimensions, extrusion thickness and preview your 3D model. No signup or server uploads required."
+      ],
+      "main_text_characters": 14539
+    },
+    {
+      "url": "https://threemelo.com/obj-to-stl/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/obj-to-stl/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/obj-to-stl/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "OBJ to STL Converter – Free Online | ThreeMelo",
+      "description": [
+        "Convert OBJ to STL online for free. Preview your 3D model and export binary or ASCII STL files directly in your browser. No uploads required."
+      ],
+      "main_text_characters": 11145
+    },
+    {
+      "url": "https://threemelo.com/360-image-viewer/",
+      "http_status": 200,
+      "canonical": [
+        "https://threemelo.com/360-image-viewer/"
+      ],
+      "open_graph_url": [
+        "https://threemelo.com/360-image-viewer/"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "title": "360° Image Viewer – Free Online Panorama Viewer | ThreeMelo",
+      "description": [
+        "View 360° photos and equirectangular panoramas online. Rotate, zoom, switch projections and capture screenshots privately in your browser."
+      ],
+      "main_text_characters": 12462
+    }
+  ]
+}

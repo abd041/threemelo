@@ -1,0 +1,118 @@
+{
+  "methodology": "Three fresh Lighthouse runs per device against gzipped local production export. Mobile simulated throttling; desktop provided. No field data.",
+  "runs": [
+    {
+      "mode": "mobile",
+      "run": 1,
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "largest-contentful-paint": 2657.608,
+      "total-blocking-time": 50.000000000000455,
+      "cumulative-layout-shift": 0.001339
+    },
+    {
+      "mode": "mobile",
+      "run": 2,
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "largest-contentful-paint": 2730,
+      "total-blocking-time": 110,
+      "cumulative-layout-shift": 0.001339
+    },
+    {
+      "mode": "mobile",
+      "run": 3,
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "largest-contentful-paint": 2610.093,
+      "total-blocking-time": 203.95350000000008,
+      "cumulative-layout-shift": 0.001339
+    },
+    {
+      "mode": "desktop",
+      "run": 1,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "largest-contentful-paint": 395.687,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.001925
+    },
+    {
+      "mode": "desktop",
+      "run": 2,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "largest-contentful-paint": 516.337,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.001925
+    },
+    {
+      "mode": "desktop",
+      "run": 3,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "largest-contentful-paint": 402.428,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.001925
+    }
+  ],
+  "htmlBytes": 72836,
+  "scripts": [
+    {
+      "src": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "gzip": 54364
+    },
+    {
+      "src": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "gzip": 46538
+    },
+    {
+      "src": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "gzip": 237
+    },
+    {
+      "src": "/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "gzip": 3219
+    },
+    {
+      "src": "/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "gzip": 8777
+    },
+    {
+      "src": "/_next/static/chunks/app/obj-to-stl/page-86d49cddd1f4d5af.js",
+      "gzip": 9741
+    },
+    {
+      "src": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "gzip": 39627
+    },
+    {
+      "src": "/_next/static/chunks/webpack-48555b900757384e.js",
+      "gzip": 3266
+    }
+  ]
+}

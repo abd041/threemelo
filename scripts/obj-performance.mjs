@@ -1,0 +1,19 @@
+import lighthouse from 'lighthouse';
+import {launch} from 'chrome-launcher';
+import fs from 'node:fs';
+import {gzipSync} from 'node:zlib';
+const phase=process.env.OBJ_PHASE||'after',dir='.audit/obj',base=process.env.OBJ_URL||'http://127.0.0.1:4211';
+fs.mkdirSync(dir,{recursive:true});
+const runs=[];
+for(const mode of ['mobile','desktop']) for(let run=1;run<=3;run++) {
+ const chrome=await launch({chromePath:process.env.CHROME_PATH||'C:/Users/HP/AppData/Local/ms-playwright/chromium-1223/chrome-win64/chrome.exe',chromeFlags:['--headless','--no-sandbox']});
+ try {
+  const {lhr,report}=await lighthouse(base+'/obj-to-stl/',{port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance','accessibility','best-practices','seo'],...(mode==='desktop'?{formFactor:'desktop',screenEmulation:{mobile:false,width:1440,height:900,deviceScaleFactor:1,disabled:false},throttlingMethod:'provided'}:{})});
+  fs.writeFileSync(`${dir}/${phase}-${mode}-${run}.json`,report);
+  const result={mode,run,scores:Object.fromEntries(Object.entries(lhr.categories).map(([k,v])=>[k,v.score*100])),...Object.fromEntries(['largest-contentful-paint','total-blocking-time','cumulative-layout-shift'].map(k=>[k,lhr.audits[k].numericValue]))};
+  runs.push(result);console.log(JSON.stringify(result));
+ } finally {await chrome.kill();}
+}
+const html=fs.readFileSync('out/obj-to-stl/index.html','utf8'),scripts=[...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m=>m[1]);
+fs.writeFileSync(`${dir}/${phase}-performance.json`,JSON.stringify({methodology:'Three fresh Lighthouse runs per device against gzipped local production export. Mobile simulated throttling; desktop provided. No field data.',runs,htmlBytes:Buffer.byteLength(html),scripts:scripts.map(src=>({src,gzip:gzipSync(fs.readFileSync('out'+src)).length}))},null,2));
+process.exit(0);

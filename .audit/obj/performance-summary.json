@@ -1,0 +1,61 @@
+{
+  "before": {
+    "mobile": {
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 2152.7789999999995,
+      "tbtMs": 7.999999999999773,
+      "cls": 0.002139
+    },
+    "desktop": {
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 269.312,
+      "tbtMs": 0,
+      "cls": 0.001671
+    }
+  },
+  "after": {
+    "mobile": {
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 2657.608,
+      "tbtMs": 110,
+      "cls": 0.001339
+    },
+    "desktop": {
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 402.428,
+      "tbtMs": 0,
+      "cls": 0.001925
+    }
+  },
+  "bundle": {
+    "beforeModernGzip": 121050,
+    "afterModernGzip": 126142,
+    "beforeHtml": 36223,
+    "afterHtml": 72836
+  },
+  "limitations": [
+    "Lab metrics, not field INP or Core Web Vitals.",
+    "Mobile median LCP exceeds the 2.5 s target. Largest painted element in the trace is the existing consent banner. No consent configuration changed.",
+    "Mobile runs: 97, 95, 93 performance; one TBT result is 203.95 ms. Medians must not conceal the range."
+  ]
+}

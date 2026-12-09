@@ -1,0 +1,54 @@
+{
+  "environment": "Node v24.4.0 on win32/x64",
+  "method": "Synthetic repeated triangles, not a representative collection of production models. RSS samples are process-wide, not peak memory. Browser responsiveness measured separately.",
+  "results": [
+    {
+      "triangles": 12,
+      "inputBytes": 120,
+      "outputBytes": 684,
+      "parseMs": 1.4342000000000041,
+      "prepareMs": 1.6655000000000086,
+      "writeMs": 1.2824999999999989,
+      "extendedDiagnostics": true,
+      "previewEligible": true,
+      "rssBefore": 82731008,
+      "rssAfter": 78680064
+    },
+    {
+      "triangles": 12000,
+      "inputBytes": 96024,
+      "outputBytes": 600084,
+      "parseMs": 64.45729999999999,
+      "prepareMs": 64.67689999999999,
+      "writeMs": 15.003799999999984,
+      "extendedDiagnostics": true,
+      "previewEligible": true,
+      "rssBefore": 78729216,
+      "rssAfter": 93200384
+    },
+    {
+      "triangles": 250000,
+      "inputBytes": 2000024,
+      "outputBytes": 12500084,
+      "parseMs": 755.5763000000001,
+      "prepareMs": 455.0034999999999,
+      "writeMs": 152.9076,
+      "extendedDiagnostics": false,
+      "previewEligible": false,
+      "rssBefore": 93241344,
+      "rssAfter": 313298944
+    },
+    {
+      "triangles": 1000000,
+      "inputBytes": 8000024,
+      "outputBytes": 50000084,
+      "parseMs": 5661.001899999999,
+      "prepareMs": 4545.9379,
+      "writeMs": 1320.012200000001,
+      "extendedDiagnostics": false,
+      "previewEligible": false,
+      "rssBefore": 313298944,
+      "rssAfter": 403263488
+    }
+  ]
+}

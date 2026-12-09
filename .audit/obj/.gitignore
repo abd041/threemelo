@@ -1,0 +1,7 @@
+# Generated geometry fixtures and detailed Lighthouse traces remain local.
+*.stl
+before-mobile-*.json
+before-desktop-*.json
+after-mobile-*.json
+after-desktop-*.json
+failure.png

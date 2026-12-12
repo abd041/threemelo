@@ -69,9 +69,9 @@ export function parseOBJ(text: string, progress: Progress = ()=>{}): ParsedOBJ {
   return {positions:new Float64Array(output),vertices:vertices.length,faces,warnings:[...warnings]};
 }
 
-// Exact equality of exported float32 coordinates; no tolerance welding or repairs.
+// Exact equality at the supplied coordinate precision; no tolerance welding or repairs.
 // The shared STL viewer uses quantized matching, unsuitable for this stricter check.
-export function diagnose(p: Float32Array): Health | null {
+export function diagnose(p: Float32Array | Float64Array): Health | null {
   const count=p.length/9;if(count>DIAGNOSTICS_LIMIT)return null;
   const vertices=new Map<string,number>(),edges=new Map<string,{count:number; direction:number; face:number}>(),triangles=new Set<string>(),parent=Int32Array.from({length:count},(_,i)=>i);
   const root=(i:number):number=>{while(parent[i]!==i){parent[i]=parent[parent[i]];i=parent[i];}return i;};

@@ -1,0 +1,20 @@
+{
+  "vertices": 3000000,
+  "faces": 1000000,
+  "bytes": 60235014,
+  "sha256": "c51eb5f0a8ab084dff6d3479206d62e38367640d018423834f7328ed811f06f3",
+  "coordinateErrors": 0,
+  "indexErrors": 0,
+  "zip": {
+    "same.obj": {
+      "faces": 12,
+      "vertices": 36,
+      "crc": "PASS"
+    },
+    "same-2.obj": {
+      "faces": 12,
+      "vertices": 36,
+      "crc": "PASS"
+    }
+  }
+}

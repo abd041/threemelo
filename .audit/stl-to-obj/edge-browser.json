@@ -1,0 +1,54 @@
+{
+  "checks": [
+    "Fullscreen enters",
+    "Fullscreen exits",
+    "Viewport keyboard orbit and zoom",
+    "Touch zoom/pan stays confined to canvas",
+    "Scrolling outside viewport remains available",
+    "Graphics context loss and restoration",
+    "Worker released after conversion 1",
+    "Worker released after conversion 2",
+    "Worker released after conversion 3",
+    "Worker released after conversion 4",
+    "Worker released after conversion 5",
+    "Worker released after conversion 6",
+    "Worker released after conversion 7",
+    "Worker released after conversion 8",
+    "Worker released after conversion 9",
+    "Worker released after conversion 10",
+    "Worker released after conversion 11",
+    "Worker released after conversion 12",
+    "Repeated conversion does not retain over 16 MiB JS heap",
+    "tiny model previews and converts",
+    "large model previews and converts",
+    "far-origin model previews and converts",
+    "flat model previews and converts",
+    "narrow model previews and converts",
+    "Exact 50 MiB ASCII boundary processed in browser",
+    "No exceptions in lifecycle, touch and extreme-coordinate tests",
+    "Firefox downloaded OBJ verified",
+    "WebKit downloaded OBJ verified"
+  ],
+  "browsers": [
+    {
+      "name": "Firefox",
+      "status": "PASS"
+    },
+    {
+      "name": "WebKit",
+      "status": "PASS"
+    }
+  ],
+  "memory": [
+    {
+      "stage": "start",
+      "bytes": 8330277
+    },
+    {
+      "stage": "after 12 uploads/conversions and clear",
+      "bytes": 9432429
+    }
+  ],
+  "errors": [],
+  "fiftyMiBMs": 768
+}

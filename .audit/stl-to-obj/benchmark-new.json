@@ -1,0 +1,13 @@
+{
+  "mode": "new",
+  "count": 1000000,
+  "inputBytes": 50000084,
+  "outputBytes": 60235014,
+  "durationMs": 11010.5537,
+  "triangles": 1000000,
+  "vertices": 3000000,
+  "area": 500000,
+  "verified": true,
+  "maxError": 0,
+  "peakRssMiB": 848.69140625
+}

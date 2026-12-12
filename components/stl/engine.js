@@ -58,7 +58,7 @@ export function createViewer(host, callbacks) {
         item.element.style.left = `${x}px`;
         item.element.style.top = `${y}px`;
     } const dir = camera.position.clone().sub(controls.target).normalize(); host.dataset.view = `${dir.x.toFixed(2)},${dir.y.toFixed(2)},${dir.z.toFixed(2)}`; }
-    controls.addEventListener('change', invalidate);
+    let syncingCamera = false; function getCamera(){return {position:camera.position.toArray(),target:controls.target.toArray(),projection:camera===ortho?'orthographic':'perspective',zoom:camera.zoom,top:ortho.top,bottom:ortho.bottom};} function setCamera(state){syncingCamera=true;try{projection(state.projection);camera.position.fromArray(state.position);controls.target.fromArray(state.target);camera.zoom=state.zoom;if(camera===ortho){ortho.top=state.top;ortho.bottom=state.bottom;ortho.left=-state.top*perspective.aspect;ortho.right=-ortho.left;}camera.updateProjectionMatrix();controls.update();invalidate();}finally{syncingCamera=false;}} function onCameraChange(){invalidate();if(!syncingCamera)callbacks.camera?.(getCamera());} controls.addEventListener('change', onCameraChange);
     function resize() { const width = Math.max(host.clientWidth, 1), height = Math.max(host.clientHeight, 1); renderer.setSize(width, height, false); perspective.aspect = width / height; perspective.updateProjectionMatrix(); const half = (ortho.top - ortho.bottom) / 2 || span; ortho.left = -half * width / height; ortho.right = -ortho.left; ortho.updateProjectionMatrix(); invalidate(); }
     const observer = new ResizeObserver(resize);
     observer.observe(host);
@@ -70,14 +70,14 @@ export function createViewer(host, callbacks) {
     else
         box.setFromObject(mesh); span = Math.max(box.getSize(new T.Vector3()).length() / 2, 1e-10); grid.scale.setScalar(span / 4); grid.position.copy(box.getCenter(new T.Vector3())); grid.position.y = box.min.y-span*.0001; axes.scale.setScalar(span / 4); axes.position.copy(box.min); }
     function fit(view = 'Isometric') { if (!mesh)
-        return; bounds(); const center = box.getCenter(new T.Vector3()), angle = Math.min(T.MathUtils.degToRad(20), Math.atan(Math.tan(T.MathUtils.degToRad(20)) * perspective.aspect)), distance = span / Math.sin(angle) * 1.22; camera.near = Math.max(span / 10000, 1e-12); camera.far = Math.max(distance * 100, span * 100); if (camera === ortho) {
-        const half = span * 1.25 / Math.min(1, perspective.aspect);
+        return; bounds(); const frame = currentMetrics?.frame; const fitBox = frame ? new T.Box3(new T.Vector3(...frame.min),new T.Vector3(...frame.max)) : box; const fitRadius = Math.max(fitBox.getSize(new T.Vector3()).length()/2,1e-10); const center = fitBox.getCenter(new T.Vector3()), angle = Math.min(T.MathUtils.degToRad(20), Math.atan(Math.tan(T.MathUtils.degToRad(20)) * perspective.aspect)), distance = fitRadius / Math.sin(angle) * 1.22; camera.near = Math.max(fitRadius / 10000, 1e-12); camera.far = Math.max(distance * 100, fitRadius * 100); if (camera === ortho) {
+        const half = fitRadius * 1.25 / Math.min(1, perspective.aspect);
         ortho.top = half;
         ortho.bottom = -half;
         ortho.left = -half * perspective.aspect;
         ortho.right = -ortho.left;
         ortho.zoom = 1;
-    } camera.updateProjectionMatrix(); controls.target.copy(center); camera.position.copy(center).add(new T.Vector3(...(directions[view] || directions.Isometric)).normalize().multiplyScalar(distance)); camera.up.set(0, 1, 0); controls.minDistance = span * .01; controls.maxDistance = span * 1000; controls.update(); invalidate(); }
+    } camera.updateProjectionMatrix(); controls.target.copy(center); camera.position.copy(center).add(new T.Vector3(...(directions[view] || directions.Isometric)).normalize().multiplyScalar(distance)); camera.up.set(0, 1, 0); controls.minDistance = fitRadius * .01; controls.maxDistance = fitRadius * 1000; controls.update(); invalidate(); }
     function projection(value) { const next = value === 'orthographic' ? ortho : perspective; if (next === camera)
         return; const old = camera; next.position.copy(old.position); next.quaternion.copy(old.quaternion); next.near = old.near; next.far = old.far; if (next === ortho) {
         const half = old.position.distanceTo(controls.target) * Math.tan(T.MathUtils.degToRad(20));
@@ -106,7 +106,7 @@ export function createViewer(host, callbacks) {
         const factor = unitFactor(options.source || 'unitless', options.display || 'unitless'), unit = options.source === 'unitless' ? 'units' : options.display;
         if (options.dimensions) {
             const helper = new T.Box3Helper(box, 0x9c87cf);
-            overlays.add(helper);
+            overlays.add(helper);if(currentMetrics?.frame){invalidate();return;}
             const min = box.min, max = box.max, gap = span * .12;
             const lines = [['W', new T.Vector3(min.x, min.y - gap, max.z + gap), new T.Vector3(max.x, min.y - gap, max.z + gap)], ['H', new T.Vector3(max.x + gap, min.y, max.z + gap), new T.Vector3(max.x + gap, max.y, max.z + gap)], ['D', new T.Vector3(min.x - gap, min.y - gap, min.z), new T.Vector3(min.x - gap, min.y - gap, max.z)]];
             for (const [name, a, b] of lines) {
@@ -161,17 +161,17 @@ export function createViewer(host, callbacks) {
                 smooth.computeVertexNormals();
             }
             mesh.geometry = o.shading === 'smooth' && smooth && !o.overhang ? smooth : geometry;
-            const flat = o.shading !== 'smooth' || !!o.overhang;
+            const flat = (o.shading !== 'smooth' && o.shading !== 'exported') || !!o.overhang;
             if (material.flatShading !== flat) {
                 material.flatShading = flat;
                 material.needsUpdate = true;
             }
-            if (o.mode === 'edges' && !edges && geometry.attributes.position.count <= 150000) {
-                edges = new T.LineSegments(new T.EdgesGeometry(geometry, 20), new T.LineBasicMaterial({ color: '#dcd2f7' }));
+            if ((o.mode === 'edges' || o.mode === 'triangles') && !edges && geometry.attributes.position.count <= 150000) {
+                edges = new T.LineSegments(o.mode === 'triangles' ? new T.WireframeGeometry(geometry) : new T.EdgesGeometry(geometry, 20), new T.LineBasicMaterial({ color: '#dcd2f7' }));
                 group.add(edges);
             }
             if (edges)
-                edges.visible = o.mode === 'edges';
+                edges.visible = o.mode === 'edges' || o.mode === 'triangles';
             clipping();
         }
         projection(o.projection);
@@ -219,7 +219,7 @@ export function createViewer(host, callbacks) {
         camera.updateProjectionMatrix();
     }
     else
-        camera.position.sub(controls.target).multiplyScalar(1 / factor).add(controls.target); controls.update(); invalidate(); }
+        camera.position.sub(controls.target).multiplyScalar(1 / factor).add(controls.target); controls.update(); onCameraChange(); }
     function keyboard(e) { if (['+', '=', '-'].includes(e.key)) {
         e.preventDefault();
         zoom(e.key === '-' ? .8 : 1.25);
@@ -284,7 +284,7 @@ export function createViewer(host, callbacks) {
     } }
     resize();
     update({});
-    return { setPositions, sample, update, fit, transform, remove, zoom, clearMeasurements, screenshot, glb, dispose() { dead = true; cancelAnimationFrame(frame); observer.disconnect(); controls.removeEventListener('change', invalidate); controls.dispose(); canvas.removeEventListener('pointerdown', pointerDown); canvas.removeEventListener('pointerup', pointerUp); canvas.removeEventListener('pointercancel', pointerCancel); canvas.removeEventListener('keydown', keyboard); canvas.removeEventListener('webglcontextlost', contextLost); canvas.removeEventListener('webglcontextrestored', contextRestored); geometry?.dispose(); smooth?.dispose(); if (edges) {
+    return { getCamera, setCamera, setPositions, sample, update, fit, transform, remove, zoom, clearMeasurements, screenshot, glb, dispose() { dead = true; cancelAnimationFrame(frame); observer.disconnect(); controls.removeEventListener('change', onCameraChange); controls.dispose(); canvas.removeEventListener('pointerdown', pointerDown); canvas.removeEventListener('pointerup', pointerUp); canvas.removeEventListener('pointercancel', pointerCancel); canvas.removeEventListener('keydown', keyboard); canvas.removeEventListener('webglcontextlost', contextLost); canvas.removeEventListener('webglcontextrestored', contextRestored); geometry?.dispose(); smooth?.dispose(); if (edges) {
             edges.geometry.dispose();
             edges.material.dispose();
         } material.dispose(); pointsMaterial.dispose(); disposeTree(overlays); grid.geometry.dispose(); grid.material.dispose(); axes.geometry.dispose(); axes.material.dispose(); renderer.dispose(); renderer.forceContextLoss(); canvas.remove(); labels.remove(); } };

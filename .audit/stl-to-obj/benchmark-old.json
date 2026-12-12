@@ -1,0 +1,11 @@
+{
+  "mode": "old",
+  "count": 1000000,
+  "inputBytes": 50000084,
+  "outputBytes": 60234945,
+  "durationMs": 2563.2437,
+  "triangles": 1000000,
+  "vertices": 3000000,
+  "verified": false,
+  "peakRssMiB": 795.88671875
+}

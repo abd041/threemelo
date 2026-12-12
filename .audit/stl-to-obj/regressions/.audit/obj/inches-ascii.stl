@@ -1,0 +1,86 @@
+solid ThreeMelo
+facet normal 0 0 -1
+outer loop
+vertex 508 0 0
+vertex 0 0 0
+vertex 0 508 0
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 0 508 0
+vertex 508 508 0
+vertex 508 0 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 0 508 508
+vertex 0 0 508
+vertex 508 0 508
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 508 0 508
+vertex 508 508 508
+vertex 0 508 508
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 0 508
+vertex 0 0 0
+vertex 508 0 0
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 508 0 0
+vertex 508 0 508
+vertex 0 0 508
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 508 508 0
+vertex 0 508 0
+vertex 0 508 508
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 0 508 508
+vertex 508 508 508
+vertex 508 508 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 508 0
+vertex 0 0 0
+vertex 0 0 508
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 0 508
+vertex 0 508 508
+vertex 0 508 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 0 508
+vertex 508 0 0
+vertex 508 508 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 508 0
+vertex 508 508 508
+vertex 508 0 508
+endloop
+endfacet
+endsolid ThreeMelo

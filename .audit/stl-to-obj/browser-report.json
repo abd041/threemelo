@@ -1,0 +1,133 @@
+{
+  "source": {
+    "name": "sample-cube.stl",
+    "bytes": 1117
+  },
+  "format": "ASCII",
+  "triangles": 12,
+  "vertices": 8,
+  "input": {
+    "min": [
+      -5,
+      -5,
+      -5
+    ],
+    "max": [
+      5,
+      5,
+      5
+    ],
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "triangles": 12,
+    "vertices": 36,
+    "unique": null,
+    "area": 600,
+    "volume": null,
+    "degenerate": 0,
+    "health": null,
+    "closed": null
+  },
+  "output": {
+    "min": [
+      -10,
+      -10,
+      -10
+    ],
+    "max": [
+      10,
+      10,
+      10
+    ],
+    "dimensions": [
+      20,
+      20,
+      20
+    ],
+    "triangles": 12,
+    "vertices": 36,
+    "unique": null,
+    "area": 2400,
+    "volume": null,
+    "degenerate": 0,
+    "health": null,
+    "closed": null
+  },
+  "warnings": [],
+  "verification": {
+    "passed": true,
+    "unchanged": true,
+    "maxError": 0,
+    "changedCorners": 0,
+    "reversed": 0,
+    "areaDifference": 0,
+    "expectedDimensions": [
+      20,
+      20,
+      20
+    ],
+    "actualDimensions": [
+      20,
+      20,
+      20
+    ],
+    "tolerance": "Auto + preserve/exact: coordinate equality; optional welding radius + half a rounding step per axis."
+  },
+  "duration": 8.799999997019768,
+  "settings": {
+    "welding": "exact",
+    "tolerance": 0.001,
+    "normals": "flat",
+    "source": "unitless",
+    "target": "unitless",
+    "scale": 2,
+    "orientation": "preserve",
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "position": "preserve",
+    "up": "y",
+    "precision": "auto",
+    "objectName": "ConvertedMesh",
+    "filename": "",
+    "comments": true
+  },
+  "outputBytes": 545,
+  "diagnostics": {
+    "min": [
+      -5,
+      -5,
+      -5
+    ],
+    "max": [
+      5,
+      5,
+      5
+    ],
+    "dimensions": [
+      10,
+      10,
+      10
+    ],
+    "triangles": 12,
+    "vertices": 36,
+    "unique": 8,
+    "area": 600,
+    "volume": 1000,
+    "degenerate": 0,
+    "health": {
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "inconsistentEdges": 0,
+      "components": 1,
+      "duplicateTriangles": 0
+    },
+    "closed": true
+  },
+  "volumeCaveat": "Topology-qualified estimate only; self-intersections, shell overlaps and cavities are not tested."
+}

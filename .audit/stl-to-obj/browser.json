@@ -1,0 +1,375 @@
+{
+  "checks": [
+    "Production route HTTP 200",
+    "No WebGL initialization before model selection",
+    "ASCII cube sample has area 600",
+    "Downloaded exact-weld scaled OBJ independently verified: 8 vertices, 12 faces, 2400 area, 8000 volume",
+    "Actual downloaded OBJ opens with Three OBJLoader",
+    "Downloaded report matches actual conversion settings and output",
+    "Comparison cameras share the same front view",
+    "Camera views, projections, wire overlay, color, grid, axes, bounding box and keyboard action",
+    "dark 320px no horizontal overflow",
+    "dark 360px no horizontal overflow",
+    "dark 375px no horizontal overflow",
+    "dark 390px no horizontal overflow",
+    "dark 414px no horizontal overflow",
+    "dark 768px no horizontal overflow",
+    "dark 1024px no horizontal overflow",
+    "dark 1280px no horizontal overflow",
+    "dark 1440px no horizontal overflow",
+    "dark 1920px no horizontal overflow",
+    "light 320px no horizontal overflow",
+    "light 360px no horizontal overflow",
+    "light 375px no horizontal overflow",
+    "light 390px no horizontal overflow",
+    "light 414px no horizontal overflow",
+    "light 768px no horizontal overflow",
+    "light 1024px no horizontal overflow",
+    "light 1280px no horizontal overflow",
+    "light 1440px no horizontal overflow",
+    "light 1920px no horizontal overflow",
+    "Axe reports no WCAG A/AA violations in both themes",
+    "Settings change invalidates previous download",
+    "Batch continues after malformed file; two successful outputs",
+    "ZIP downloaded with both successful duplicate-named files",
+    "Invalid-file retry and individual removal",
+    "Per-file override applies scale 3",
+    "Mobile-width keyboard sample → convert → actual download",
+    "Cancellation terminates active task without stale result",
+    "Cancellation during serialization discards output",
+    "One-million-triangle browser worker completes and downloads all faces",
+    "Production canonical unchanged",
+    "Educational content and schemas present without JavaScript",
+    "All converter internal links resolve HTTP 200",
+    "WebGL unavailable retains conversion and download",
+    "No browser JavaScript errors",
+    "Network inspection: no upload or external model requests"
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/stl-to-obj/"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/css/92def99f8e7b8f8a.css"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/stl-to-obj/page-636c04855b67b930.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/brand-mark.svg"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/bd904a5c.a41790b73ae35279.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/6428.b1e259e1e5fc05e6.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/b536a0f1.a89aaee2c858350d.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1375.91343a802683ea38.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5020.c569f7345b43bd3c.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2326.88a33ab8b84b3e1d.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js"
+    }
+  ],
+  "widths": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "theme": "dark",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "theme": "light",
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/tools/#file-converters",
+      "status": 200
+    },
+    {
+      "href": "/obj-viewer/",
+      "status": 200
+    },
+    {
+      "href": "/stl-viewer/",
+      "status": 200
+    },
+    {
+      "href": "/stl-volume-calculator/",
+      "status": 200
+    },
+    {
+      "href": "/3d-printing-cost-calculator/",
+      "status": 200
+    },
+    {
+      "href": "/obj-to-stl/",
+      "status": 200
+    },
+    {
+      "href": "/glb-to-stl/",
+      "status": 200
+    },
+    {
+      "href": "/3d-model-viewer/",
+      "status": 200
+    },
+    {
+      "href": "/svg-to-stl/",
+      "status": 200
+    },
+    {
+      "href": "/contact/",
+      "status": 200
+    }
+  ],
+  "screenshots": [
+    "updated-empty-desktop",
+    "updated-comparison",
+    "updated-dark-390",
+    "updated-dark-1440",
+    "updated-light-390",
+    "updated-light-1440",
+    "updated-million"
+  ],
+  "millionTriangleWallMs": 11220,
+  "heartbeat": {
+    "count": 221,
+    "longest": 166.6000000089407
+  }
+}

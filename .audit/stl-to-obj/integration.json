@@ -1,0 +1,721 @@
+{
+  "checks": [
+    "Homepage discovery and converter hub navigation",
+    "Mixed ASCII and binary drop, drag feedback and two conversions",
+    "Tab and Enter only from fresh navigation through sample, conversion and download",
+    "Downloaded cube reopened in ThreeMelo OBJ Viewer",
+    "GLB sample exported and reopened via Three.js STLLoader",
+    "Volume calculator sample cube",
+    "No-JS SSR guide, FAQ, schema, canonical, sitemap and direct links",
+    "No external requests or test filenames in URLs with nonessential cookies rejected"
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:3026/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/studio-art.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5659-2a1072e14ca35175.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/page-84b6e2a32699f1ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/feature-0.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/feature-1.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/feature-2.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/feature-3.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/tools/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5659-2a1072e14ca35175.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/tools/page-64769d9c8bca15f1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/stl-to-obj/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/92def99f8e7b8f8a.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/stl-to-obj/page-636c04855b67b930.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1375.91343a802683ea38.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5020.c569f7345b43bd3c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2326.88a33ab8b84b3e1d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/stl-to-obj/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/92def99f8e7b8f8a.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/stl-to-obj/page-636c04855b67b930.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/6428.b1e259e1e5fc05e6.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1375.91343a802683ea38.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5020.c569f7345b43bd3c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2326.88a33ab8b84b3e1d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1511.d0a09dbc9f4362ad.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/obj-viewer/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/obj-viewer/page-4cc3dd824ee9eb59.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/9457.1aecb56c47dc1e54.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2519.937e0712e7ce2196.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4153.253b532aad7011b6.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1870.1a012e98f7db9e5a.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/glb-to-stl/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/glb-to-stl/page-3966456b498d5948.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/9457.1aecb56c47dc1e54.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1375.91343a802683ea38.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2696.1d39711112e5186a.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2519.937e0712e7ce2196.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/9912.181da2ef506a8e60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/6121.87ed2cde5ffa2d73.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4153.253b532aad7011b6.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2406.eae0daab0554be0a.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/stl-volume-calculator/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-3346a17b2026eddb.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/stl-volume-calculator/page-3036e14b81091721.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-ext-wght-normal.3835a68e.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/9457.1aecb56c47dc1e54.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/2482.de6d875e86fe10da.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/3826.b2c3d9db418da52b.js",
+      "method": "GET"
+    }
+  ],
+  "tabCounts": [
+    16,
+    12,
+    4
+  ],
+  "glbTriangles": 2304,
+  "metadata": {
+    "title": "STL to OBJ Converter – Free Online | ThreeMelo",
+    "h1": [
+      "Free online STL to OBJ converter"
+    ],
+    "canonical": "https://threemelo.com/stl-to-obj/",
+    "tags": {
+      "null": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Convert STL to OBJ privately in your browser. Inspect 3D models, batch convert, adjust units and normals, verify geometry and download OBJ files or a ZIP.",
+      "robots": "index, follow",
+      "og:title": "STL to OBJ Conversion Studio",
+      "og:description": "Convert STL to OBJ privately in your browser. Inspect 3D models, batch convert, adjust units and normals, verify geometry and download OBJ files or a ZIP.",
+      "og:url": "https://threemelo.com/stl-to-obj/",
+      "og:image": "https://threemelo.com/social/stl-to-obj.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "STL to OBJ Converter",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "STL to OBJ Converter – Free Online | ThreeMelo",
+      "twitter:description": "Convert STL to OBJ privately in your browser. Inspect 3D models, batch convert, adjust units and normals, verify geometry and download OBJ files or a ZIP.",
+      "twitter:image": "https://threemelo.com/social/stl-to-obj.png"
+    },
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://threemelo.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "File converters",
+            "item": "https://threemelo.com/tools/#file-converters"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "STL to OBJ Converter",
+            "item": "https://threemelo.com/stl-to-obj/"
+          }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://threemelo.com/stl-to-obj/#application",
+        "name": "ThreeMelo STL to OBJ Converter",
+        "url": "https://threemelo.com/stl-to-obj/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "JavaScript and Web Workers; WebGL for optional preview",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://threemelo.com/#organization",
+        "name": "ThreeMelo",
+        "url": "https://threemelo.com/",
+        "logo": "https://threemelo.com/brand-mark.svg",
+        "email": "everydaytools.pro@gmail.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "everydaytools.pro@gmail.com",
+          "url": "https://threemelo.com/contact/",
+          "availableLanguage": "English"
+        }
+      }
+    ],
+    "faqs": 18,
+    "nofollow": 0,
+    "links": [
+      "/",
+      "/tools/#file-converters",
+      "/tools/#file-converters",
+      "/obj-viewer/",
+      "/stl-viewer/",
+      "/stl-volume-calculator/",
+      "/3d-printing-cost-calculator/",
+      "/obj-to-stl/",
+      "/glb-to-stl/",
+      "/3d-model-viewer/",
+      "/tools/#file-converters",
+      "/glb-to-stl/",
+      "/svg-to-stl/",
+      "/obj-to-stl/",
+      "/contact/"
+    ]
+  }
+}

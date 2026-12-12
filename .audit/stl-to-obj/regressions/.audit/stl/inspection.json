@@ -1,0 +1,52 @@
+{
+  "application": "ThreeMelo STL Viewer",
+  "file": {
+    "name": "private-part.stl",
+    "bytes": 684,
+    "encoding": "Binary"
+  },
+  "sourceUnits": "mm",
+  "displayUnits": "cm",
+  "transform": {
+    "translation": [
+      -10,
+      0,
+      -20
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      2,
+      3,
+      4
+    ]
+  },
+  "dimensions": [
+    2,
+    3,
+    4
+  ],
+  "surfaceArea": 52.00000000000001,
+  "estimatedVolume": 24.000000000000007,
+  "triangles": 12,
+  "diagnostics": {
+    "uniqueVertices": 8,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "components": 1,
+    "closed": true,
+    "tolerance": 0.000001
+  },
+  "degenerateTriangles": 0,
+  "measurements": [],
+  "limitations": [
+    "Topology-qualified estimate; self-intersections are not tested.",
+    "World-axis-aligned dimensions. STL coordinates have no inherent units.",
+    "No self-intersection, wall thickness, cavity or printability guarantee.",
+    "Clipping, overhang colors, wireframe and annotations do not modify exported geometry."
+  ]
+}

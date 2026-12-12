@@ -1,0 +1,147 @@
+{
+  "screenshots": [
+    1440,
+    390
+  ],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:3026/stl-to-obj/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/css/6eabc59f9dcf228e.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/webpack-67c1ad9a0f5f0d2b.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/1255-1886d13c927fe969.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/app/stl-to-obj/page-096408d09b767e4d.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/inter-latin-wght-normal.6c596dfc.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/space-grotesk-latin-wght-normal.5a0c43ff.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/media/jetbrains-mono-latin-wght-normal.a865edea.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/brand-mark.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:3026/_next/static/chunks/3624.984453cd6f9d741a.js",
+      "method": "GET"
+    }
+  ],
+  "errors": [],
+  "title": "STL to OBJ Converter – Free Online | ThreeMelo",
+  "canonical": "https://threemelo.com/stl-to-obj/",
+  "links": [
+    "#main-content",
+    "/",
+    "/#categories",
+    "/about/",
+    "/tools/",
+    "/tools/#3d-viewers",
+    "/3d-model-viewer/",
+    "/stl-viewer/",
+    "/obj-viewer/",
+    "/glb-viewer/",
+    "/gltf-viewer/",
+    "/fbx-viewer/",
+    "/360-image-viewer/",
+    "/tools/#file-converters",
+    "/glb-to-stl/",
+    "/stl-to-obj/",
+    "/svg-to-stl/",
+    "/obj-to-stl/",
+    "/tools/#product-mockups",
+    "/book-cover-mockup-generator/",
+    "/box-mockup-generator/",
+    "/bottle-mockup-generator/",
+    "/t-shirt-mockup-generator/",
+    "/mug-mockup-generator/",
+    "/tools/#3d-printing",
+    "/gcode-viewer/",
+    "/3d-vase-generator/",
+    "/lithophane-maker/",
+    "/3d-cookie-cutter-generator/",
+    "/3d-nameplate-generator/",
+    "/3d-keychain-generator/",
+    "/3d-printing-cost-calculator/",
+    "/stl-volume-calculator/",
+    "/tools/#creative-and-developer-tools",
+    "/3d-css-transform-generator/",
+    "/3d-graphing-calculator/",
+    "/3d-text-generator/",
+    "/3d-logo-generator/",
+    "/tools/#home-and-layout",
+    "/3d-floor-plan-generator/",
+    "/3d-room-planner/",
+    "/about/",
+    "/contact/",
+    "/3d-room-planner/",
+    "/3d-text-generator/",
+    "/book-cover-mockup-generator/",
+    "/3d-model-viewer/",
+    "/",
+    "/tools/",
+    "/tools/#file-converters",
+    "/stl-viewer/",
+    "/obj-viewer/",
+    "/glb-viewer/",
+    "/tools/",
+    "/obj-to-stl/",
+    "/contact/",
+    "mailto:everydaytools.pro@gmail.com",
+    "/glb-to-stl/",
+    "/svg-to-stl/",
+    "/obj-to-stl/",
+    "/",
+    "/tools/#3d-viewers",
+    "/tools/#file-converters",
+    "/tools/#product-mockups",
+    "/tools/#3d-printing",
+    "/tools/#creative-and-developer-tools",
+    "/tools/#home-and-layout",
+    "/3d-model-viewer/",
+    "/3d-text-generator/",
+    "/3d-floor-plan-generator/",
+    "/stl-viewer/",
+    "/about/",
+    "/contact/",
+    "/privacy/",
+    "/terms/",
+    "mailto:everydaytools.pro@gmail.com"
+  ],
+  "downloadBytes": 514,
+  "jsBytes": 413484
+}

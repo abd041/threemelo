@@ -1,0 +1,16 @@
+{
+  "scope": "Production export served over local HTTP; live hosting not verified",
+  "sitemap_urls": 36,
+  "published_tools": 30,
+  "core_pages": 6,
+  "duplicate_urls": 0,
+  "broken_urls": 0,
+  "canonical_mismatches": 0,
+  "orphan_pages": 0,
+  "noindex_pages": 0,
+  "robots_valid": true,
+  "xml_valid": true,
+  "xml_namespace": "http://www.sitemaps.org/schemas/sitemap/0.9",
+  "rendering_assets_checked": 171,
+  "errors": []
+}

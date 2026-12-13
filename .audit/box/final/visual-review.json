@@ -1,0 +1,6 @@
+{
+  "checks": [
+    "Actual launch, desktop workspace, all 12 decoded gallery images, light theme, portrait and landscape screenshots; landscape has no horizontal overflow"
+  ],
+  "errors": []
+}

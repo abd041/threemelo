@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "Predecode 256 MP rejection, 21 MB rejection, external/executable SVG rejection",
+    "Autosave survives reload and restores artwork and settings",
+    "Named save, duplicate, rename and delete",
+    "Portable project restores after clearing IndexedDB; config and artwork bytes match exactly",
+    "Unknown schema, invalid geometry, external assets and missing embedded artwork rejected",
+    "Thirty template/upload replacements keep live GPU texture count bounded; idle rendering stops",
+    "Removing artwork invalidates in-flight upload",
+    "WebGL loss and restoration recover without losing settings",
+    "No-WebGL fallback retains the 2D editor and portable project download"
+  ],
+  "errors": [],
+  "memoryBefore": {
+    "textures": 14,
+    "frames": 107
+  },
+  "memoryAfter": {
+    "textures": 14,
+    "frames": 1187
+  }
+}

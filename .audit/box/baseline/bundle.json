@@ -1,0 +1,45 @@
+{
+  "htmlBytes": 41544,
+  "scripts": [
+    {
+      "src": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 173025,
+      "gzip": 54364
+    },
+    {
+      "src": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 174931,
+      "gzip": 46538
+    },
+    {
+      "src": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 572,
+      "gzip": 237
+    },
+    {
+      "src": "/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "bytes": 15575,
+      "gzip": 3219
+    },
+    {
+      "src": "/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "bytes": 26421,
+      "gzip": 8777
+    },
+    {
+      "src": "/_next/static/chunks/app/box-mockup-generator/page-336e2b8f894d4b94.js",
+      "bytes": 16237,
+      "gzip": 6068
+    },
+    {
+      "src": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "gzip": 39627
+    },
+    {
+      "src": "/_next/static/chunks/webpack-08f2f0cd3c017858.js",
+      "bytes": 5887,
+      "gzip": 3299
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "zipCRC": "PASS",
+  "members": [
+    "front.png",
+    "back.png",
+    "left.png",
+    "perspective.png",
+    "isometric.png"
+  ]
+}

@@ -1,0 +1,45 @@
+ M app/box-mockup-generator/page.jsx
+ M app/glb-viewer/page.jsx
+ M components/BoxEditor.jsx
+ M lib/analytics.mjs
+ M package.json
+ M tests/analytics.test.mjs
+ M tests/deployment.test.mjs
+?? .audit/box-assets.log
+?? .audit/box-baseline-browser.log
+?? .audit/box-baseline-build.log
+?? .audit/box-baseline-lint.log
+?? .audit/box-baseline-performance.log
+?? .audit/box-baseline-tests.log
+?? .audit/box-baseline-types.log
+?? .audit/box-browser.log
+?? .audit/box-compatibility.log
+?? .audit/box-dev.log
+?? .audit/box-edge.log
+?? .audit/box-final-build.log
+?? .audit/box-final-lint.log
+?? .audit/box-final-performance.log
+?? .audit/box-final-tests.log
+?? .audit/box-final-types.log
+?? .audit/box-project-diagnostic.log
+?? .audit/box-regression-unit.log
+?? .audit/box-runtime.log
+?? .audit/box-seo.log
+?? .audit/box-shared-regression.log
+?? .audit/box-unit.log
+?? .audit/box-wip-types.log
+?? .audit/box/
+?? BOX-MOCKUP-GENERATOR-FINAL-AUDIT.md
+?? components/box/
+?? lib/box/
+?? public/box/
+?? scripts/box-assets.mjs
+?? scripts/box-baseline.mjs
+?? scripts/box-browser.mjs
+?? scripts/box-compatibility.mjs
+?? scripts/box-edge-browser.mjs
+?? scripts/box-performance.mjs
+?? scripts/box-project-diagnostic.mjs
+?? scripts/box-runtime-browser.mjs
+?? scripts/box-visual-review.mjs
+?? tests/box-studio.test.mjs

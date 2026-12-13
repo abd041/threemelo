@@ -1,0 +1,1193 @@
+{
+  "checks": [
+    "Canonical, one H1, 15 server-rendered FAQs, JSON-LD, deferred WebGL",
+    "All 23 presets, category filtering and search",
+    "Unit conversion, locked scaling, invalid dimensions and reset",
+    "All six faces uploaded; actual PNG transparency and left/right orientation verified from pixels",
+    "All six vertical orientations, vertical flip, zero opacity and proportional contain/cover versus stretch verified from pixels",
+    "Contain/cover/stretch controls, dragging, reset, flip export, copy-to-all and undo/redo",
+    "Corrupt image rejection, unsafe SVG rejection and safe local SVG rasterization",
+    "Ten material finishes, eleven scenes and orthographic rendering",
+    "PNG/JPEG/WebP decoded at exact sizes including 4K; GLB structure and embedded textures; ZIP members decoded",
+    "GIF independently decoded as 24 frames; WebM video decoded; cancellation recovers",
+    "Local project save, portable artwork embedding, import after new project, corrupt project rejection",
+    "Eight viewport widths, mobile upload-to-export, expanded view, zero axe violations, dialog Escape and focus return",
+    "Exported textured GLB loaded successfully in ThreeMelo GLB Viewer",
+    "All local page links HTTP 200; shared routes HTTP 200; no page errors or external artwork requests"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "exports": [
+    {
+      "name": "orientation-front",
+      "format": "png",
+      "bytes": 12936,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 40930,
+      "blue": 41492,
+      "redX": 183.65712191546544,
+      "blueX": 327.55707124264916,
+      "redY": 258.33689225506964,
+      "blueY": 254.520461775764,
+      "yellow": 288,
+      "green": 288,
+      "yellowY": 118.97222222222223,
+      "greenY": 392.02777777777777,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "orientation-back",
+      "format": "png",
+      "bytes": 13071,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 41042,
+      "blue": 41516,
+      "redX": 183.64991959456168,
+      "blueX": 327.55708642451106,
+      "redY": 258.03413576336436,
+      "blueY": 254.5242797957414,
+      "yellow": 256,
+      "green": 320,
+      "yellowY": 118.5,
+      "greenY": 392.5,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "orientation-left",
+      "format": "png",
+      "bytes": 12699,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87604,
+      "red": 41043,
+      "blue": 41516,
+      "redX": 183.64970884194625,
+      "blueX": 327.55708642451106,
+      "redY": 258.03140608629974,
+      "blueY": 254.5242797957414,
+      "yellow": 256,
+      "green": 320,
+      "yellowY": 118.5,
+      "greenY": 392.5,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "orientation-right",
+      "format": "png",
+      "bytes": 12700,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87604,
+      "red": 40976,
+      "blue": 41505,
+      "redX": 183.67261323701678,
+      "blueX": 327.5568003854957,
+      "redY": 258.21573604060916,
+      "blueY": 254.52278038790507,
+      "yellow": 288,
+      "green": 288,
+      "yellowY": 118.97222222222223,
+      "greenY": 392.02777777777777,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "orientation-top",
+      "format": "png",
+      "bytes": 13674,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87600,
+      "red": 40893,
+      "blue": 41472,
+      "redX": 183.66033306433863,
+      "blueX": 327.5564236111111,
+      "redY": 258.43875479910986,
+      "blueY": 254.5198929398148,
+      "yellow": 288,
+      "green": 288,
+      "yellowY": 118.97222222222223,
+      "greenY": 392.02777777777777,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "orientation-bottom",
+      "format": "png",
+      "bytes": 12042,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87600,
+      "red": 41054,
+      "blue": 41533,
+      "redX": 183.64541822964875,
+      "blueX": 327.5539932102184,
+      "redY": 258.0033127100892,
+      "blueY": 254.52652107962342,
+      "yellow": 256,
+      "green": 320,
+      "yellowY": 118.5,
+      "greenY": 392.5,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "horizontal-flip",
+      "format": "png",
+      "bytes": 12982,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 40930,
+      "blue": 41492,
+      "redX": 327.34287808453456,
+      "blueX": 183.4429287573508,
+      "redY": 258.33689225506964,
+      "blueY": 254.520461775764,
+      "yellow": 288,
+      "green": 288,
+      "yellowY": 118.97222222222223,
+      "greenY": 392.02777777777777,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "vertical-flip",
+      "format": "png",
+      "bytes": 12921,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 40930,
+      "blue": 41492,
+      "redX": 183.65712191546544,
+      "blueX": 327.55707124264916,
+      "redY": 252.66310774493036,
+      "blueY": 256.479538224236,
+      "yellow": 288,
+      "green": 288,
+      "yellowY": 392.02777777777777,
+      "greenY": 118.97222222222223,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "opacity-zero",
+      "format": "png",
+      "bytes": 7603,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "fit-contain",
+      "format": "png",
+      "bytes": 11462,
+      "width": 512,
+      "height": 512,
+      "clear": 182158,
+      "opaque": 78800,
+      "red": 18673,
+      "blue": 18757,
+      "redX": 206.94146628822364,
+      "blueX": 303.72287679266407,
+      "redY": 257.5397097413378,
+      "blueY": 254.88372340992697,
+      "yellow": 121,
+      "green": 143,
+      "yellowY": 163,
+      "greenY": 348.46153846153845,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "fit-cover",
+      "format": "png",
+      "bytes": 10804,
+      "width": 512,
+      "height": 512,
+      "clear": 182158,
+      "opaque": 78800,
+      "red": 38324,
+      "blue": 37981,
+      "redX": 206.84944160317295,
+      "blueX": 303.7367104604934,
+      "redY": 257.4063772048847,
+      "blueY": 255.46623311655827,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "fit-stretch",
+      "format": "png",
+      "bytes": 13017,
+      "width": 512,
+      "height": 512,
+      "clear": 182158,
+      "opaque": 78800,
+      "red": 37776,
+      "blue": 37714,
+      "redX": 206.96473951715376,
+      "blueX": 303.71206978840746,
+      "redY": 259.39996293943244,
+      "blueY": 254.21599406056106,
+      "yellow": 253,
+      "green": 275,
+      "yellowY": 70,
+      "greenY": 441.12363636363636,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "glossy",
+      "format": "png",
+      "bytes": 11843,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "kraft",
+      "format": "png",
+      "bytes": 7588,
+      "width": 512,
+      "height": 512,
+      "clear": 174532,
+      "opaque": 87602,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bottom": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "dark-studio",
+      "format": "png",
+      "bytes": 9169,
+      "width": 512,
+      "height": 512,
+      "clear": 0,
+      "opaque": 262144,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        37,
+        36,
+        43,
+        255
+      ],
+      "bottom": [
+        37,
+        36,
+        43,
+        255
+      ]
+    },
+    {
+      "name": "white-studio",
+      "format": "png",
+      "bytes": 7566,
+      "width": 512,
+      "height": 512,
+      "clear": 0,
+      "opaque": 262144,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        238,
+        239,
+        237,
+        255
+      ],
+      "bottom": [
+        238,
+        239,
+        237,
+        255
+      ]
+    },
+    {
+      "name": "gradient-studio",
+      "format": "png",
+      "bytes": 22452,
+      "width": 512,
+      "height": 512,
+      "clear": 0,
+      "opaque": 262144,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        238,
+        230,
+        217,
+        255
+      ],
+      "bottom": [
+        155,
+        175,
+        169,
+        255
+      ]
+    },
+    {
+      "name": "orthographic",
+      "format": "png",
+      "bytes": 7605,
+      "width": 512,
+      "height": 512,
+      "clear": 0,
+      "opaque": 262144,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        238,
+        239,
+        237,
+        255
+      ],
+      "bottom": [
+        238,
+        239,
+        237,
+        255
+      ]
+    },
+    {
+      "name": "jpeg",
+      "format": "jpeg",
+      "bytes": 9867,
+      "width": 1200,
+      "height": 628,
+      "clear": 0,
+      "opaque": 753600,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 73,
+      "green": 0,
+      "yellowY": 330.4657534246575,
+      "greenY": null,
+      "top": [
+        238,
+        238,
+        236,
+        255
+      ],
+      "bottom": [
+        238,
+        238,
+        236,
+        255
+      ]
+    },
+    {
+      "name": "webp",
+      "format": "webp",
+      "bytes": 4266,
+      "width": 1080,
+      "height": 1350,
+      "clear": 0,
+      "opaque": 1458000,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 196,
+      "green": 0,
+      "yellowY": 504.35714285714283,
+      "greenY": null,
+      "top": [
+        239,
+        239,
+        237,
+        255
+      ],
+      "bottom": [
+        239,
+        239,
+        237,
+        255
+      ]
+    },
+    {
+      "name": "4k",
+      "format": "png",
+      "bytes": 169150,
+      "width": 3840,
+      "height": 2160,
+      "clear": 0,
+      "opaque": 8294400,
+      "red": 0,
+      "blue": 0,
+      "redX": null,
+      "blueX": null,
+      "redY": null,
+      "blueY": null,
+      "yellow": 0,
+      "green": 0,
+      "yellowY": null,
+      "greenY": null,
+      "top": [
+        238,
+        239,
+        237,
+        255
+      ],
+      "bottom": [
+        238,
+        239,
+        237,
+        255
+      ]
+    },
+    {
+      "name": "mobile-workflow",
+      "format": "png",
+      "bytes": 12476,
+      "width": 512,
+      "height": 512,
+      "clear": 0,
+      "opaque": 262144,
+      "red": 41473,
+      "blue": 41491,
+      "redX": 183.1929206953922,
+      "blueX": 327.55713287218913,
+      "redY": 258.4214308104068,
+      "blueY": 254.52011279554603,
+      "yellow": 353,
+      "green": 288,
+      "yellowY": 143.69971671388103,
+      "greenY": 392.02777777777777,
+      "top": [
+        238,
+        239,
+        237,
+        255
+      ],
+      "bottom": [
+        238,
+        239,
+        237,
+        255
+      ]
+    }
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://threemelo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Product mockups",
+          "item": "https://threemelo.com/tools/#product-mockups"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "3D Box Mockup Generator",
+          "item": "https://threemelo.com/box-mockup-generator/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://threemelo.com/box-mockup-generator/#page",
+          "url": "https://threemelo.com/box-mockup-generator/",
+          "name": "Free 3D Box Mockup Generator – Packaging Studio",
+          "description": "Create free 3D packaging mockups with six-face artwork editing, custom box sizes, realistic materials, transparent images and portable projects. No signup or watermark.",
+          "mainEntity": {
+            "@id": "https://threemelo.com/box-mockup-generator/#app"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://threemelo.com/box-mockup-generator/#app",
+          "name": "ThreeMelo Box Mockup Generator",
+          "url": "https://threemelo.com/box-mockup-generator/",
+          "description": "Create free 3D packaging mockups with six-face artwork editing, custom box sizes, realistic materials, transparent images and portable projects. No signup or watermark.",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Any",
+          "browserRequirements": "JavaScript, Canvas and WebGL 2 for 3D rendering.",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": [
+            "Six-face artwork editing",
+            "Custom physical dimensions",
+            "PNG, JPEG and WebP image exports",
+            "GLB model export",
+            "Local and portable projects",
+            "Multiple-angle ZIP export"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://threemelo.com/box-mockup-generator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I create a free box mockup online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Choose a packaging preset, start the 3D preview, upload artwork and adjust the scene. Open Export to download an image. No account or payment is required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I create a box mockup without Photoshop?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The editor runs in your browser. Bring your artwork as PNG, JPEG, WebP or a plain SVG with text converted to paths."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I upload different artwork to each side?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Front, back, left, right, top and bottom have independent artwork, background colors and placement controls. Copy one face to selected faces when you want a repeated design."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I stop artwork from stretching?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Choose Contain to show the whole image with its original proportions, or Cover to fill the face and crop the excess. Stretch deliberately changes the image proportions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I create a custom-sized product box?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Edit width, height and depth in millimeters, centimeters or inches. Each edge must be 10–1,000 mm, with a maximum 20:1 ratio between edges. Changing units preserves the physical dimensions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which artwork file formats are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "PNG, JPEG and WebP up to 20 MB, and plain SVG up to 1 MB. Raster images must be no larger than 32 megapixels or 16,384 pixels per edge. SVG scripts, external images, styles and unsupported elements are rejected. Convert text to paths or use PNG."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I download a transparent box mockup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Choose PNG or WebP and enable Transparent image background in Export. You can include or remove the ground shadow. JPEG always uses a solid background."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export a high-resolution packaging mockup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Choose a preset such as 2048 × 2048 or 3840 × 2160, or custom whole-pixel dimensions up to 4096 per edge within the device limit. Output size is independent of the visible preview."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export a 3D box model?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Download GLB to save the package geometry, materials and embedded artwork. The model uses meters. Lighting, the ground and the display pedestal are excluded."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use these mockups for Shopify and Etsy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Export product listing images or use the multiple-angle ZIP to prepare a consistent set. Check the marketplace’s current image requirements and represent the product you will actually supply."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use my generated mockups commercially?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can use your generated presentations commercially when you have the rights to the artwork you include. ThreeMelo does not give you rights to third-party brands, illustrations or photographs. The included example designs are original demonstration artwork."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is my uploaded artwork private?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Artwork is processed on your device. Uploading, editing, saving and exporting do not send artwork or project contents to a rendering service. The site’s existing analytics consent remains separate from local project storage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I save my project and edit it later?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Save projects in this browser or download a portable project containing the artwork and settings. Browser storage can be cleared, so keep a portable backup. There is no cloud synchronization."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does this tool work on mobile?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The editor has a mobile preview, touch-friendly face selection and separate artwork and packaging panels. Enable touch orbit when you want to manipulate the model, and turn it off to scroll. Rendering and video support depend on your browser and device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between a mockup and a dieline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A mockup shows how packaging may look. A manufacturing dieline specifies cut lines, folds, glue areas, bleed and production tolerances. This tool creates presentation models and a visual face guide, not validated production dielines."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-0",
+          "contentUrl": "https://threemelo.com/box/examples/0.webp",
+          "name": "Still / daily care",
+          "description": "Botanical skincare with quiet typography.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-1",
+          "contentUrl": "https://threemelo.com/box/examples/1.webp",
+          "name": "Nocturne / eau de parfum",
+          "description": "A dark perfume presentation with warm detailing.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-2",
+          "contentUrl": "https://threemelo.com/box/examples/2.webp",
+          "name": "Meadow / oat soap",
+          "description": "Natural kraft stock for a simple soap identity.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-3",
+          "contentUrl": "https://threemelo.com/box/examples/3.webp",
+          "name": "Offset / audio",
+          "description": "An electric blue identity for modern accessories.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-4",
+          "contentUrl": "https://threemelo.com/box/examples/4.webp",
+          "name": "Origin / roast 04",
+          "description": "Warm coffee packaging with a contour motif.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-5",
+          "contentUrl": "https://threemelo.com/box/examples/5.webp",
+          "name": "Field / loose leaf",
+          "description": "Soft greens for an everyday tea ritual.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-6",
+          "contentUrl": "https://threemelo.com/box/examples/6.webp",
+          "name": "Cacao / dark 72",
+          "description": "A shallow chocolate gift box.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-7",
+          "contentUrl": "https://threemelo.com/box/examples/7.webp",
+          "name": "Arc / objects",
+          "description": "A compact rigid box with understated linework.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-8",
+          "contentUrl": "https://threemelo.com/box/examples/8.webp",
+          "name": "Parcel / goods",
+          "description": "Corrugated shipping presentation.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-9",
+          "contentUrl": "https://threemelo.com/box/examples/9.webp",
+          "name": "Orbit / studio",
+          "description": "A digital launch with geometric artwork.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-10",
+          "contentUrl": "https://threemelo.com/box/examples/10.webp",
+          "name": "Daybreak / pantry",
+          "description": "Bright pantry packaging with oversized forms.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://threemelo.com/box-mockup-generator/#example-11",
+          "contentUrl": "https://threemelo.com/box/examples/11.webp",
+          "name": "Form / essentials",
+          "description": "A tall cosmetic carton with a clean hierarchy.",
+          "width": 720,
+          "height": 720,
+          "creator": {
+            "@type": "Organization",
+            "name": "ThreeMelo"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://threemelo.com/#organization",
+      "name": "ThreeMelo",
+      "url": "https://threemelo.com/",
+      "logo": "https://threemelo.com/brand-mark.svg",
+      "email": "everydaytools.pro@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "everydaytools.pro@gmail.com",
+        "url": "https://threemelo.com/contact/",
+        "availableLanguage": "English"
+      }
+    }
+  ],
+  "initialScripts": [
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/webpack-ba197cabe5f14ebc.js",
+      "bytes": 3373
+    },
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 54364
+    },
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 46538
+    },
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 237
+    },
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "bytes": 3219
+    },
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/app/layout-ebe5faee0acab6e4.js",
+      "bytes": 8823
+    },
+    {
+      "url": "http://127.0.0.1:4210/_next/static/chunks/app/box-mockup-generator/page-7e1b3a743a1f064f.js",
+      "bytes": 2169
+    }
+  ],
+  "glb": {
+    "bytes": 276324,
+    "meshes": 7,
+    "images": 7
+  },
+  "zip": [
+    "front.png",
+    "back.png",
+    "left.png",
+    "perspective.png",
+    "isometric.png"
+  ],
+  "gif": {
+    "frames": 24
+  },
+  "webm": {
+    "width": 256,
+    "height": 256,
+    "ready": 4
+  },
+  "importElapsedMs": 168,
+  "axe": [],
+  "dialogAxe": [],
+  "internalLinks": [
+    "/",
+    "/about/",
+    "/tools/",
+    "/3d-model-viewer/",
+    "/stl-viewer/",
+    "/obj-viewer/",
+    "/glb-viewer/",
+    "/gltf-viewer/",
+    "/fbx-viewer/",
+    "/360-image-viewer/",
+    "/glb-to-stl/",
+    "/stl-to-obj/",
+    "/svg-to-stl/",
+    "/obj-to-stl/",
+    "/book-cover-mockup-generator/",
+    "/box-mockup-generator/",
+    "/bottle-mockup-generator/",
+    "/t-shirt-mockup-generator/",
+    "/mug-mockup-generator/",
+    "/gcode-viewer/",
+    "/3d-vase-generator/",
+    "/lithophane-maker/",
+    "/3d-cookie-cutter-generator/",
+    "/3d-nameplate-generator/",
+    "/3d-keychain-generator/",
+    "/3d-printing-cost-calculator/",
+    "/stl-volume-calculator/",
+    "/3d-css-transform-generator/",
+    "/3d-graphing-calculator/",
+    "/3d-text-generator/",
+    "/3d-logo-generator/",
+    "/3d-floor-plan-generator/",
+    "/3d-room-planner/",
+    "/contact/",
+    "/privacy/",
+    "/terms/"
+  ]
+}

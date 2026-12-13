@@ -1,0 +1,88 @@
+{
+  "errors": [],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "scripts": [
+    {
+      "url": "/_next/static/chunks/webpack-08f2f0cd3c017858.js",
+      "bytes": 3299
+    },
+    {
+      "url": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 54364
+    },
+    {
+      "url": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 46538
+    },
+    {
+      "url": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 237
+    },
+    {
+      "url": "/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "bytes": 3219
+    },
+    {
+      "url": "/_next/static/chunks/app/layout-f3755330bfe2f578.js",
+      "bytes": 8777
+    },
+    {
+      "url": "/_next/static/chunks/app/box-mockup-generator/page-336e2b8f894d4b94.js",
+      "bytes": 6068
+    },
+    {
+      "url": "/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "bytes": 100507
+    },
+    {
+      "url": "/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "bytes": 79461
+    },
+    {
+      "url": "/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "bytes": 4307
+    },
+    {
+      "url": "/_next/static/chunks/9457.1aecb56c47dc1e54.js",
+      "bytes": 10156
+    },
+    {
+      "url": "/_next/static/chunks/878.59f88a50a558a9a6.js",
+      "bytes": 1933
+    }
+  ],
+  "axe": []
+}

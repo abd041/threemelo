@@ -44,7 +44,10 @@
     "assets:svg": "node scripts/svg-assets.mjs",
     "audit:svg:conversion": "node scripts/svg-benchmark.mjs",
     "test:cost:browser": "node scripts/print-cost-browser.mjs && node scripts/print-cost-edge-browser.mjs",
-    "audit:cost:performance": "node scripts/print-cost-performance.mjs"
+    "audit:cost:performance": "node scripts/print-cost-performance.mjs",
+    "test:box:browser": "node scripts/box-browser.mjs && node scripts/box-edge-browser.mjs",
+    "audit:box:performance": "node scripts/box-performance.mjs",
+    "assets:box": "node scripts/box-assets.mjs"
   },
   "dependencies": {
     "@xmldom/xmldom": "0.9.12",

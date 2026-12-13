@@ -1,0 +1,77 @@
+{
+  "errors": [],
+  "initialScripts": [
+    {
+      "url": "/_next/static/chunks/webpack-ba197cabe5f14ebc.js",
+      "bytes": 3373
+    },
+    {
+      "url": "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 54364
+    },
+    {
+      "url": "/_next/static/chunks/1255-1886d13c927fe969.js",
+      "bytes": 46538
+    },
+    {
+      "url": "/_next/static/chunks/main-app-10f8151a00afa13c.js",
+      "bytes": 237
+    },
+    {
+      "url": "/_next/static/chunks/8123-5103b43f675e4b60.js",
+      "bytes": 3219
+    },
+    {
+      "url": "/_next/static/chunks/app/layout-ebe5faee0acab6e4.js",
+      "bytes": 8823
+    },
+    {
+      "url": "/_next/static/chunks/app/box-mockup-generator/page-7e1b3a743a1f064f.js",
+      "bytes": 2169
+    }
+  ],
+  "activationMs": 1300,
+  "previewScripts": [
+    {
+      "url": "/_next/static/chunks/4234-135eb66cba688087.js",
+      "bytes": 6763
+    },
+    {
+      "url": "/_next/static/chunks/9189.c0545d922fab3c88.js",
+      "bytes": 17235
+    },
+    {
+      "url": "/_next/static/chunks/bd904a5c.a41790b73ae35279.js",
+      "bytes": 100507
+    },
+    {
+      "url": "/_next/static/chunks/b536a0f1.a89aaee2c858350d.js",
+      "bytes": 79461
+    },
+    {
+      "url": "/_next/static/chunks/5833.e9d6af1ef0c3a7c1.js",
+      "bytes": 4307
+    },
+    {
+      "url": "/_next/static/chunks/7815.6edf39030b867231.js",
+      "bytes": 7287
+    }
+  ],
+  "device": {
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "textureLimit": 16384,
+    "renderbufferLimit": 16384,
+    "dpr": 1
+  },
+  "colors": {
+    "meanAbsoluteChannelDifference": 0.8167228698730469
+  },
+  "exportRecovery": "Forced GPU allocation error followed by successful PNG; original drawing-buffer dimensions restored",
+  "animation": {
+    "elapsed": 2006.9000000059605,
+    "frames": 121,
+    "rafPerSecond": 60.291992625263156,
+    "p95GapMs": 16.899999999999636
+  },
+  "reducedMotion": "Auto-rotation remains still with reduced motion enabled"
+}

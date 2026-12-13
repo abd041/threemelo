@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Chromium desktop",
+    "errors": [],
+    "version": "148.0.7778.96",
+    "result": "PASS: preview, upload, exact 512px PNG, theme and responsive layout"
+  },
+  {
+    "name": "Android-style touch emulation",
+    "errors": [],
+    "version": "148.0.7778.96",
+    "result": "PASS: preview, upload, exact 512px PNG, theme and responsive layout"
+  },
+  {
+    "name": "Microsoft Edge",
+    "errors": [],
+    "version": "159.0.4402.55",
+    "result": "PASS: preview, upload, exact 512px PNG, theme and responsive layout"
+  },
+  {
+    "name": "Firefox",
+    "errors": [],
+    "version": "159.0",
+    "result": "NOT VERIFIED",
+    "reason": "browserContext.newPage: Target crashed "
+  },
+  {
+    "name": "Playwright WebKit, mobile viewport (not physical Safari)",
+    "errors": [],
+    "version": "27.2",
+    "result": "PASS: preview, upload, exact 512px PNG, theme and responsive layout"
+  }
+]

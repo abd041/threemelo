@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "mobile",
+    "scores": {
+      "performance": 89,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 2713.008,
+    "cls": 0.017711,
+    "tbt": 320
+  },
+  {
+    "mode": "desktop",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 317.762,
+    "cls": 0.015259,
+    "tbt": 11.698000000000093
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "mode": "mobile",
+    "run": 1,
+    "scores": {
+      "performance": 77,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 1231.88,
+    "cls": 0,
+    "tbt": 1108.06
+  },
+  {
+    "mode": "mobile",
+    "run": 2,
+    "scores": {
+      "performance": 76,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 780.3209999999999,
+    "cls": 0,
+    "tbt": 1257
+  },
+  {
+    "mode": "mobile",
+    "run": 3,
+    "scores": {
+      "performance": 76,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 797.021,
+    "cls": 0.016097,
+    "tbt": 1227.4999999999995
+  },
+  {
+    "mode": "desktop",
+    "run": 1,
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 577.686,
+    "cls": 0.000395,
+    "tbt": 82.09899999999993
+  },
+  {
+    "mode": "desktop",
+    "run": 2,
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 531.523,
+    "cls": 0.000395,
+    "tbt": 64.36099999999999
+  },
+  {
+    "mode": "desktop",
+    "run": 3,
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": 609.791,
+    "cls": 0.000395,
+    "tbt": 104.62800000000004
+  }
+]

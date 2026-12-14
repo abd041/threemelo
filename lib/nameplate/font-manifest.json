@@ -1,0 +1,226 @@
+[
+  {
+    "id": "abel",
+    "name": "Abel",
+    "file": "/fonts/nameplate/abel.ttf",
+    "license": "/fonts/nameplate/abel-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/abel/Abel-Regular.ttf"
+  },
+  {
+    "id": "abrilfatface",
+    "name": "Abril Fatface",
+    "file": "/fonts/nameplate/abrilfatface.ttf",
+    "license": "/fonts/nameplate/abrilfatface-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/abrilfatface/AbrilFatface-Regular.ttf"
+  },
+  {
+    "id": "acme",
+    "name": "Acme",
+    "file": "/fonts/nameplate/acme.ttf",
+    "license": "/fonts/nameplate/acme-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/acme/Acme-Regular.ttf"
+  },
+  {
+    "id": "alata",
+    "name": "Alata",
+    "file": "/fonts/nameplate/alata.ttf",
+    "license": "/fonts/nameplate/alata-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/alata/Alata-Regular.ttf"
+  },
+  {
+    "id": "aldrich",
+    "name": "Aldrich",
+    "file": "/fonts/nameplate/aldrich.ttf",
+    "license": "/fonts/nameplate/aldrich-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/aldrich/Aldrich-Regular.ttf"
+  },
+  {
+    "id": "alfaslabone",
+    "name": "Alfa Slab One",
+    "file": "/fonts/nameplate/alfaslabone.ttf",
+    "license": "/fonts/nameplate/alfaslabone-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/alfaslabone/AlfaSlabOne-Regular.ttf"
+  },
+  {
+    "id": "amaticsc",
+    "name": "Amatic SC",
+    "file": "/fonts/nameplate/amaticsc.ttf",
+    "license": "/fonts/nameplate/amaticsc-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/amaticsc/AmaticSC-Regular.ttf"
+  },
+  {
+    "id": "amiri",
+    "name": "Amiri",
+    "file": "/fonts/nameplate/amiri.ttf",
+    "license": "/fonts/nameplate/amiri-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/amiri/Amiri-Regular.ttf"
+  },
+  {
+    "id": "anton",
+    "name": "Anton",
+    "file": "/fonts/nameplate/anton.ttf",
+    "license": "/fonts/nameplate/anton-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/anton/Anton-Regular.ttf"
+  },
+  {
+    "id": "asul",
+    "name": "Asul",
+    "file": "/fonts/nameplate/asul.ttf",
+    "license": "/fonts/nameplate/asul-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/asul/Asul-Regular.ttf"
+  },
+  {
+    "id": "bangers",
+    "name": "Bangers",
+    "file": "/fonts/nameplate/bangers.ttf",
+    "license": "/fonts/nameplate/bangers-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/bangers/Bangers-Regular.ttf"
+  },
+  {
+    "id": "barlow",
+    "name": "Barlow",
+    "file": "/fonts/nameplate/barlow.ttf",
+    "license": "/fonts/nameplate/barlow-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/barlow/Barlow-Regular.ttf"
+  },
+  {
+    "id": "bebasneue",
+    "name": "Bebas Neue",
+    "file": "/fonts/nameplate/bebasneue.ttf",
+    "license": "/fonts/nameplate/bebasneue-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/bebasneue/BebasNeue-Regular.ttf"
+  },
+  {
+    "id": "breeserif",
+    "name": "Bree Serif",
+    "file": "/fonts/nameplate/breeserif.ttf",
+    "license": "/fonts/nameplate/breeserif-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/breeserif/BreeSerif-Regular.ttf"
+  },
+  {
+    "id": "cabin",
+    "name": "Cabin",
+    "file": "/fonts/nameplate/cabin.ttf",
+    "license": "/fonts/nameplate/cabin-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/cabin/Cabin[wdth,wght].ttf"
+  },
+  {
+    "id": "cormorantgaramond",
+    "name": "Cormorant Garamond",
+    "file": "/fonts/nameplate/cormorantgaramond.ttf",
+    "license": "/fonts/nameplate/cormorantgaramond-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/CormorantGaramond[wght].ttf"
+  },
+  {
+    "id": "dmsans",
+    "name": "DM Sans",
+    "file": "/fonts/nameplate/dmsans.ttf",
+    "license": "/fonts/nameplate/dmsans-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/dmsans/DMSans[opsz,wght].ttf"
+  },
+  {
+    "id": "fjallaone",
+    "name": "Fjalla One",
+    "file": "/fonts/nameplate/fjallaone.ttf",
+    "license": "/fonts/nameplate/fjallaone-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/fjallaone/FjallaOne-Regular.ttf"
+  },
+  {
+    "id": "josefinsans",
+    "name": "Josefin Sans",
+    "file": "/fonts/nameplate/josefinsans.ttf",
+    "license": "/fonts/nameplate/josefinsans-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/josefinsans/JosefinSans[wght].ttf"
+  },
+  {
+    "id": "lora",
+    "name": "Lora",
+    "file": "/fonts/nameplate/lora.ttf",
+    "license": "/fonts/nameplate/lora-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/lora/Lora[wght].ttf"
+  },
+  {
+    "id": "montserrat",
+    "name": "Montserrat",
+    "file": "/fonts/nameplate/montserrat.ttf",
+    "license": "/fonts/nameplate/montserrat-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/montserrat/Montserrat[wght].ttf"
+  },
+  {
+    "id": "nunito",
+    "name": "Nunito",
+    "file": "/fonts/nameplate/nunito.ttf",
+    "license": "/fonts/nameplate/nunito-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/nunito/Nunito[wght].ttf"
+  },
+  {
+    "id": "oswald",
+    "name": "Oswald",
+    "file": "/fonts/nameplate/oswald.ttf",
+    "license": "/fonts/nameplate/oswald-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/oswald/Oswald[wght].ttf"
+  },
+  {
+    "id": "pacifico",
+    "name": "Pacifico",
+    "file": "/fonts/nameplate/pacifico.ttf",
+    "license": "/fonts/nameplate/pacifico-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/pacifico/Pacifico-Regular.ttf"
+  },
+  {
+    "id": "playfairdisplay",
+    "name": "Playfair Display",
+    "file": "/fonts/nameplate/playfairdisplay.ttf",
+    "license": "/fonts/nameplate/playfairdisplay-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/playfairdisplay/PlayfairDisplay[wght].ttf"
+  },
+  {
+    "id": "quicksand",
+    "name": "Quicksand",
+    "file": "/fonts/nameplate/quicksand.ttf",
+    "license": "/fonts/nameplate/quicksand-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/quicksand/Quicksand[wght].ttf"
+  },
+  {
+    "id": "raleway",
+    "name": "Raleway",
+    "file": "/fonts/nameplate/raleway.ttf",
+    "license": "/fonts/nameplate/raleway-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/raleway/Raleway[wght].ttf"
+  },
+  {
+    "id": "rubik",
+    "name": "Rubik",
+    "file": "/fonts/nameplate/rubik.ttf",
+    "license": "/fonts/nameplate/rubik-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/rubik/Rubik[wght].ttf"
+  },
+  {
+    "id": "spacegrotesk",
+    "name": "Space Grotesk",
+    "file": "/fonts/nameplate/spacegrotesk.ttf",
+    "license": "/fonts/nameplate/spacegrotesk-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/spacegrotesk/SpaceGrotesk[wght].ttf"
+  },
+  {
+    "id": "titilliumweb",
+    "name": "Titillium Web",
+    "file": "/fonts/nameplate/titilliumweb.ttf",
+    "license": "/fonts/nameplate/titilliumweb-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/titilliumweb/TitilliumWeb-Regular.ttf"
+  },
+  {
+    "id": "ubuntu",
+    "name": "Ubuntu",
+    "file": "/fonts/nameplate/ubuntu.ttf",
+    "license": "/fonts/nameplate/ubuntu-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ufl/ubuntu/Ubuntu-Regular.ttf"
+  },
+  {
+    "id": "zillaslab",
+    "name": "Zilla Slab",
+    "file": "/fonts/nameplate/zillaslab.ttf",
+    "license": "/fonts/nameplate/zillaslab-LICENSE.txt",
+    "source": "https://github.com/google/fonts/blob/main/ofl/zillaslab/ZillaSlab-Regular.ttf"
+  }
+]

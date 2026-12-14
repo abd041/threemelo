@@ -1,0 +1,10 @@
+{
+  "browser": "Firefox",
+  "checks": [
+    "Generate",
+    "Edit",
+    "WebGL preview",
+    "STL download"
+  ],
+  "status": "PASS"
+}

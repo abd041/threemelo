@@ -1,0 +1,100 @@
+{
+  "checks": [
+    "Three independent lines, text, font selection and searchable visual font previews",
+    "Shape, dimensions, undo/redo, icon placement, screw holes, engraving and nozzle settings",
+    "Local autosave and session restoration",
+    "Validated JSON import, template preview/apply and local favorites",
+    "Real STL/ZIP/3MF/GLB/PNG downloads, STL independent topology, PNG size and transparent corner",
+    "Camera directions, zoom, projection, wireframe, bed and idle render-on-demand",
+    "Unsupported glyph blocks export; valid edit recovers",
+    "Crawlable links return 200, canonical, title, JSON-LD and sitemap"
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "interaction": "text edit + camera"
+    }
+  ],
+  "downloads": [
+    {
+      "format": "stl",
+      "name": "Two-color-inlay.stl",
+      "bytes": 210584
+    },
+    {
+      "format": "zip",
+      "name": "Two-color-inlay.zip",
+      "bytes": 376014
+    },
+    {
+      "format": "3mf",
+      "name": "Two-color-inlay.3mf",
+      "bytes": 359127
+    },
+    {
+      "format": "glb",
+      "name": "Two-color-inlay.glb",
+      "bytes": 1051552
+    },
+    {
+      "format": "png",
+      "name": "Two-color-inlay.png",
+      "bytes": 35608
+    }
+  ],
+  "accessibility": [
+    {
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "console": [],
+  "requests": [],
+  "compatibility": [
+    {
+      "name": "Firefox",
+      "status": "UNVERIFIED or failed",
+      "message": "browser.newPage: Target crashed "
+    },
+    {
+      "name": "WebKit",
+      "status": "PASS generation, edit and WebGL preview"
+    }
+  ]
+}

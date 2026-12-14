@@ -1,0 +1,126 @@
+[
+  {
+    "style": "raised",
+    "format": "3mf",
+    "meshes": 3,
+    "triangles": 14680,
+    "dimensions": [
+      150,
+      48,
+      4.199999809265137
+    ],
+    "colors": [
+      "7553bd",
+      "f5efff",
+      "f5efff"
+    ]
+  },
+  {
+    "style": "raised",
+    "format": "glb",
+    "meshes": 3,
+    "triangles": 14680,
+    "dimensions": [
+      0.15,
+      0.048,
+      0.004199999809265137
+    ],
+    "colors": [
+      "7553bd",
+      "f5efff",
+      "f5efff"
+    ]
+  },
+  {
+    "style": "engraved",
+    "format": "3mf",
+    "meshes": 1,
+    "triangles": 14750,
+    "dimensions": [
+      150,
+      48,
+      3
+    ],
+    "colors": [
+      "7553bd"
+    ]
+  },
+  {
+    "style": "engraved",
+    "format": "glb",
+    "meshes": 1,
+    "triangles": 14750,
+    "dimensions": [
+      0.15,
+      0.048,
+      0.003
+    ],
+    "colors": [
+      "7553bd"
+    ]
+  },
+  {
+    "style": "flush",
+    "format": "3mf",
+    "meshes": 3,
+    "triangles": 29162,
+    "dimensions": [
+      150,
+      48,
+      3
+    ],
+    "colors": [
+      "7553bd",
+      "f5efff",
+      "f5efff"
+    ]
+  },
+  {
+    "style": "flush",
+    "format": "glb",
+    "meshes": 3,
+    "triangles": 29162,
+    "dimensions": [
+      0.15,
+      0.048,
+      0.003
+    ],
+    "colors": [
+      "7553bd",
+      "f5efff",
+      "f5efff"
+    ]
+  },
+  {
+    "style": "insert",
+    "format": "3mf",
+    "meshes": 3,
+    "triangles": 36122,
+    "dimensions": [
+      150,
+      48,
+      4.199999809265137
+    ],
+    "colors": [
+      "7553bd",
+      "f5efff",
+      "f5efff"
+    ]
+  },
+  {
+    "style": "insert",
+    "format": "glb",
+    "meshes": 3,
+    "triangles": 36122,
+    "dimensions": [
+      0.15,
+      0.048,
+      0.004199999809265137
+    ],
+    "colors": [
+      "7553bd",
+      "f5efff",
+      "f5efff"
+    ]
+  }
+]

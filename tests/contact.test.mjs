@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync, statSync} from 'node:fs';
-import {join} from 'node:path';
+import {join,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {DEFAULT_SUPPORT_EMAIL, INQUIRY_TYPES, SUPPORT_EMAIL, resolveSupportEmail} from '../lib/site.mjs';
 import {CONTACT_LIMITS, contactBody, contactDraft, contactSubject, directMailto, gmailComposeUrl, mailtoMayTruncate, mailtoUrl, validateContact} from '../lib/contact.mjs';
@@ -113,6 +113,9 @@ test('no external email service, backend route or stray mailbox is used', () => 
     if (file.endsWith(`${join('tests', 'contact.test.mjs')}`)) continue;
     // Preserve required third-party copyright attribution; this file is not a support contact.
     if (file === join(root, 'public', 'licenses', 'svg-converter.txt')) continue;
+    // Font author contacts are mandatory attribution, never application support addresses.
+    if (file.startsWith(join(root, 'public', 'fonts', 'nameplate') + sep) && file.endsWith('-LICENSE.txt')) continue;
+    if (file === join(root, 'public', 'wasm', 'manifold-LICENSE.txt')) continue;
     const text = readFileSync(file, 'utf8');
     assert.doesNotMatch(text, /resend|emailjs|sendgrid|formspree|nodemailer|\bsmtp\b/i, file);
     for (const found of text.match(email) || []) assert.equal(found, official, file);

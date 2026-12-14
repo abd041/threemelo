@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Edit during actual STL generation cancels obsolete download",
+    "Actual local TTF upload produces validated text",
+    "SVG holes upload; unsafe SVG rejected before execution, previous model retained",
+    "Native destructive confirmation, Escape/focus restoration, new project and undo",
+    "Invalid numeric draft is announced and restores last valid value",
+    "corrupt storage retains functional geometry and exports",
+    "blocked storage retains functional geometry and exports",
+    "WebGL unavailable: explicit fallback while validated STL export remains available"
+  ],
+  "errors": []
+}

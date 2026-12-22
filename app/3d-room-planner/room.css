@@ -34,7 +34,7 @@
 .rp-loading,.rp-fallback{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:16px;text-align:center;color:#1f2937}
 .rp-loading-slot{min-height:min(68vh,760px);display:grid;place-items:center;background:var(--secondary);color:var(--subtle)}
 .rp-compass{margin:0;padding:6px 10px;font-size:12px;color:#334155;background:#ece8e1}
-.rp-status{padding:8px 12px;border-top:1px solid var(--border);color:var(--subtle);font-size:12px}
+.rp-status{padding:8px 12px;border-top:1px solid var(--border);background:var(--secondary);color:var(--subtle);font-size:12px}
 .rp-warning{color:var(--warning)}
 .rp-check{display:flex;gap:8px;align-items:center;margin:8px 0;font-size:14px}
 .rp-actions,.rp-export-row{display:flex;flex-wrap:wrap;gap:8px}

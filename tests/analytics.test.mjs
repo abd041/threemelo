@@ -165,7 +165,7 @@ test('directory, contact and privacy stay free of raw user content', () => {
   assert.match(privacy, /filenames/);
   assert.match(privacy, /does not claim that Google Analytics is collecting data/);
   assert.doesNotMatch(privacy, /Google Analytics is collecting data now|GA4 is collecting/i);
-  assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['@xmldom/xmldom', 'clipper-lib', 'manifold-3d', 'next', 'opentype.js', 'react', 'react-dom', 'three']);
+  assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['@fontsource-variable/inter', '@fontsource-variable/jetbrains-mono', '@fontsource-variable/space-grotesk', '@xmldom/xmldom', 'clipper-lib', 'manifold-3d', 'next', 'opentype.js', 'react', 'react-dom', 'three']);
 });
 
 

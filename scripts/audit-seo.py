@@ -217,7 +217,9 @@ def audit():
             'xml_valid': True, 'xml_namespace': NS[1:-1], 'rendering_assets_checked': len(assets),
             'errors': errors, 'pages': rows,
         }
-        (ROOT / 'seo-audit-results.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
+        run_dir = ROOT / '.audit' / 'runs'
+        run_dir.mkdir(parents=True, exist_ok=True)
+        (run_dir / 'seo-audit-results.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
         print(json.dumps({key: value for key, value in report.items() if key != 'pages'}, indent=2))
         if errors: raise SystemExit(1)
     finally:

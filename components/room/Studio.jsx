@@ -22,7 +22,7 @@ export default function Studio() {
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState('');
   const [status, setStatus] = useState('Not saved yet');
-  const [view, setView] = useState('perspective');
+  const [view, setView] = useState('top');
   const [mode, setMode] = useState('move');
   const [sheet, setSheet] = useState('');
   const [dialog, setDialog] = useState('');
@@ -212,16 +212,18 @@ export default function Studio() {
     } catch (error) { setStatus(error.message || 'This resolution is not available on this device.'); }
   }
 
+  const starting = useRef(false);
+  const alive = useRef(true);
+
   useEffect(() => {
-    let gone = false;
+    alive.current = true;
     history.current = createHistory(projectRef.current);
     (async () => {
       try {
         const prefs = readPrefs();
         setRecent(prefs.recent || []);
-        if (!prefs.helpSeen) setDialog('help');
         const rows = await listBrowserProjects();
-        if (gone) return;
+        if (!alive.current) return;
         setProjects(rows);
         const last = rows.find(item => item.id === prefs.lastId) || rows[0];
         if (last) await loadProject(last);
@@ -233,8 +235,14 @@ export default function Studio() {
       hydrated.current = true;
       roomEvent('room_planner_start', 'editor');
     })();
+    return () => { alive.current = false; starting.current = false; engine.current?.dispose(); engine.current = null; };
+  }, []);
+  useEffect(() => {
+    if (view === 'top' || engine.current || starting.current || failed || !host.current) return;
+    starting.current = true;
     import('../room-engine.js').then(mod => {
-      if (gone || !host.current) return;
+      starting.current = false;
+      if (!alive.current || !host.current) return;
       engine.current = mod.createRoomStudio(host.current, {
         onSelect: (id, shift) => select(id, shift),
         onDrag: (id, change) => drag(id, change),
@@ -243,12 +251,11 @@ export default function Studio() {
         onLost: () => setFailed('The 3D view was interrupted. Dimensions, the object list and export still work.'),
         onRestored: () => setFailed(''),
       });
-      engine.current.update(projectRef.current, []);
-      engine.current.fit('perspective');
+      engine.current.update(projectRef.current, selectedRef.current);
+      engine.current.fit(view);
       setReady(true);
-    }).catch(error => setFailed(`3D preview unavailable: ${error.message}`));
-    return () => { gone = true; engine.current?.dispose(); engine.current = null; };
-  }, []);
+    }).catch(error => { starting.current = false; setFailed(`3D preview unavailable: ${error.message}`); });
+  }, [view, failed]);
   useEffect(() => { if (ready) engine.current?.update(project, selected); }, [ready, project, selected, view]);
   useEffect(() => { engine.current?.quality(quality); }, [ready, quality]);
   useEffect(() => { engine.current?.setWalls(walls); }, [ready, walls]);
@@ -387,6 +394,7 @@ export default function Studio() {
       <button type="button" onClick={() => persist(true)}>Save</button>
       <button type="button" onClick={() => { setDialog('projects'); refreshProjects(); }}>Open</button>
       <button type="button" onClick={() => setDialog('export')}>Export</button>
+      <button type="button" aria-pressed={view !== 'top'} onClick={() => changeView(view === 'top' ? 'perspective' : 'top')}>{view === 'top' ? 'Open 3D view' : '2D top view'}</button>
       <label>View<select value={view} onChange={event => changeView(event.target.value)}><option value="perspective">Perspective</option><option value="isometric">Isometric</option><option value="top">2D top</option><option value="front">Front</option><option value="back">Back</option><option value="left">Left</option><option value="right">Right</option></select></label>
       <label>Walls<select value={walls} onChange={event=>setWalls(event.target.value)}><option value="auto">Automatic cutaway</option><option value="all">All walls</option><option value="half">Half height</option><option value="hidden">Hidden</option></select></label>
       <button type="button" aria-pressed={mode === 'move'} onClick={() => setMode('move')}>Move</button>

@@ -42,21 +42,6 @@ const structuredData = {
       mainEntity: {'@id': `${SITE_URL}/#organization`},
     },
     {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: 'ThreeMelo',
-      url: `${SITE_URL}/`,
-      logo: `${SITE_URL}/logo.png`,
-      email: SUPPORT_EMAIL,
-      contactPoint: {
-        '@type': 'ContactPoint',
-        contactType: 'customer support',
-        email: SUPPORT_EMAIL,
-        url: `${SITE_URL}/contact/`,
-        availableLanguage: 'English',
-      },
-    },
-    {
       '@type': 'FAQPage',
       '@id': `${SITE_URL}/contact/#faq`,
       url: `${SITE_URL}/contact/`,

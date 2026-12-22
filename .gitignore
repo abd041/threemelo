@@ -9,3 +9,5 @@ out/
 *.tsbuildinfo
 .audit/npm-cache/
 .audit/browsers/
+.audit/runs/
+scripts/__pycache__/

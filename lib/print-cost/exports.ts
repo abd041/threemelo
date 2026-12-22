@@ -3,6 +3,9 @@ import {trackDownload} from '../analytics.mjs';
 import type { CostInput, Quote, NumericKey } from './types.ts';
 export type ReportRow = { label: string; value: string; heading?: boolean };
 export function csvCell(value: unknown): string {
+  if (typeof value === 'number') {
+    return Number.isFinite(value) ? `"${value}"` : '""';
+  }
   let s = String(value ?? '');
   // Leading whitespace can hide a spreadsheet formula. Prefix all dangerous text.
   if (/^[\s\uFEFF]*[=+\-@]/.test(s) || /^[\t\r\n]/.test(s)) s = "'" + s;

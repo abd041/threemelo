@@ -1,7 +1,6 @@
 'use client';
-import {Component, Suspense, lazy} from 'react';
-
-const Studio = lazy(() => import('./room/Studio.jsx'));
+import {Component} from 'react';
+import Studio from './room/Studio.jsx';
 
 class RoomBoundary extends Component {
   constructor(props) {
@@ -18,5 +17,5 @@ class RoomBoundary extends Component {
 }
 
 export default function RoomPlanner() {
-  return <RoomBoundary><Suspense fallback={<div className="rp-loading-slot" role="status">Loading the room planner…</div>}><Studio/></Suspense></RoomBoundary>;
+  return <RoomBoundary><Studio/></RoomBoundary>;
 }

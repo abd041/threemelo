@@ -1,6 +1,4 @@
-import '@fontsource-variable/inter';
-import '@fontsource-variable/space-grotesk';
-import '@fontsource-variable/jetbrains-mono';
+import localFont from 'next/font/local';
 import Script from 'next/script';
 import SiteHeader from '../components/SiteHeader.jsx';
 import Brand from '../components/Brand.jsx';
@@ -9,6 +7,26 @@ import './globals.css';
 import SiteAnalytics, {CookieSettingsButton} from '../components/SiteAnalytics.jsx';
 import {CONSENT_BOOTSTRAP, GTM_ID} from '../lib/analytics.mjs';
 import {SUPPORT_EMAIL} from '../lib/site.mjs';
+
+const inter = localFont({
+  src: '../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2',
+  weight: '100 900',
+  display: 'swap',
+  variable: '--font-inter',
+});
+const spaceGrotesk = localFont({
+  src: '../node_modules/@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2',
+  weight: '300 700',
+  display: 'swap',
+  variable: '--font-space-grotesk',
+});
+const jetbrainsMono = localFont({
+  src: '../node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2',
+  weight: '100 800',
+  display: 'swap',
+  preload: false,
+  variable: '--font-jetbrains-mono',
+});
 
 const GTM_LOADER = `(function(){
 function load(){
@@ -36,7 +54,7 @@ export const metadata = {
   },
   openGraph: {
     siteName: 'ThreeMelo',
-    images: [{url: '/studio-social.png', width: 1200, height: 630, alt: 'ThreeMelo ? browser-based 3D studio'}],
+    images: [{url: '/studio-social.png', width: 1200, height: 630, alt: 'ThreeMelo — browser-based 3D studio'}],
   },
 };
 
@@ -46,7 +64,7 @@ const organization = {
   '@id': 'https://threemelo.com/#organization',
   name: 'ThreeMelo',
   url: 'https://threemelo.com/',
-  logo: 'https://threemelo.com/brand-mark.svg',
+  logo: 'https://threemelo.com/logo.png',
   email: SUPPORT_EMAIL,
   contactPoint: {
     '@type': 'ContactPoint',
@@ -59,8 +77,8 @@ const organization = {
 
 export default function Layout({children}) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body><script dangerouslySetInnerHTML={{__html: `try{document.documentElement.dataset.theme=localStorage.getItem('tm-theme')==='light'?'light':'dark'}catch{document.documentElement.dataset.theme='dark'}`}} />
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
+      <body><script dangerouslySetInnerHTML={{__html: `try{document.documentElement.dataset.theme=localStorage.getItem('tm-theme')==='light'?'light':'dark'}catch{document.documentElement.dataset.theme='dark'}try{var c=JSON.parse(localStorage.getItem('threemelo-consent')||'null');if(c&&typeof c.analytics==='boolean')document.documentElement.dataset.consent='saved'}catch{}`}} />
         <Script id="threemelo-consent" strategy="beforeInteractive" dangerouslySetInnerHTML={{__html: CONSENT_BOOTSTRAP}} />
         {process.env.NODE_ENV === 'production' && <Script id="threemelo-gtm" strategy="afterInteractive" dangerouslySetInnerHTML={{__html: GTM_LOADER}} />}
         {process.env.NODE_ENV === 'production' && NOSCRIPT_CONSENT_VERIFIED && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`} height="0" width="0" style={{display: 'none', visibility: 'hidden'}} title="Google Tag Manager" /></noscript>}

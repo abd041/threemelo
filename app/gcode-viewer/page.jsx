@@ -4,7 +4,7 @@ import GcodeViewer from '../../components/GcodeViewer.jsx';
 import {SUPPORT_EMAIL} from '../../lib/site.mjs';
 import './viewer.css';
 const description='Open and visualize G-code files online for free. Inspect 3D printing toolpaths, layers, travel moves and print estimates privately in your browser.';
-export const metadata=pageMetadata('/gcode-viewer/',{title:'Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo',description:description,alternates:{canonical:'/gcode-viewer/'},openGraph:{title:'Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo',description,type:'website'},twitter:{card:'summary_large_image',title:'Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo',description}});
+export const metadata=pageMetadata('/gcode-viewer/',{title:{absolute:'Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo'},description:description,alternates:{canonical:'/gcode-viewer/'},openGraph:{title:'Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo',description,type:'website'},twitter:{card:'summary_large_image',title:'Free G-Code Viewer Online | 3D Printing Preview | ThreeMelo',description}});
 const faqs=[
  ['What is a G-code viewer?','It turns supported printer movement commands into a visual path. You can inspect where the nozzle travels, where material is extruded and how a sliced object is organized. It does not execute commands or control a printer.'],
  ['Is this G-code viewer free?','Yes. The viewer, built-in examples, source inspector, PNG screenshots and statistics exports are available without an account or subscription.'],

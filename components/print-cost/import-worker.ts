@@ -1,5 +1,8 @@
 import { parseFile } from '../../lib/print-cost/import.ts';
-self.onmessage = (event: MessageEvent<{ buffer: ArrayBuffer; extension: string }>) => {
-  try { self.postMessage({ result: parseFile(event.data.buffer, event.data.extension) }); }
-  catch (error) { self.postMessage({ error: error instanceof Error ? error.message : 'File processing failed.' }); }
+self.onmessage = ({ data }: MessageEvent<{ id: number; buffer: ArrayBuffer; extension: string }>) => {
+  try {
+    self.postMessage({ id: data.id, result: parseFile(data.buffer, data.extension) });
+  } catch (e) {
+    self.postMessage({ id: data.id, error: e instanceof Error ? e.message : 'Unable to read this file.' });
+  }
 };

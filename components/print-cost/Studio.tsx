@@ -1,111 +1,724 @@
 'use client';
-import { useEffect, useState, useMemo } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { defaultInput, calculate, validateInput, bounds, money } from '../../lib/print-cost/engine.ts';
-import { currencies } from '../../lib/print-cost/types.ts';
-import type { CostInput, NumericKey, MaterialRow, Quote, Library, PrinterProfile } from '../../lib/print-cost/types.ts';
-import { materials, printers, examples, exampleInput } from '../../lib/print-cost/presets.ts';
-import { STORAGE_KEY, STORAGE_LIMIT, parseLibrary, emptyLibrary, writeLibrary, printerFromInput } from '../../lib/print-cost/storage.ts';
-import { readTransfer } from '../../lib/print-cost/transfer.ts';
-import type { Transfer } from '../../lib/print-cost/transfer.ts';
-import { costCsv, summary, reportRows, safeFilename, downloadFile } from '../../lib/print-cost/exports.ts';
-import { NumberField, TextField, SelectField, Check, Section } from './Fields.tsx';
+import { Field, NumberInput, issueFor } from './Fields.tsx';
 import Results from './Results.tsx';
-const ImportPanel = dynamic(() => import('./ImportPanel.tsx'), { loading: () => <p>Loading local file importer…</p> });
-const newId = () => globalThis.crypto.randomUUID();
-const initialQuote: Quote = { business: '', customer: '', reference: '', date: '', validUntil: '', notes: '' };
+import {
+  bounds, calculate, defaultInput, money, validateInput,
+  filamentGramsFromMeters, filamentMetersFromGrams,
+} from '../../lib/print-cost/engine.ts';
+import { currencies } from '../../lib/print-cost/types.ts';
+import type { BusinessHeader, CostInput, Currency, Library, MaterialRow, Quote, Technology } from '../../lib/print-cost/types.ts';
+import { materials, resinMaterials, examplePresets } from '../../lib/print-cost/quick-presets.ts';
+import { emptyLibrary, parseLibrary, printerFromInput, STORAGE_KEY, STORAGE_LIMIT, writeLibrary } from '../../lib/print-cost/storage.ts';
+import { readShare, readTransfer } from '../../lib/print-cost/transfer.ts';
+import type { Transfer } from '../../lib/print-cost/transfer.ts';
+
+const ImportPanel = dynamic(() => import('./ImportPanel.tsx'), {
+  ssr: false,
+  loading: () => <p className="pc-hint">Loading local file importer…</p>,
+});
+
+const BusinessSections = dynamic(() => import('./BusinessSections.tsx'), {
+  ssr: false,
+  loading: () => <p className="pc-hint">Loading business pricing controls…</p>,
+});
+
+const emptyQuote = (): Quote => ({
+  business: '',
+  customer: '',
+  reference: '',
+  date: '',
+  validUntil: '',
+  notes: '',
+});
+
+const uid = () => typeof crypto !== 'undefined' && crypto.randomUUID
+  ? crypto.randomUUID()
+  : `id-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+
 export default function Studio() {
-  const [s, setS] = useState<CostInput>(defaultInput), [mode, setMode] = useState<'quick' | 'advanced' | 'import'>('quick'), [importMounted, setImportMounted] = useState(false);
-  const [notice, setNotice] = useState(''), [dirty, setDirty] = useState(false), [library, setLibrary] = useState<Library>(emptyLibrary), [ready, setReady] = useState(false);
-  const [projectId, setProjectId] = useState(''), [printerId, setPrinterId] = useState(''), [printerSearch, setPrinterSearch] = useState('');
-  const [quote, setQuote] = useState<Quote>(initialQuote), [exporting, setExporting] = useState(false), [copyFallback, setCopyFallback] = useState(''), [transfer, setTransfer] = useState<Transfer | null>(null);
-  const issues = useMemo(() => validateInput(s), [s]);
-  const computed = useMemo(() => { try { return { result: calculate(s), error: '' }; } catch (e) { return { result: null, error: e instanceof Error ? e.message : 'Invalid estimate.' }; } }, [s]);
-  const { result, error } = computed, advanced = s.level === 'advanced';
+  const [input, setInput] = useState<CostInput>(() => defaultInput());
+  const [tab, setTab] = useState<'quick' | 'advanced' | 'import'>('quick');
+  const [drafts, setDrafts] = useState<Record<string, string>>({});
+  const [dirty, setDirty] = useState(false);
+  const [status, setStatus] = useState('Showing editable example defaults — enter your own weight, print time and filament price or import a sliced file.');
+  const [library, setLibrary] = useState<Library>(() => emptyLibrary());
+  const [selectedProject, setSelectedProject] = useState('');
+  const [selectedPrinter, setSelectedPrinter] = useState('');
+  const [printerProfileName, setPrinterProfileName] = useState('');
+  const [quote, setQuote] = useState<Quote>(() => emptyQuote());
+  const [transfer, setTransfer] = useState<Transfer | null>(null);
+  const [autoSampleImport, setAutoSampleImport] = useState(false);
+  const [lengthHelperOpen, setLengthHelperOpen] = useState<string | null>(null);
+  const [helperMeters, setHelperMeters] = useState('10');
+  const [helperDiameter, setHelperDiameter] = useState('1.75');
+  const nextRow = useRef(2);
+
   useEffect(() => {
-    try { setLibrary(parseLibrary(localStorage.getItem(STORAGE_KEY))); } catch { setNotice('Saved data could not be read. You can calculate normally; saving a new project will replace unreadable data.'); }
-    try { setTransfer(readTransfer(location.hash)); } catch (e) { setNotice(e instanceof Error ? e.message : 'Invalid transferred estimate.'); }
-    const d = new Date(); setQuote(q => ({ ...q, date: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` })); setReady(true);
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw !== null) {
+        const loaded = parseLibrary(raw);
+        setLibrary(loaded);
+        if (loaded.businessHeader) {
+          setQuote(q => ({
+            ...q,
+            business: q.business || loaded.businessHeader!.business,
+            reference: q.reference || loaded.businessHeader!.referencePrefix,
+            notes: q.notes || loaded.businessHeader!.defaultNotes,
+          }));
+        }
+      }
+    } catch {
+      setStatus('Saved browser history could not be read; starting with a clean session without deleting storage.');
+    }
+
+    const hash = window.location.hash;
+    try {
+      const shared = readShare(hash);
+      if (shared) {
+        setInput(shared);
+        setTab(shared.level);
+        setDirty(true);
+        setStatus('Restored non-PII shared estimate link. All numbers are editable.');
+        window.history.replaceState(null, '', window.location.pathname);
+        return;
+      }
+      const incoming = readTransfer(hash);
+      if (incoming) {
+        setTransfer(incoming);
+        setStatus('Review the transferred estimate below before applying it.');
+      }
+    } catch (e) {
+      setStatus(e instanceof Error ? e.message : 'Incoming link data was invalid and ignored.');
+    }
   }, []);
-  function patch(value: Partial<CostInput>) { setS(current => ({ ...current, ...value })); setDirty(true); }
-  function set<K extends keyof CostInput>(key: K, value: CostInput[K]) { patch({ [key]: value }); }
-  function changeMode(next: typeof mode) { setMode(next); if (next === 'import') { setImportMounted(true); } else set('level', next); }
-  function replace(next: CostInput, message: string, selectedId = '') { if (dirty && !window.confirm('Replace the current unsaved calculation?')) return; setS(next); setMode(next.level); setDirty(false); setNotice(message); setProjectId(selectedId); return true; }
-  function material(index: number, patchRow: Partial<MaterialRow>) { set('materials', s.materials.map((m, i) => i === index ? { ...m, ...patchRow } : m)); }
-  function persist(next: Library, message: string) {
-    setLibrary(next);
-    try { writeLibrary(localStorage, next); setNotice(message); return true; } catch { setNotice('Browser storage is unavailable or full. Changes are available only until you leave this page; export a report to keep a copy.'); return false; }
+
+  const issues = useMemo(() => validateInput(input), [input]);
+  const hasDraftErrors = Object.keys(drafts).length > 0;
+  const result = useMemo(() => {
+    if (hasDraftErrors || issues.length) return null;
+    try { return calculate(input); } catch { return null; }
+  }, [hasDraftErrors, issues, input]);
+
+  function update<K extends keyof CostInput>(key: K, value: CostInput[K]) {
+    setDirty(true);
+    setInput(prev => ({ ...prev, [key]: value }));
   }
+
+  function setDraft(key: string, raw: string, apply: (v: number) => void, min: number, max: number, integer?: boolean) {
+    setDirty(true);
+    const trimmed = raw.trim();
+    const num = Number(trimmed);
+    const ok = Boolean(trimmed) && Number.isFinite(num) && num >= min && num <= max && (!integer || Number.isInteger(num));
+    if (ok) {
+      setDrafts(prev => { if (!(key in prev)) return prev; const next = { ...prev }; delete next[key]; return next; });
+      apply(num);
+    } else {
+      setDrafts(prev => ({ ...prev, [key]: raw }));
+    }
+  }
+
+  function numProps<K extends keyof typeof bounds>(key: K, label: string, extra: Record<string, unknown> = {}) {
+    const [min, max, integer] = bounds[key];
+    return {
+      id: `pc-${key}`,
+      label,
+      value: input[key] as number,
+      drafts,
+      field: key,
+      min,
+      max,
+      integer,
+      error: issueFor(issues, key),
+      onDraft: (field: string, raw: string, _a: (v: number) => void, lo: number, hi: number, isInt?: boolean) =>
+        setDraft(field, raw, v => update(key, (extra.percent ? v / 100 : v) as CostInput[K]), lo, hi, isInt),
+      ...extra,
+    };
+  }
+
+  function switchTechnology(nextTech: Technology) {
+    if (nextTech === input.technology) return;
+    setDirty(true);
+    setInput(prev => ({
+      ...prev,
+      technology: nextTech,
+      watts: nextTech === 'resin' && prev.watts === 150 ? 65 : nextTech === 'fdm' && prev.watts === 65 ? 150 : prev.watts,
+    }));
+    setStatus(nextTech === 'resin'
+      ? 'Switched to Resin (SLA/MSLA/DLP) mode. Your FDM filament values remain saved if you switch back.'
+      : 'Switched to Filament (FDM/FFF) mode. Your resin settings remain saved if you switch back.');
+  }
+
+  function switchTab(next: 'quick' | 'advanced' | 'import') {
+    setTab(next);
+    if (next === 'quick' || next === 'advanced') {
+      setInput(prev => ({ ...prev, level: next }));
+    }
+  }
+
+  function updateMaterial(index: number, patch: Partial<MaterialRow>) {
+    setDirty(true);
+    setInput(prev => ({
+      ...prev,
+      materials: prev.materials.map((m, i) => i === index ? { ...m, ...patch } : m),
+    }));
+  }
+
+  function addMaterial() {
+    if (input.materials.length >= 16) return;
+    const id = `material-${nextRow.current++}`;
+    setDirty(true);
+    setInput(prev => ({
+      ...prev,
+      materials: [...prev.materials, { id, material: 'PLA', color: '', grams: 25, priceKg: 25, density: 1.24, extraGrams: 0 }],
+    }));
+  }
+
+  function removeMaterial(index: number) {
+    if (input.materials.length <= 1) return;
+    const prefix = `materials.${index}.`;
+    setDrafts(prev => Object.fromEntries(Object.entries(prev).filter(([k]) => !k.startsWith(prefix))));
+    setDirty(true);
+    setInput(prev => ({ ...prev, materials: prev.materials.filter((_, i) => i !== index) }));
+  }
+
+  function persist(next: Library, okMessage: string) {
+    try {
+      writeLibrary(window.localStorage, next);
+      setLibrary(next);
+      setStatus(okMessage);
+      return true;
+    } catch {
+      setStatus('Browser storage is unavailable or full; your current calculation stays active in this tab.');
+      return false;
+    }
+  }
+
   function saveProject() {
-    if (!result || !ready) return;
-    if (library.projects.length >= STORAGE_LIMIT) { setNotice('Project limit reached (20). Delete a saved project first.'); return; }
-    const id = newId(), name = s.project.trim() || 'Untitled print';
-    if (persist({ ...library, projects: [...library.projects, { id, name, input: s }] }, 'Calculation saved on this device. Customer details and uploaded files were not saved.')) setDirty(false);
-    setProjectId(id);
+    if (!result) return;
+    if (library.projects.length >= STORAGE_LIMIT) { setStatus(`Limit of ${STORAGE_LIMIT} saved calculations reached.`); return; }
+    const id = uid(), name = input.project.trim().slice(0, 120) || 'Saved print calculation';
+    const next: Library = { ...library, projects: [...library.projects, { id, name, input, savedAt: new Date().toISOString() }] };
+    if (persist(next, `Saved "${name}" locally.`)) setSelectedProject(id);
   }
+  function updateProject() {
+    if (!result || !selectedProject) return;
+    const next: Library = { ...library, projects: library.projects.map(p => p.id === selectedProject ? { ...p, input, savedAt: new Date().toISOString() } : p) };
+    persist(next, 'Updated saved calculation.');
+  }
+  function loadProject() {
+    const found = library.projects.find(p => p.id === selectedProject);
+    if (!found) return;
+    setDrafts({});
+    setInput(found.input);
+    setTab(found.input.level);
+    setDirty(true);
+    setStatus(`Loaded "${found.name}".`);
+  }
+  function renameProject() {
+    const name = input.project.trim().slice(0, 120);
+    if (!selectedProject || !name) return;
+    persist({ ...library, projects: library.projects.map(p => p.id === selectedProject ? { ...p, name, input: { ...p.input, project: name } } : p) }, `Renamed saved calculation to "${name}".`);
+  }
+  function deleteProject() {
+    if (!selectedProject) return;
+    if (persist({ ...library, projects: library.projects.filter(p => p.id !== selectedProject) }, 'Deleted saved calculation.')) setSelectedProject('');
+  }
+  function clearHistory() {
+    if (!library.projects.length || !window.confirm('Remove all saved calculations from this browser?')) return;
+    if (persist({ ...library, projects: [] }, 'Cleared saved calculation history.')) setSelectedProject('');
+  }
+
   function savePrinter() {
     if (!result) return;
-    if (library.printers.length >= STORAGE_LIMIT) { setNotice('Printer limit reached (20). Delete a profile first.'); return; }
-    const profile = printerFromInput(s, newId(), s.printerName);
-    persist({ ...library, printers: [...library.printers, profile] }, 'Printer profile saved on this device.'); setPrinterId(profile.id);
+    if (library.printers.length >= STORAGE_LIMIT) { setStatus(`Limit of ${STORAGE_LIMIT} saved printer profiles reached.`); return; }
+    const id = uid(), name = (printerProfileName || input.printerName).trim().slice(0, 120) || 'Custom printer';
+    const profile = printerFromInput(input, id, name);
+    if (persist({ ...library, printers: [...library.printers, profile] }, `Saved printer profile "${name}".`)) setSelectedPrinter(id);
   }
-  function loadPrinter(profile: PrinterProfile) { const { id: _id, name, ...fields } = profile; patch({ ...fields, printerName: name }); setNotice('Printer settings loaded. Currency amounts keep their entered denomination; review them if the currency changed.'); }
-  const num = (key: NumericKey, label: string, hint?: string, percent = false) => <NumberField key={key} label={label} value={s[key]} onChange={n => set(key, n)} min={bounds[key][0]} max={bounds[key][1]} integer={bounds[key][2]} percent={percent} error={issues.find(i => i.field === key)?.message} hint={hint}/>;
-  const m = (n: number) => money(n, s.currency);
-  async function exportPdf(customer: boolean) {
-    if (!result) return;
-    if (quote.date && quote.validUntil && quote.validUntil < quote.date) { setNotice('Valid-until date must be on or after the quotation date.'); return; }
-    setExporting(true);
-    try { const { reportPdf } = await import('../../lib/print-cost/pdf.ts'); const blob = await reportPdf(reportRows(s, quote, customer)); downloadFile(blob, safeFilename(s.project, customer ? '-quotation.pdf' : '-internal.pdf')); setNotice(customer ? 'Customer quotation downloaded. Internal cost and profit figures are excluded.' : 'Internal cost report downloaded.'); }
-    catch (e) { setNotice(e instanceof Error ? e.message : 'PDF export failed.'); } finally { setExporting(false); }
+  function updatePrinter() {
+    if (!result || !selectedPrinter) return;
+    const found = library.printers.find(p => p.id === selectedPrinter);
+    if (!found) return;
+    const updated = printerFromInput(input, found.id, found.name);
+    persist({ ...library, printers: library.printers.map(p => p.id === found.id ? updated : p) }, `Updated printer profile "${found.name}".`);
   }
-  async function copy() { try { await navigator.clipboard.writeText(summary(s)); setCopyFallback(''); setNotice('Calculation summary copied.'); } catch { setCopyFallback(summary(s)); setNotice('Clipboard access was unavailable. Select and copy the summary below.'); } }
+  function loadPrinter() {
+    const p = library.printers.find(x => x.id === selectedPrinter);
+    if (!p) return;
+    setDrafts({});
+    setDirty(true);
+    setInput(prev => ({
+      ...prev,
+      printerName: p.name,
+      watts: p.watts,
+      purchase: p.purchase,
+      residual: p.residual,
+      lifetime: p.lifetime,
+      maintenanceHour: p.maintenanceHour,
+      replacementHour: p.replacementHour,
+      machineHour: p.machineHour,
+      machineMode: p.machineMode,
+    }));
+    setStatus(`Loaded printer profile "${p.name}".`);
+  }
+  function renamePrinter() {
+    const name = printerProfileName.trim().slice(0, 120);
+    if (!selectedPrinter || !name) return;
+    persist({ ...library, printers: library.printers.map(p => p.id === selectedPrinter ? { ...p, name } : p) }, `Renamed printer profile to "${name}".`);
+  }
+  function deletePrinter() {
+    if (!selectedPrinter) return;
+    if (persist({ ...library, printers: library.printers.filter(p => p.id !== selectedPrinter) }, 'Deleted printer profile.')) setSelectedPrinter('');
+  }
+
+  function saveBusinessHeader(header: BusinessHeader) {
+    if (!header.business && !header.referencePrefix && !header.defaultNotes) {
+      setStatus('Enter a business name, reference prefix, or default terms before saving.');
+      return;
+    }
+    persist({ ...library, businessHeader: header }, 'Saved business header locally (never includes customer details).');
+  }
+
+  function clearBusinessHeader() {
+    const next: Library = { version: 1, projects: library.projects, printers: library.printers };
+    persist(next, 'Cleared saved business header.');
+  }
+
+  function applyExample(presetIndex: number) {
+    const preset = examplePresets[presetIndex];
+    if (!preset) return;
+    if (dirty && !window.confirm(`Load the "${preset.label}" example and replace your current inputs?`)) return;
+    const next = preset.build();
+    setDrafts({});
+    setInput(next);
+    setTab(next.level);
+    setDirty(false);
+    setStatus(`Loaded example: ${preset.label} (${preset.summary}).`);
+  }
+
+  function resetDefaults() {
+    setDrafts({});
+    setInput(defaultInput());
+    setTab('quick');
+    setDirty(false);
+    setTransfer(null);
+    setStatus('Reset to starter example defaults.');
+  }
+
   function applyTransfer() {
     if (!transfer) return;
-    const next: Partial<CostInput> = {};
-    if (transfer.grams !== undefined) next.materials = [{ ...s.materials[0], grams: transfer.grams, density: transfer.density ?? s.materials[0].density, extraGrams: 0 }, ...s.materials.slice(1)];
-    if (transfer.hours !== undefined) { next.hours = Math.floor(transfer.hours); next.minutes = (transfer.hours % 1) * 60; }
-    if (transfer.source === 'gcode-viewer') { next.materialScope = 'job'; next.durationScope = 'job'; next.level = 'advanced'; setMode('advanced'); } else next.materialScope = 'item';
-    patch(next); setTransfer(null); setNotice('Transferred estimate applied. Review the assumptions and edit any value before quoting.');
+    const patch: Partial<CostInput> = {};
+    if (transfer.grams !== undefined) {
+      patch.materials = input.materials.map((m, i) => i ? m : {
+        ...m,
+        grams: Math.round(transfer.grams! * 1000) / 1000,
+        density: transfer.density ?? m.density,
+      });
+      patch.materialScope = 'item';
+    }
+    if (transfer.hours !== undefined) {
+      patch.hours = Math.floor(transfer.hours);
+      patch.minutes = Math.round(((transfer.hours % 1) * 60) * 100) / 100;
+      patch.durationScope = 'job';
+    }
+    setDrafts({});
+    setDirty(true);
+    setInput(prev => ({ ...prev, ...patch }));
+    setTransfer(null);
+    window.history.replaceState(null, '', window.location.pathname);
+    setStatus(`Applied reviewed estimate from ${transfer.source === 'stl-volume' ? 'STL Volume Calculator' : 'G-code Viewer'}.`);
   }
-  return <div className="pc-studio">
-    <div className="pc-modebar"><div className="pc-modes" role="group" aria-label="Calculator mode">{([['quick', 'Quick Estimate'], ['advanced', 'Advanced Pricing'], ['import', 'Import Print File']] as const).map(([key, label]) => <button key={key} aria-pressed={mode === key} onClick={() => changeMode(key)}>{label}</button>)}</div><span>Local &amp; private</span></div>
-    <p className="pc-notice" role="status">{notice || 'Start with your slicer’s weight and duration, or try an illustrative example.'}</p>
-    {transfer && <div className="pc-transfer"><h2>Review estimate from {transfer.source === 'stl-volume' ? 'STL Volume Calculator' : 'G-code Viewer'}</h2><p>{transfer.grams !== undefined && `${transfer.grams.toFixed(3)} g. `}{transfer.hours !== undefined && `${transfer.hours.toFixed(3)} hours. `}{transfer.volume !== undefined && `${transfer.volume.toFixed(3)} cm³. `}{transfer.source === 'stl-volume' ? 'This is estimated solid weight, not sliced material usage.' : 'Weight may be derived from interpreted extrusion, diameter and density. Duration is slicer-reported only; unsupported movements are not estimated here.'}</p><div className="pc-actions"><button onClick={applyTransfer}>Apply reviewed estimate</button><button onClick={() => setTransfer(null)}>Dismiss estimate</button></div></div>}
-    <div className="pc-mobile-summary">{result ? <><span>{m(result.unitCost)} / item</span><a href="#pc-results">View breakdown ↓</a></> : <span>Complete the highlighted inputs</span>}</div>
-    <div className="pc-layout"><div className="pc-inputs">
-      <div className="pc-basics"><div className="pc-grid"><TextField label="Project name" value={s.project} onChange={v => set('project', v)}/><SelectField label="Currency" value={s.currency} onChange={v => set('currency', v as CostInput['currency'])}>{currencies.map(c => <option key={c}>{c}</option>)}</SelectField></div><p className="pc-hint">Changing currency changes the denomination and formatting of your entered amounts. It does not convert exchange rates.</p></div>
-      {importMounted && <div hidden={mode !== 'import'}><ImportPanel input={s} onApply={(value, message) => { patch({ ...value, level: 'advanced' }); setMode('advanced'); setNotice(message); }}/></div>}
-      {mode === 'import' && <p className="pc-callout">Current results use {advanced ? 'advanced' : 'quick'} costing. Applying a file opens Advanced Pricing so you can review item and job scopes.</p>}
-      <section className="pc-materials" aria-labelledby="pc-material-title"><div className="pc-section-heading"><h2 id="pc-material-title">Material &amp; filament</h2><span>{s.materials.length} / 16 rows</span></div>
-        {s.materials.map((row, i) => { const preset = materials.find(p => p.name === row.material); return <fieldset className="pc-material" key={row.id}><legend>Material {i + 1}</legend><div className="pc-grid">
-          <SelectField label={`Material ${i + 1} type`} value={preset?.name || 'Custom filament'} onChange={v => { const p = materials.find(p => p.name === v)!; material(i, { material: p.name, density: p.density }); }}>{materials.map(p => <option key={p.name}>{p.name}</option>)}</SelectField>
-          <TextField label={`Material ${i + 1} color (optional)`} value={row.color} onChange={v => material(i, { color: v })}/>
-          <NumberField label={`Filament weight ${i + 1} (g / ${advanced ? s.materialScope : 'item'})`} value={row.grams} onChange={v => material(i, { grams: v })} error={issues.find(e => e.field === `materials.${i}.grams`)?.message}/>
-          <NumberField label={`Filament price ${i + 1} (${s.currency} / kg)`} value={row.priceKg} onChange={v => material(i, { priceKg: v })} error={issues.find(e => e.field === `materials.${i}.priceKg`)?.message}/>
-        </div><details className="pc-material-options"><summary>Density{advanced ? ' & additional material' : ''}</summary><div className="pc-grid"><NumberField label={`Density ${i + 1} (g/cm³)`} min={.01} max={30} value={row.density} onChange={v => material(i, { density: v })} error={issues.find(e => e.field === `materials.${i}.density`)?.message}/>{advanced && <NumberField label={`Additional supports / purge ${i + 1} (g / ${s.materialScope})`} value={row.extraGrams} onChange={v => material(i, { extraGrams: v })} error={issues.find(e => e.field === `materials.${i}.extraGrams`)?.message}/>}</div><p className="pc-hint">{preset?.note} Densities are approximate. {preset?.source && <a href={preset.source} target="_blank" rel="noreferrer">Density reference</a>} Density does not change a weight already entered in grams. Add supports or purge only if your weight excludes them.</p></details>
-          <div className="pc-material-footer"><span>{Number.isFinite(row.grams) && Number.isFinite(row.priceKg) ? m((row.grams + (advanced ? row.extraGrams || 0 : 0)) * row.priceKg / 1000) : '—'} / {advanced ? s.materialScope : 'item'} before waste</span>{s.materials.length > 1 && <button onClick={() => set('materials', s.materials.filter((_, index) => i !== index))} aria-label={`Remove material ${i + 1}`}>Remove</button>}</div>
-        </fieldset>; })}
-        <button disabled={s.materials.length >= 16} onClick={() => set('materials', [...s.materials, { id: newId(), material: 'PLA', color: '', grams: 0, priceKg: s.materials[0].priceKg, density: 1.24, extraGrams: 0 }])}>+ Add material</button><p className="pc-hint">The starting 25 per kg is illustrative, not a current market price. Enter your own spool price.</p>
-      </section>
-      <section className="pc-time" aria-labelledby="pc-time-title"><h2 id="pc-time-title">Print time &amp; electricity</h2><div className="pc-grid">{num('hours', `Print duration (hours / ${advanced ? s.durationScope : 'job'})`)}{num('minutes', 'Additional minutes')}{num('watts', 'Average printer power (W)')}{num('electricityRate', `Electricity price (${s.currency} / kWh)`)}</div><p className="pc-hint">Use average power while printing, not the maximum supply rating. Watts measure power; kWh measures energy over time. A zero electricity rate is allowed.</p>
-        <Section title="Printer presets & saved profiles"><TextField label="Search printer presets" type="search" value={printerSearch} onChange={setPrinterSearch}/><div className="pc-preset-list">{printers.filter(p => p.name.toLowerCase().includes(printerSearch.toLowerCase())).map(p => <button key={p.name} onClick={() => { patch({ printerName: p.name, ...(p.watts !== null ? { watts: p.watts } : {}) }); setNotice(p.note); }}>{p.name}{p.watts !== null ? ` · ${p.watts} W` : ''}</button>)}</div>{printers.find(p => p.name === s.printerName)?.source && <p className="pc-hint"><a href={printers.find(p => p.name === s.printerName)!.source} target="_blank" rel="noreferrer">Manufacturer consumption reference</a>. Consumption varies with material, temperatures and ambient conditions.</p>}<TextField label="Printer profile name" value={s.printerName} onChange={v => set('printerName', v)}/><button disabled={!result || !ready} onClick={savePrinter}>Save printer profile</button>
-          <SelectField label="Saved printer profiles" value={printerId} onChange={setPrinterId}><option value="">Choose a saved printer</option>{library.printers.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</SelectField><div className="pc-actions"><button disabled={!printerId} onClick={() => { const p = library.printers.find(p => p.id === printerId); if (p) loadPrinter(p); }}>Load printer</button><button disabled={!printerId || !result} onClick={() => persist({ ...library, printers: library.printers.map(p => p.id === printerId ? printerFromInput(s, p.id, s.printerName) : p) }, 'Saved printer settings updated.')}>Update printer settings</button><button disabled={!printerId} onClick={() => persist({ ...library, printers: library.printers.map(p => p.id === printerId ? { ...p, name: s.printerName.trim() || 'Custom printer' } : p) }, 'Printer renamed using the profile name field.')}>Rename printer</button><button disabled={!printerId} onClick={() => { persist({ ...library, printers: library.printers.filter(p => p.id !== printerId) }, 'Printer profile deleted.'); setPrinterId(''); }}>Delete printer</button></div>
-        </Section>
-      </section>
-      <section className="pc-batch" aria-labelledby="pc-batch-title"><h2 id="pc-batch-title">Quantity &amp; batch</h2><div className="pc-grid">{num('quantity', 'Number of items')}{advanced && num('itemsPerJob', 'Items per print job / plate')}</div>{advanced ? <><div className="pc-grid"><SelectField label="Material weight scope" value={s.materialScope} onChange={v => set('materialScope', v as CostInput['materialScope'])}><option value="item">Per item</option><option value="job">Per full print job / plate</option></SelectField><SelectField label="Print duration scope" value={s.durationScope} onChange={v => set('durationScope', v as CostInput['durationScope'])}><option value="job">Per print job / plate</option><option value="batch">Entire batch duration</option></SelectField></div>{s.materialScope === 'job' && <Check label="Use full-plate material for the partially filled final job" checked={s.fullLastMaterial} onChange={v => set('fullLastMaterial', v)}/>}<p className="pc-hint">{s.materialScope === 'job' && !s.fullLastMaterial ? 'Final-plate material scales with the item count; fixed purge or supports may not scale this way. ' : ''}Job duration stays unchanged for the last plate unless you override it below. A batch is treated as one sales order.</p>{s.durationScope === 'job' && num('lastJobMinutes', 'Partially filled final job duration (minutes)', '0 uses the full job duration. Applies only to a partially filled plate.')}</> : <p className="pc-hint">Quick mode assumes one item per print job, with the same weight and time for every item. Use Advanced Pricing for shared plates and batch expenses.</p>}</section>
-      {advanced && <div className="pc-advanced">
-        <Section title="Printer ownership costs"><SelectField label="Machine costing method" value={s.machineMode} onChange={v => set('machineMode', v as CostInput['machineMode'])}><option value="depreciation">Depreciation + maintenance</option><option value="manual">Inclusive manual hourly rate</option></SelectField>{s.machineMode === 'manual' ? <>{num('machineHour', `Inclusive machine rate (${s.currency} / h)`)}<p className="pc-hint">Replaces all depreciation, maintenance and replacement allowances below. Electricity is separate.</p></> : <div className="pc-grid">{num('purchase', `Printer purchase price (${s.currency})`)}{num('residual', `Residual value (${s.currency})`)}{num('lifetime', 'Useful printing life (hours)')}{num('maintenanceHour', `Maintenance allowance (${s.currency} / h)`)}{num('replacementHour', `Replacement parts allowance (${s.currency} / h)`, 'Do not include replacement parts already covered by maintenance.')}</div>}</Section>
-        <Section title="Labor & post-processing"><p className="pc-hint">Count active work: support removal, sanding, painting, assembly, inspection and packing per item; setup and slicing per job; one-time design per batch. Unattended printing is not labor.</p><div className="pc-grid">{num('laborRate', `Active labor rate (${s.currency} / h)`)}{num('laborItemMinutes', 'Active labor per item (minutes)')}{num('laborJobMinutes', 'Setup / slicing per job (minutes)')}{num('laborBatchMinutes', 'Shared design / batch labor (minutes)')}{num('postProcessItem', `Post-processing expenses (${s.currency} / item)`, 'Supplies or outside services; exclude labor already entered.')}</div></Section>
-        <Section title="Waste & failed prints"><div className="pc-grid">{num('wasteRate', 'Additional material waste (%)', 'Added to nominal material plus explicit supports/purge. Use 0 if all waste is already included.', true)}{num('failureRate', 'Expected failed attempts (%)', 'Full selected cost per failed attempt. An expected average, not a prediction.', true)}</div><p>Repeat after failure:</p><div className="pc-check-grid">{(['repeatMaterial', 'repeatElectricity', 'repeatMachine', 'repeatLabor'] as const).map((key, i) => <Check key={key} label={['Material + waste', 'Electricity', 'Machine time', 'Per-item + per-job active labor'][i]} checked={s[key]} onChange={v => set(key, v)}/>)}</div><p className="pc-hint">Repeatable cost ÷ (1 − failure rate). Shared design, packaging, shipping and other expenses are never repeated automatically.</p></Section>
-        <Section title="Additional expenses"><div className="pc-grid">{num('consumablesItem', `Consumables (${s.currency} / item)`)}{num('otherItem', `Other production expenses (${s.currency} / item)`)}{num('packagingItem', `Packaging (${s.currency} / item)`)}{num('shippingBatch', `Seller-paid shipping (${s.currency} / order)`)}{num('sharedBatch', `Shared setup / other costs (${s.currency} / batch)`)}</div><p className="pc-hint">Packaging and shipping are selling expenses. All selling prices include them; the quotation does not add shipping a second time.</p></Section>
-        <Section title="Selling price & profitability" open><SelectField label="Pricing method" value={s.pricing} onChange={v => set('pricing', v as CostInput['pricing'])}><option value="markup">Markup on costs before fees</option><option value="margin">Target net profit margin</option><option value="fixed">Fixed selling price</option></SelectField><div className="pc-grid">{s.pricing === 'markup' && num('markupRate', 'Markup on cost (%)', 'Price = production + selling expenses, multiplied by (1 + markup). Fees reduce the resulting profit.', true)}{s.pricing === 'margin' && num('marginRate', 'Target net profit margin (%)', 'Price solves for the chosen margin after the entered selling fees.', true)}{s.pricing === 'fixed' && num('fixedPrice', `Selling price (${s.currency} / item)`)}{num('marketplaceRate', 'Marketplace fee (%)', undefined, true)}{num('paymentRate', 'Payment processing fee (%)', undefined, true)}{num('transactionBatch', `Fixed transaction fees (${s.currency} / order)`)}{num('paymentBatch', `Fixed payment fee (${s.currency} / order)`)}</div><p className="pc-hint">Percentage fees apply to pre-tax item revenue. Fixed fees apply once to this batch order. Enter the combined actual fees for your order; marketplace rules can differ.</p><details><summary>Optional sales tax</summary>{num('taxRate', 'Sales tax rate (%)', 'No location lookup. Collected tax is separate from business profit.', true)}{s.pricing === 'fixed' && <Check label="Entered fixed selling price already includes tax" checked={s.fixedTaxInclusive} onChange={v => set('fixedTaxInclusive', v)}/>}<p className="pc-hint">Markup and margin prices are before tax. Tax is added to the quotation total. This is an arithmetic estimate, not tax-compliance advice.</p></details></Section>
-      </div>}
-      <Section title="Illustrative examples"><p className="pc-hint">These are invented planning scenarios, not measurements or market prices. Loading one replaces the current calculation after a warning if it has unsaved changes.</p><div className="pc-examples">{examples.map((name, i) => <button key={name} onClick={() => replace(exampleInput(i), 'Illustrative example loaded. Replace its assumptions with your own measurements.')}>{name}</button>)}</div></Section>
-      <Section title="Save & manage local projects"><p className="pc-hint">Up to 20 named calculations and 20 printer profiles on this browser. No files or customer quotation details are saved. Clearing browser data removes this history.</p><button disabled={!result || !ready} onClick={saveProject}>Save calculation</button><SelectField label="Saved calculations" value={projectId} onChange={setProjectId}><option value="">Choose a saved calculation</option>{library.projects.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</SelectField><div className="pc-actions"><button disabled={!projectId} onClick={() => { const p = library.projects.find(p => p.id === projectId); if (p) replace(p.input, 'Saved calculation loaded.', p.id); }}>Load calculation</button><button disabled={!projectId || !result} onClick={() => { if (persist({ ...library, projects: library.projects.map(p => p.id === projectId ? { ...p, name: s.project.trim() || 'Untitled print', input: s } : p) }, 'Saved calculation updated.')) setDirty(false); }}>Update saved calculation</button><button disabled={!projectId} onClick={() => persist({ ...library, projects: library.projects.map(p => p.id === projectId ? { ...p, name: s.project.trim() || 'Untitled print', input: { ...p.input, project: s.project } } : p) }, 'Saved calculation renamed using the Project name field.')}>Rename calculation</button><button disabled={!projectId} onClick={() => { persist({ ...library, projects: library.projects.filter(p => p.id !== projectId) }, 'Saved calculation deleted.'); setProjectId(''); }}>Delete calculation</button><button disabled={!library.projects.length} onClick={() => { if (window.confirm('Permanently clear all saved calculations on this browser? Printer profiles will remain.')) { persist({ ...library, projects: [] }, 'Calculation history cleared.'); setProjectId(''); } }}>Clear calculation history</button></div></Section>
-      <div className="pc-reset"><button onClick={() => { if (replace(defaultInput(), 'Calculator defaults restored. Saved projects and profiles remain available.')) { setImportMounted(false); setCopyFallback(''); setTransfer(null); setQuote(q => ({ ...initialQuote, date: q.date })); } }}>Reset defaults</button><span>{dirty ? 'Unsaved changes' : 'Ready'}</span></div>
-    </div><aside className="pc-sidebar"><Results input={s} result={result} error={error}/><section className="pc-export" aria-labelledby="pc-export-title"><h2 id="pc-export-title">Keep your estimate</h2><div className="pc-actions"><button disabled={!result} onClick={() => void copy()}>Copy results</button><button disabled={!result} onClick={() => { downloadFile(new Blob([costCsv(s)], { type: 'text/csv;charset=utf-8' }), safeFilename(s.project, '-cost.csv')); setNotice('CSV downloaded with input assumptions and calculated values.'); }}>Download CSV</button><button disabled={!result || exporting} onClick={() => void exportPdf(false)}>Internal cost PDF</button></div>{copyFallback && <label className="pc-field">Copyable summary<textarea readOnly rows={8} value={copyFallback} onFocus={e => e.target.select()}/></label>}
-      <details className="pc-quotation"><summary>Customer quotation</summary><p className="pc-hint">Customer PDFs exclude internal cost and profit. Details below stay in this session and are not saved to local history.</p><div className="pc-grid">{(['business', 'customer', 'reference', 'date', 'validUntil'] as const).map((key, i) => <TextField key={key} label={['Business name', 'Customer name', 'Quotation reference', 'Quotation date', 'Valid-until date'][i]} value={quote[key]} type={key === 'date' || key === 'validUntil' ? 'date' : 'text'} onChange={v => setQuote(q => ({ ...q, [key]: v }))}/>)}</div><label className="pc-field">Quotation notes<textarea maxLength={10000} rows={4} value={quote.notes} onChange={e => setQuote(q => ({ ...q, notes: e.target.value }))}/></label>{!advanced && <p className="pc-hint">Choose Advanced Pricing and configure a selling price before exporting a quotation.</p>}<button className="pc-primary" disabled={!result || exporting || !advanced} onClick={() => void exportPdf(true)}>{exporting ? 'Preparing PDF…' : 'Download quotation PDF'}</button><p className="pc-hint">Quotation totals multiply the displayed, currency-rounded unit price by quantity, then add rounded tax (or separate included tax for inclusive fixed prices). This can slightly change the analytical target margin. Shipping is included in item prices. PDF pages preserve Unicode visually; text is rasterized and not selectable. Copy or CSV provides a text alternative.</p></details>
-    </section></aside></div>
-  </div>;
+
+  const hasSavedAdvancedValues = input.level === 'quick' && (
+    input.purchase > 0 || input.machineHour > 0 || input.laborItemMinutes > 0 || input.laborJobMinutes > 0 ||
+    input.failureRate > 0 || input.marketplaceRate > 0 || input.paymentRate > 0 || input.packagingItem > 0
+  );
+
+  return (
+    <div className="pc-studio">
+      {/* Top control strip: Technology switcher + Workflow tabs */}
+      <div className="pc-topbar">
+        <div className="pc-tech-switch" role="group" aria-label="3D printing process">
+          <button
+            type="button"
+            aria-pressed={input.technology === 'fdm'}
+            onClick={() => switchTechnology('fdm')}
+          >
+            Filament (FDM / FFF)
+          </button>
+          <button
+            type="button"
+            aria-pressed={input.technology === 'resin'}
+            onClick={() => switchTechnology('resin')}
+          >
+            Resin (SLA / MSLA)
+          </button>
+        </div>
+
+        <div className="pc-modes" role="group" aria-label="Calculator workflow">
+          <button type="button" aria-pressed={tab === 'quick'} onClick={() => switchTab('quick')}>
+            Quick Estimate
+          </button>
+          <button type="button" aria-pressed={tab === 'advanced'} onClick={() => switchTab('advanced')}>
+            Business Pricing
+          </button>
+          <button type="button" aria-pressed={tab === 'import'} onClick={() => switchTab('import')}>
+            Import Print File
+          </button>
+        </div>
+      </div>
+
+      {/* Onboarding examples & defaults indicator */}
+      <div className="pc-onboarding">
+        <span className={`pc-state-pill${dirty ? ' is-custom' : ''}`}>
+          {dirty ? 'Your custom values' : 'Example defaults'}
+        </span>
+        <div className="pc-examples" role="group" aria-label="One-click illustrative examples">
+          {examplePresets.map((ex, i) => (
+            <button key={ex.id} type="button" className="pc-chip" title={ex.summary} onClick={() => applyExample(i)}>
+              {ex.label}
+            </button>
+          ))}
+          <button
+            type="button"
+            className="pc-chip"
+            onClick={() => { setTab('import'); setAutoSampleImport(true); }}
+          >
+            Import sample file
+          </button>
+        </div>
+      </div>
+
+      <p className="pc-notice" role="status" aria-live="polite">{status}</p>
+
+      {transfer && (
+        <section className="pc-transfer" aria-label="Transferred estimate">
+          <h2>Review transferred estimate ({transfer.source === 'stl-volume' ? 'STL Volume Calculator' : 'G-code Viewer'})</h2>
+          <p className="pc-hint">
+            {transfer.grams !== undefined && `Estimated solid weight: ${transfer.grams.toFixed(3)} g. `}
+            {transfer.hours !== undefined && `Reported print time: ${transfer.hours.toFixed(3)} hours. `}
+            Review before applying — STL solid weight assumes 100% solid material.
+          </p>
+          <div className="pc-actions">
+            <button type="button" className="pc-primary" onClick={applyTransfer}>Apply reviewed estimate</button>
+            <button type="button" onClick={() => { setTransfer(null); window.history.replaceState(null, '', window.location.pathname); }}>Dismiss</button>
+          </div>
+        </section>
+      )}
+
+      {tab === 'import' && (
+        <ImportPanel
+          input={input}
+          autoSample={autoSampleImport}
+          onAutoSampleConsumed={() => setAutoSampleImport(false)}
+          onStatus={setStatus}
+          onApply={(patch, msg) => {
+            setDrafts({});
+            setDirty(true);
+            setInput(prev => ({ ...prev, ...patch }));
+            setTab(input.level);
+            setStatus(msg);
+          }}
+        />
+      )}
+
+      <div className="pc-layout">
+        <div className="pc-inputs">
+          <section className="pc-basics" aria-label="Core print inputs">
+            <div className="pc-section-heading">
+              <h2>{input.technology === 'resin' ? 'Resin print details' : 'Print & filament details'}</h2>
+              <span>Currency symbol only — no FX conversion</span>
+            </div>
+
+            <div className="pc-grid">
+              <Field id="pc-project" label="Project name">
+                <input
+                  id="pc-project"
+                  maxLength={120}
+                  value={input.project}
+                  onChange={e => update('project', e.target.value)}
+                />
+              </Field>
+              <Field id="pc-currency" label="Display currency">
+                <select
+                  id="pc-currency"
+                  value={input.currency}
+                  onChange={e => update('currency', e.target.value as Currency)}
+                >
+                  {currencies.map(c => <option key={c} value={c}>{c}</option>)}
+                </select>
+              </Field>
+            </div>
+
+            {input.technology === 'fdm' ? (
+              <div className="pc-materials-wrap">
+                {input.materials.map((m, i) => {
+                  const scopeLabel = input.level === 'quick' ? 'item' : input.materialScope;
+                  const gKey = `materials.${i}.grams`;
+                  const pKey = `materials.${i}.priceKg`;
+                  const dKey = `materials.${i}.density`;
+                  const eKey = `materials.${i}.extraGrams`;
+                  const matRef = materials.find(x => x.name === m.material);
+                  const metersEst = filamentMetersFromGrams(m.grams, Number(helperDiameter) || 1.75, m.density);
+                  return (
+                    <fieldset key={m.id} className="pc-material">
+                      <legend>
+                        {input.materials.length > 1 ? `Material ${i + 1}` : 'Filament spool'}
+                      </legend>
+                      <div className="pc-grid">
+                        <Field id={`pc-mat-type-${i}`} label={`Material ${i + 1} type`} hint={matRef?.note}>
+                          <select
+                            id={`pc-mat-type-${i}`}
+                            value={m.material}
+                            onChange={e => {
+                              const nextName = e.target.value;
+                              const ref = materials.find(x => x.name === nextName);
+                              updateMaterial(i, { material: nextName, ...(ref ? { density: ref.density } : {}) });
+                            }}
+                          >
+                            {materials.map(x => <option key={x.name} value={x.name}>{x.name}</option>)}
+                            {!materials.some(x => x.name === m.material) && <option value={m.material}>{m.material}</option>}
+                          </select>
+                        </Field>
+                        <NumberInput
+                          id={`pc-mat-grams-${i}`}
+                          label={`Filament weight ${i + 1}`}
+                          unit={`g / ${scopeLabel}`}
+                          value={m.grams}
+                          drafts={drafts}
+                          field={gKey}
+                          min={0}
+                          max={1e6}
+                          error={issueFor(issues, gKey)}
+                          onDraft={(f, raw, _a, lo, hi) => setDraft(f, raw, v => updateMaterial(i, { grams: v }), lo, hi)}
+                          hint={`≈ ${metersEst.toFixed(1)} m at ${helperDiameter} mm · ${m.density} g/cm³`}
+                        />
+                        <NumberInput
+                          id={`pc-mat-price-${i}`}
+                          label={`Spool price ${i + 1}`}
+                          unit={`${input.currency} / kg`}
+                          value={m.priceKg}
+                          drafts={drafts}
+                          field={pKey}
+                          min={0}
+                          max={1e6}
+                          error={issueFor(issues, pKey)}
+                          onDraft={(f, raw, _a, lo, hi) => setDraft(f, raw, v => updateMaterial(i, { priceKg: v }), lo, hi)}
+                        />
+                        {input.level === 'advanced' ? (
+                          <NumberInput
+                            id={`pc-mat-extra-${i}`}
+                            label={`Supports & purge tower ${i + 1}`}
+                            unit={`g / ${scopeLabel}`}
+                            value={m.extraGrams}
+                            drafts={drafts}
+                            field={eKey}
+                            min={0}
+                            max={1e6}
+                            error={issueFor(issues, eKey)}
+                            onDraft={(f, raw, _a, lo, hi) => setDraft(f, raw, v => updateMaterial(i, { extraGrams: v }), lo, hi)}
+                            hint="AMS/MMU flush, prime tower or sacrificial supports."
+                          />
+                        ) : (
+                          <Field id={`pc-mat-color-${i}`} label="Color / brand (optional)">
+                            <input
+                              id={`pc-mat-color-${i}`}
+                              maxLength={120}
+                              placeholder="e.g. Matte Black"
+                              value={m.color}
+                              onChange={e => updateMaterial(i, { color: e.target.value })}
+                            />
+                          </Field>
+                        )}
+                      </div>
+
+                      <div className="pc-material-footer">
+                        <div className="pc-inline-tools">
+                          <button
+                            type="button"
+                            className="pc-link-btn"
+                            onClick={() => setLengthHelperOpen(lengthHelperOpen === m.id ? null : m.id)}
+                          >
+                            {lengthHelperOpen === m.id ? 'Hide length ↔ weight helper' : 'Convert meters → grams'}
+                          </button>
+                          {input.level === 'advanced' && (
+                            <label className="pc-mini-density">
+                              Density:
+                              <input
+                                aria-label={`Density ${i + 1} (g/cm³)`}
+                                type="number"
+                                step="0.01"
+                                min={0.01}
+                                max={30}
+                                value={drafts[dKey] ?? String(m.density)}
+                                onChange={e => setDraft(dKey, e.target.value, v => updateMaterial(i, { density: v }), 0.01, 30)}
+                              />
+                              g/cm³
+                            </label>
+                          )}
+                        </div>
+                        {input.materials.length > 1 && (
+                          <button type="button" onClick={() => removeMaterial(i)}>Remove material {i + 1}</button>
+                        )}
+                      </div>
+
+                      {lengthHelperOpen === m.id && (
+                        <div className="pc-length-helper">
+                          <div className="pc-grid">
+                            <Field id={`pc-len-m-${i}`} label="Filament length" unit="meters">
+                              <input id={`pc-len-m-${i}`} type="number" step="any" min={0} max={100000} value={helperMeters} onChange={e => setHelperMeters(e.target.value)} />
+                            </Field>
+                            <Field id={`pc-len-dia-${i}`} label="Diameter" unit="mm">
+                              <select id={`pc-len-dia-${i}`} value={helperDiameter} onChange={e => setHelperDiameter(e.target.value)}>
+                                <option value="1.75">1.75 mm</option>
+                                <option value="2.85">2.85 mm</option>
+                              </select>
+                            </Field>
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              const meters = Number(helperMeters);
+                              const dia = Number(helperDiameter);
+                              if (!Number.isFinite(meters) || meters < 0) return;
+                              const g = Math.round(filamentGramsFromMeters(meters, dia, m.density) * 100) / 100;
+                              updateMaterial(i, { grams: g });
+                              setLengthHelperOpen(null);
+                              setStatus(`Converted ${meters} m (${dia} mm, ${m.density} g/cm³) → ${g} g.`);
+                            }}
+                          >
+                            Apply {Number.isFinite(Number(helperMeters)) && Number(helperMeters) >= 0
+                              ? `${filamentGramsFromMeters(Number(helperMeters), Number(helperDiameter) || 1.75, m.density).toFixed(2)} g`
+                              : 'converted weight'}
+                          </button>
+                        </div>
+                      )}
+                    </fieldset>
+                  );
+                })}
+                {input.materials.length < 16 && (
+                  <button type="button" onClick={addMaterial}>+ Add another filament / color</button>
+                )}
+              </div>
+            ) : (
+              <fieldset className="pc-material">
+                <legend>Photopolymer resin</legend>
+                <div className="pc-grid">
+                  <Field id="pc-resin-type" label="Resin type">
+                    <select
+                      id="pc-resin-type"
+                      value={input.resinName}
+                      onChange={e => {
+                        const chosen = resinMaterials.find(r => r.name === e.target.value);
+                        update('resinName', e.target.value);
+                        if (chosen) {
+                          update('resinDensity', chosen.density);
+                          update('resinBottlePrice', chosen.bottlePrice);
+                          update('resinBottleMl', chosen.bottleMl);
+                        }
+                      }}
+                    >
+                      {resinMaterials.map(r => <option key={r.name} value={r.name}>{r.name}</option>)}
+                      {!resinMaterials.some(r => r.name === input.resinName) && <option value={input.resinName}>{input.resinName}</option>}
+                    </select>
+                  </Field>
+                  <NumberInput {...numProps('resinMl', 'Model resin volume', { unit: `mL / ${input.level === 'quick' ? 'item' : input.materialScope}`, hint: 'From Lychee, Chitubox, or PrusaSlicer.' })} />
+                  <NumberInput {...numProps('resinExtraMl', 'Supports, raft & drain waste', { unit: `mL / ${input.level === 'quick' ? 'item' : input.materialScope}`, hint: 'Uncured resin stuck to model + supports.' })} />
+                  <NumberInput {...numProps('resinBottlePrice', 'Resin bottle price', { unit: `${input.currency} / bottle` })} />
+                  <NumberInput {...numProps('resinBottleMl', 'Bottle volume', { unit: 'mL', hint: 'Common bottles: 500 mL or 1,000 mL.' })} />
+                </div>
+              </fieldset>
+            )}
+
+            <div className="pc-grid pc-core-grid">
+              <NumberInput {...numProps('hours', 'Print time (hours)', { unit: `hr / ${input.level === 'quick' ? 'job' : input.durationScope}` })} />
+              <NumberInput {...numProps('minutes', 'Additional minutes', { unit: 'min' })} />
+              <NumberInput {...numProps('watts', 'Average printer power', { unit: 'W', hint: 'Steady average draw — not peak PSU wattage.' })} />
+              <NumberInput {...numProps('electricityRate', 'Electricity rate', { unit: `${input.currency} / kWh` })} />
+              <NumberInput {...numProps('quantity', 'Number of items', { unit: 'items', hint: 'Total good parts in this estimate.' })} />
+            </div>
+
+            {hasSavedAdvancedValues && (
+              <p className="pc-callout">
+                Your Business Pricing settings (machine wear, labor, failures, or selling fees) are preserved and excluded from Quick Estimate. Switch back to <strong>Business Pricing</strong> anytime to include them.
+              </p>
+            )}
+          </section>
+
+          {input.level === 'advanced' && (
+            <BusinessSections
+              input={input}
+              result={result}
+              issues={issues}
+              drafts={drafts}
+              setDraft={setDraft}
+              update={update}
+              library={library}
+              selectedProject={selectedProject}
+              setSelectedProject={setSelectedProject}
+              selectedPrinter={selectedPrinter}
+              setSelectedPrinter={setSelectedPrinter}
+              printerProfileName={printerProfileName}
+              setPrinterProfileName={setPrinterProfileName}
+              onSaveProject={saveProject}
+              onUpdateProject={updateProject}
+              onLoadProject={loadProject}
+              onRenameProject={renameProject}
+              onDeleteProject={deleteProject}
+              onClearHistory={clearHistory}
+              onSavePrinter={savePrinter}
+              onUpdatePrinter={updatePrinter}
+              onLoadPrinter={loadPrinter}
+              onRenamePrinter={renamePrinter}
+              onDeletePrinter={deletePrinter}
+              onReplaceLibrary={(next, msg) => { persist(next, msg); }}
+              onStatus={setStatus}
+            />
+          )}
+
+          <div className="pc-reset">
+            <span>Local calculations only · No account required</span>
+            <button type="button" onClick={resetDefaults}>Reset defaults</button>
+          </div>
+        </div>
+
+        <Results
+          input={input}
+          result={result}
+          quote={quote}
+          setQuote={setQuote}
+          savedHeader={library.businessHeader}
+          onSaveHeader={saveBusinessHeader}
+          onClearHeader={clearBusinessHeader}
+          onStatus={setStatus}
+        />
+      </div>
+
+      {/* Compact sticky live-result bar for mobile screens (safe-area aware, never obscures fields) */}
+      <div className="pc-sticky-mobile" role="region" aria-label="Live cost summary">
+        <div className="pc-sticky-nums">
+          {result ? (
+            <>
+              <div>
+                <span>Production</span>
+                <strong>{money(result.production, input.currency)}</strong>
+              </div>
+              {input.level === 'advanced' && (
+                <div>
+                  <span>Sell price</span>
+                  <strong className={result.profit < 0 ? 'pc-error' : ''}>{money(result.price, input.currency)}</strong>
+                </div>
+              )}
+            </>
+          ) : (
+            <strong className="pc-error">Check invalid inputs</strong>
+          )}
+        </div>
+        <a href="#pc-results" className="pc-sticky-btn">Breakdown ↓</a>
+      </div>
+    </div>
+  );
 }

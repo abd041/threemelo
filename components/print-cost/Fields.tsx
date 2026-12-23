@@ -1,19 +1,70 @@
 'use client';
-import { useId } from 'react';
+import { useState, useEffect } from 'react';
 import type { ReactNode } from 'react';
-export function NumberField({ label, value, onChange, min = 0, max = 1e6, integer = false, error, hint, percent = false }: { label: string; value: number; onChange: (n: number) => void; min?: number; max?: number; integer?: boolean; error?: string; hint?: string; percent?: boolean }) {
-  const id = useId(), factor = percent ? 100 : 1;
-  return <div className="pc-field"><label htmlFor={id}>{label}</label><input id={id} type="number" inputMode={integer ? 'numeric' : 'decimal'} min={min * factor} max={max * factor} step={integer ? 1 : 'any'} value={Number.isFinite(value) ? Number((value * factor).toPrecision(12)) : ''} onChange={e => onChange(e.target.value === '' ? NaN : Number(e.target.value) / factor)} aria-invalid={!!error} aria-describedby={error || hint ? `${id}-help` : undefined}/>{(error || hint) && <small id={`${id}-help`} className={error ? 'pc-error' : ''}>{error || hint}</small>}</div>;
+import type { Issue } from '../../lib/print-cost/types.ts';
+
+export type SetDraft = (key: string, raw: string, apply: (value: number) => void, min: number, max: number, integer?: boolean) => void;
+export const issueFor = (issues: Issue[], field: string) => issues.find(i => i.field === field)?.message;
+
+export function Field({ id, label, hint, error, unit, children }: {
+  id: string; label: string; hint?: string; error?: string; unit?: string; children: ReactNode;
+}) {
+  return (
+    <div className="pc-field">
+      <label htmlFor={id}>
+        <span>{label}</span>
+        {unit && <span className="pc-unit-tag">{unit}</span>}
+      </label>
+      {children}
+      {error ? (
+        <small id={`${id}-err`} className="pc-error" role="alert">{error}</small>
+      ) : hint ? (
+        <small id={`${id}-hint`}>{hint}</small>
+      ) : null}
+    </div>
+  );
 }
-export function SelectField({ label, value, onChange, children, hint }: { label: string; value: string; onChange: (s: string) => void; children: ReactNode; hint?: string }) {
-  const id = useId(); return <div className="pc-field"><label htmlFor={id}>{label}</label><select id={id} value={value} onChange={e => onChange(e.target.value)} aria-describedby={hint ? `${id}-help` : undefined}>{children}</select>{hint && <small id={`${id}-help`}>{hint}</small>}</div>;
+
+export function NumberInput({ id, label, value, drafts, field, onDraft, min, max, step = 'any', integer, percent, hint, unit, error }: {
+  id: string; label: string; value: number; drafts: Record<string, string>; field: string; onDraft: SetDraft;
+  min: number; max: number; step?: string; integer?: boolean; percent?: boolean; hint?: string; unit?: string; error?: string;
+}) {
+  const display = percent ? String(Math.round(value * 100000) / 1000) : String(value);
+  const [text, setText] = useState(drafts[field] ?? display);
+  useEffect(() => { setText(drafts[field] ?? display); }, [drafts, field, display]);
+  const shown = error || (field in drafts ? 'Enter a valid number within the allowed range.' : undefined);
+  return (
+    <Field id={id} label={label} hint={hint} error={shown} unit={unit}>
+      <input
+        id={id}
+        type="number"
+        inputMode={integer ? 'numeric' : 'decimal'}
+        min={percent ? min * 100 : min}
+        max={percent ? max * 100 : max}
+        step={step}
+        value={text}
+        aria-invalid={Boolean(shown) || undefined}
+        aria-describedby={shown ? `${id}-err` : hint ? `${id}-hint` : undefined}
+        onChange={e => {
+          const raw = e.target.value;
+          setText(raw);
+          onDraft(field, raw, () => {}, percent ? min * 100 : min, percent ? max * 100 : max, integer);
+        }}
+      />
+    </Field>
+  );
 }
-export function TextField({ label, value, onChange, max = 120, type = 'text' }: { label: string; value: string; onChange: (s: string) => void; max?: number; type?: 'text' | 'date' | 'search' }) {
-  const id = useId(); return <div className="pc-field"><label htmlFor={id}>{label}</label><input id={id} type={type} value={value} maxLength={max} onChange={e => onChange(e.target.value)}/></div>;
-}
-export function Check({ label, checked, onChange }: { label: string; checked: boolean; onChange: (b: boolean) => void }) {
-  return <label className="pc-check"><input type="checkbox" checked={checked} onChange={e => onChange(e.target.checked)}/><span>{label}</span></label>;
-}
-export function Section({ title, children, open = false }: { title: string; children: ReactNode; open?: boolean }) {
-  return <details className="pc-section" open={open || undefined}><summary>{title}</summary><div className="pc-section-body">{children}</div></details>;
+
+export function Section({ title, badge, open = false, children }: {
+  title: string; badge?: string; open?: boolean; children: ReactNode;
+}) {
+  return (
+    <details className="pc-section" open={open}>
+      <summary>
+        <span>{title}</span>
+        {badge && <span className="pc-sec-badge">{badge}</span>}
+      </summary>
+      <div className="pc-section-body">{children}</div>
+    </details>
+  );
 }
